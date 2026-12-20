@@ -10,4 +10,4 @@ Some extensions and utilities for JavaFX.
     </dependency>
     ```
 ---  
-Last updated: 2026-12-20T14:39:00.032694566+01:00[Europe/Berlin]
+Last updated: 2026-12-20T14:54:07.557869216+01:00[Europe/Berlin]
