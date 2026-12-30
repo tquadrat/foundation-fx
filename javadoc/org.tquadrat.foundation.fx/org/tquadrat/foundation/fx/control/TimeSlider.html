@@ -62,7 +62,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.fx 0.25.17 API</p></div>      <p>Build: 2026-12-26T16:33:28.632542250Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.fx 0.25.17 API</p></div>      <p>Build: 2026-12-30T19:00:59.855053224Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -207,7 +207,7 @@ loadScripts(document, 'script');</script>
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $")
+<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $")
 <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html" title="class or interface in org.apiguardian.api" class="external-link">@API</a>(<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#status()" title="class or interface in org.apiguardian.api" class="external-link">status</a>=<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.Status.html#STABLE" title="class or interface in org.apiguardian.api" class="external-link">STABLE</a>,
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.4.6")
 </span><span class="modifiers">public final class </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-81">TimeSlider</a></span>
@@ -218,10 +218,10 @@ for the input of times and durations.</p>
 <p>In fact, this implementation wraps a <code>RangeSlider</code> instance that
 is configured in a special way.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
-<dd>$Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $</dd>
+<dd>$Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $</dd>
 <dt>Since:</dt>
 <dd>0.4.6</dd>
 
@@ -351,8 +351,7 @@ for this <code>TimeSlider</code>.</div>
 <div class="block">Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>TimeSlider</code> should always be aligned with the
-tick marks.</div>
+thumbs of the <code>TimeSlider</code> should always be aligned with the tick marks.</div>
 </div>
 <div class="col-first even-row-color"><code>final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</code></div>
 <div class="col-second even-row-color"><code><a href="#timeZoneProperty" class="member-name-link">timeZone</a></code></div>
@@ -387,7 +386,8 @@ zone that is used to determine the offset for the times.</div>
 <div class="col-first even-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;</code></div>
 <div class="col-second even-row-color"><code><a href="#m_DayProperty" class="member-name-link">m_DayProperty</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The property for the day for that the times should be set.</div>
+<div class="block">The property for the day for that the times should be
+set.</div>
 </div>
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a>&gt;</code></div>
 <div class="col-second odd-row-color"><code><a href="#m_DurationProperty" class="member-name-link">m_DurationProperty</a></code></div>
@@ -453,14 +453,14 @@ and
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#m_SnapToTicksProperty" class="member-name-link">m_SnapToTicksProperty</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The property for the flag that controls whether the thumbs will snap to
-the tick marks.</div>
+<div class="block">The property for the flag that controls whether the thumbs
+will snap to the tick marks.</div>
 </div>
 <div class="col-first even-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</code></div>
 <div class="col-second even-row-color"><code><a href="#m_TimeZoneProperty" class="member-name-link">m_TimeZoneProperty</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The property for the time zone that is used to calculate the offset for
-the times.</div>
+<div class="block">The property for the time zone that is used to calculate the
+offset for the times.</div>
 </div>
 </div>
 <div class="inherited-list">
@@ -481,40 +481,40 @@ the times.</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">TimeSlider</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new instance of <code>TimeSlider</code> for the
-current day and the default time zone.</div>
+<div class="block">Creates a new instance of <code>TimeSlider</code> for the current day and
+the default time zone.</div>
 </div>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(java.time.LocalDate)" class="member-name-link">TimeSlider</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day)</code></div>
 <div class="col-last odd-row-color">
-<div class="block">Creates a new instance of <code>TimeSlider</code> for the given
-day and the default time zone.</div>
+<div class="block">Creates a new instance of <code>TimeSlider</code> for the given day and
+the default time zone.</div>
 </div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.time.LocalDate,java.time.LocalTime,java.time.LocalTime)" class="member-name-link">TimeSlider</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new instance of <code>TimeSlider</code> for the
-given day and the default time zone.</div>
+<div class="block">Creates a new instance of <code>TimeSlider</code> for the given day and
+the default time zone.</div>
 </div>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(java.time.LocalDate,java.time.ZoneId)" class="member-name-link">TimeSlider</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&nbsp;timeZone)</code></div>
 <div class="col-last odd-row-color">
-<div class="block">Creates a new instance of <code>TimeSlider</code> for the given
-day and the given time zone.</div>
+<div class="block">Creates a new instance of <code>TimeSlider</code> for the given day and
+the given time zone.</div>
 </div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.time.LocalDate,java.time.ZoneId,java.time.LocalTime,java.time.LocalTime)" class="member-name-link">TimeSlider</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&nbsp;timeZone,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new instance of <code>TimeSlider</code> for the
-given day and the given time zone.</div>
+<div class="block">Creates a new instance of <code>TimeSlider</code> for the given day and
+the given time zone.</div>
 </div>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(java.time.LocalTime,java.time.LocalTime)" class="member-name-link">TimeSlider</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</code></div>
 <div class="col-last odd-row-color">
-<div class="block">Creates a new instance of <code>TimeSlider</code> for the
-current day and the default time zone.</div>
+<div class="block">Creates a new instance of <code>TimeSlider</code> for the current day and
+the default time zone.</div>
 </div>
 </div>
 </section>
@@ -598,8 +598,8 @@ and
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getTimeZone()" class="member-name-link">getTimeZone</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the time zone that is used to calculate the offset for the
-times.</div>
+<div class="block">Returns the time zone that is used to calculate the offset
+for the times.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a><wbr>&lt;<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#granularityProperty()" class="member-name-link">granularityProperty</a>()</code></div>
@@ -616,8 +616,8 @@ value.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isSnapToTicks()" class="member-name-link">isSnapToTicks</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="block">Returns the flag that controls whether the thumbs will
+snap to the tick marks.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#lowValueProperty()" class="member-name-link">lowValueProperty</a>()</code></div>
@@ -662,8 +662,8 @@ for this <code>TimeSlider</code>.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setHighValue(java.time.LocalTime)" class="member-name-link">setHighValue</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;highValue)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the high value for this <code>TimeSlider</code>, which may or may not
-be clamped to be within the allowable range as specified by the
+<div class="block">Sets the high value for this <code>TimeSlider</code>, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
@@ -672,8 +672,8 @@ properties.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setHighValue(java.time.OffsetTime)" class="member-name-link">setHighValue</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&nbsp;highValue)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the high value for this <code>TimeSlider</code>, which may or may not
-be clamped to be within the allowable range as specified by the
+<div class="block">Sets the high value for this <code>TimeSlider</code>, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
@@ -682,8 +682,8 @@ properties.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setLowValue(java.time.LocalTime)" class="member-name-link">setLowValue</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;lowValue)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the low value for this <code>TimeSlider</code>, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="block">Sets the low value for this <code>TimeSlider</code>, which may or may not
+be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
@@ -692,8 +692,8 @@ properties.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setLowValue(java.time.OffsetTime)" class="member-name-link">setLowValue</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&nbsp;lowValue)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the low value for this <code>TimeSlider</code>, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="block">Sets the low value for this <code>TimeSlider</code>, which may or may not
+be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
@@ -712,8 +712,8 @@ properties.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setSnapToTicks(boolean)" class="member-name-link">setSnapToTicks</a><wbr>(boolean&nbsp;flag)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="block">Sets the flag that controls whether the thumbs will snap
+to the tick marks.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#snapToTicksProperty()" class="member-name-link">snapToTicksProperty</a>()</code></div>
@@ -721,8 +721,7 @@ marks.</div>
 <div class="block">Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>TimeSlider</code> should always be aligned with the
-tick marks.</div>
+thumbs of the <code>TimeSlider</code> should always be aligned with the tick marks.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#timeZoneProperty()" class="member-name-link">timeZoneProperty</a>()</code></div>
@@ -769,7 +768,7 @@ zone that is used to determine the offset for the times.</div>
 <section class="detail" id="dayProperty">
 <h3>day</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-655">dayProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-647">dayProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the day for
 the times.</p></div>
 <dl class="notes">
@@ -789,7 +788,7 @@ the times.</p></div>
 <section class="detail" id="durationProperty">
 <h3>duration</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-666">durationProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-658">durationProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the
 duration of the time period between
 <a href="#getLowValue()">low</a>
@@ -811,7 +810,7 @@ and
 <section class="detail" id="granularityProperty">
 <h3>granularity</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-738">granularityProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-730">granularityProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the
 granularity for the <code>TimeSlider</code>. The granularity determines the
 steps size for the time selection.</div>
@@ -832,7 +831,7 @@ steps size for the time selection.</div>
 <section class="detail" id="highValueProperty">
 <h3>highValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-752">highValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-744">highValueProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the high
 value.</p>
 <p>The high value property represents the current position of the high
@@ -858,7 +857,7 @@ properties.</p></div>
 <section class="detail" id="lowValueProperty">
 <h3>lowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-777">lowValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-769">lowValueProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the low
 value.</p>
 <p>The low value property represents the current position of the low
@@ -884,7 +883,7 @@ properties.</p></div>
 <section class="detail" id="maxDisplayProperty">
 <h3>maxDisplay</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-785">maxDisplayProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-777">maxDisplayProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the maximum
 displayed value for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -902,7 +901,7 @@ displayed value for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="maxValueProperty">
 <h3>maxValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-793">maxValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-785">maxValueProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the maximum
 value for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -920,7 +919,7 @@ value for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="minDisplayProperty">
 <h3>minDisplay</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/Property.html" title="class or interface in javafx.beans.property" class="external-link">Property</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-801">minDisplayProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/Property.html" title="class or interface in javafx.beans.property" class="external-link">Property</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-793">minDisplayProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the minimum
 value for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -938,7 +937,7 @@ value for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="minValueProperty">
 <h3>minValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-809">minValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-801">minValueProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the minimum
 for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -956,12 +955,12 @@ for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="snapToTicksProperty">
 <h3>snapToTicks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-926">snapToTicksProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-918">snapToTicksProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>TimeSlider</code> should always be aligned with the
-tick marks. This is honored even if the tick marks are not shown.</p></div>
+thumbs of the <code>TimeSlider</code> should always be aligned with the tick marks.
+This is honoured even if the tick marks are not shown.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -979,7 +978,7 @@ tick marks. This is honored even if the tick marks are not shown.</p></div>
 <section class="detail" id="timeZoneProperty">
 <h3>timeZone</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-934">timeZoneProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-926">timeZoneProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the time
 zone that is used to determine the offset for the times.</p></div>
 <dl class="notes">
@@ -1006,9 +1005,9 @@ zone that is used to determine the offset for the times.</p></div>
 <section class="detail" id="m_DayProperty">
 <h3>m_DayProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-333">m_DayProperty</a></span></div>
-<div class="block"><p>The property for the day for that the times should be set.
-The value for this property may not be <code>null</code>.</p></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-329">m_DayProperty</a></span></div>
+<div class="block"><p>The property for the day for that the times should be
+set. The value for this property may not be <code>null</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1016,7 +1015,7 @@ The value for this property may not be <code>null</code>.</p></div>
 <section class="detail" id="m_DurationProperty">
 <h3>m_DurationProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-353">m_DurationProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-349">m_DurationProperty</a></span></div>
 <div class="block"><p>The property that holds the duration of the time period
 between
 <a href="#getLowValue()">low</a>
@@ -1029,10 +1028,10 @@ and
 <section class="detail" id="m_GranularityProperty">
 <h3>m_GranularityProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-361">m_GranularityProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-357">m_GranularityProperty</a></span></div>
 <div class="block"><p>The property that holds the granularity for the
 <code>TimeSlider</code>. The granularity determines the steps size for the
-time selection.</div>
+time selection.</p></div>
 </div>
 </section>
 </li>
@@ -1040,7 +1039,7 @@ time selection.</div>
 <section class="detail" id="m_HighValueProperty">
 <h3>m_HighValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-373">m_HighValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-369">m_HighValueProperty</a></span></div>
 <div class="block"><p>The high value property. It represents the current
 position of the high value thumb, and is within the allowable range as
 specified by the
@@ -1055,7 +1054,7 @@ properties.</p></div>
 <section class="detail" id="m_LowValueProperty">
 <h3>m_LowValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-385">m_LowValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-381">m_LowValueProperty</a></span></div>
 <div class="block"><p>The low value property. It represents the current
 position of the low value thumb, and is within the allowable range as
 specified by the
@@ -1070,9 +1069,9 @@ properties.</p></div>
 <section class="detail" id="m_MaxDisplayProperty">
 <h3>m_MaxDisplayProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-392">m_MaxDisplayProperty</a></span></div>
-<div class="block">The property for the maximum displayed value of this
-<code>TimeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-388">m_MaxDisplayProperty</a></span></div>
+<div class="block"><p>The property for the maximum displayed value of this
+<code>TimeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1080,7 +1079,7 @@ properties.</p></div>
 <section class="detail" id="m_MaxValueProperty">
 <h3>m_MaxValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-414">m_MaxValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-410">m_MaxValueProperty</a></span></div>
 <div class="block"><p>The property for the maximum value of this
 <code>TimeSlider</code>.</p>
 <p>This property is fixed bound to the properties
@@ -1094,9 +1093,9 @@ properties.</p></div>
 <section class="detail" id="m_MaxValueBinding">
 <h3>m_MaxValueBinding</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/binding/ObjectBinding.html" title="class or interface in javafx.beans.binding" class="external-link">ObjectBinding</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-421">m_MaxValueBinding</a></span></div>
-<div class="block">The binding that updates the internal
-<a href="#m_MaxValueProperty"><code>m_MaxValueProperty</code></a>.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/binding/ObjectBinding.html" title="class or interface in javafx.beans.binding" class="external-link">ObjectBinding</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-417">m_MaxValueBinding</a></span></div>
+<div class="block"><p>The binding that updates the internal
+<a href="#m_MaxValueProperty"><code>m_MaxValueProperty</code></a>.</p></div>
 </div>
 </section>
 </li>
@@ -1104,9 +1103,9 @@ properties.</p></div>
 <section class="detail" id="m_MinDisplayProperty">
 <h3>m_MinDisplayProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-427">m_MinDisplayProperty</a></span></div>
-<div class="block">The property for the minimum displayed value of this
-<code>TimeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-423">m_MinDisplayProperty</a></span></div>
+<div class="block"><p>The property for the minimum displayed value of this
+<code>TimeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1114,7 +1113,7 @@ properties.</p></div>
 <section class="detail" id="m_MinValueProperty">
 <h3>m_MinValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-449">m_MinValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-445">m_MinValueProperty</a></span></div>
 <div class="block"><p>The property for the minimum value of this
 <code>TimeSlider</code>.</p>
 <p>This property is fixed bound to the properties
@@ -1128,9 +1127,9 @@ properties.</p></div>
 <section class="detail" id="m_MinValueBinding">
 <h3>m_MinValueBinding</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/binding/ObjectBinding.html" title="class or interface in javafx.beans.binding" class="external-link">ObjectBinding</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-456">m_MinValueBinding</a></span></div>
-<div class="block">The binding that updates the internal
-<a href="#m_MinValueProperty"><code>m_MinValueProperty</code></a>.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/binding/ObjectBinding.html" title="class or interface in javafx.beans.binding" class="external-link">ObjectBinding</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-452">m_MinValueBinding</a></span></div>
+<div class="block"><p>The binding that updates the internal
+<a href="#m_MinValueProperty"><code>m_MinValueProperty</code></a>.</p></div>
 </div>
 </section>
 </li>
@@ -1138,9 +1137,9 @@ properties.</p></div>
 <section class="detail" id="m_SnapToTicksProperty">
 <h3>m_SnapToTicksProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-462">m_SnapToTicksProperty</a></span></div>
-<div class="block">The property for the flag that controls whether the thumbs will snap to
-the tick marks.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-458">m_SnapToTicksProperty</a></span></div>
+<div class="block"><p>The property for the flag that controls whether the thumbs
+will snap to the tick marks.</p></div>
 </div>
 </section>
 </li>
@@ -1148,9 +1147,9 @@ the tick marks.</div>
 <section class="detail" id="m_TimeZoneProperty">
 <h3>m_TimeZoneProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-469">m_TimeZoneProperty</a></span></div>
-<div class="block">The property for the time zone that is used to calculate the offset for
-the times.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-465">m_TimeZoneProperty</a></span></div>
+<div class="block">The property for the time zone that is used to calculate the
+offset for the times.</div>
 </div>
 </section>
 </li>
@@ -1166,10 +1165,10 @@ the times.</div>
 <section class="detail" id="&lt;init&gt;()">
 <h3>TimeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-486">TimeSlider</a></span>()</div>
-<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the
-current day and the default time zone. The time range will be set from
-00:00 to 23:59.</p>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-478">TimeSlider</a></span>()</div>
+<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the current day and
+the default time zone. The time range will be set from 00:00 to
+23:59.</p>
 <p>Once created, the time zone  for the <code>TimeSlider</code> cannot be
 modified.</p></div>
 </div>
@@ -1179,10 +1178,10 @@ modified.</p></div>
 <section class="detail" id="&lt;init&gt;(java.time.LocalDate)">
 <h3>TimeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-500">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day)</span></div>
-<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the given
-day and the default time zone. The time range will be set from 00:00
-to 23:59.</p>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-492">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day)</span></div>
+<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the given day and
+the default time zone. The time range will be set from 00:00 to
+23:59.</p>
 <p>Once created, the time zone  for the <code>TimeSlider</code> cannot be
 modified.</p></div>
 <dl class="notes">
@@ -1196,11 +1195,11 @@ modified.</p></div>
 <section class="detail" id="&lt;init&gt;(java.time.LocalDate,java.time.ZoneId)">
 <h3>TimeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-515">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-507">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&nbsp;timeZone)</span></div>
-<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the given
-day and the given time zone. The time range will be set from 00:00
-to 23:59.</p>
+<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the given day and
+the given time zone. The time range will be set from 00:00 to
+23:59.</p>
 <p>Once created, the time zone  for the <code>TimeSlider</code> cannot be
 modified.</p></div>
 <dl class="notes">
@@ -1215,10 +1214,10 @@ modified.</p></div>
 <section class="detail" id="&lt;init&gt;(java.time.LocalTime,java.time.LocalTime)">
 <h3>TimeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-530">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-522">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</span></div>
-<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the
-current day and the default time zone.</p>
+<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the current day and
+the default time zone.</p>
 <p>Once created, the time zone  for the <code>TimeSlider</code> cannot be
 modified.</p></div>
 <dl class="notes">
@@ -1233,11 +1232,11 @@ modified.</p></div>
 <section class="detail" id="&lt;init&gt;(java.time.LocalDate,java.time.LocalTime,java.time.LocalTime)">
 <h3>TimeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-546">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-538">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</span></div>
-<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the
-given day and the default time zone.</p>
+<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the given day and
+the default time zone.</p>
 <p>Once created, the time zone  for the <code>TimeSlider</code> cannot be
 modified.</p></div>
 <dl class="notes">
@@ -1253,12 +1252,12 @@ modified.</p></div>
 <section class="detail" id="&lt;init&gt;(java.time.LocalDate,java.time.ZoneId,java.time.LocalTime,java.time.LocalTime)">
 <h3>TimeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-563">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-555">TimeSlider</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&nbsp;timeZone,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</span></div>
-<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the
-given day and the given time zone.</p>
+<div class="block"><p>Creates a new instance of <code>TimeSlider</code> for the given day and
+the given time zone.</p>
 <p>Once created, the time zone  for the <code>TimeSlider</code> cannot be
 modified.</p></div>
 <dl class="notes">
@@ -1283,7 +1282,7 @@ modified.</p></div>
 <section class="detail" id="createDefaultSkin()">
 <h3>createDefaultSkin</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link">Skin</a>&lt;?&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-602">createDefaultSkin</a></span>()</div>
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link">Skin</a>&lt;?&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-594">createDefaultSkin</a></span>()</div>
 <dl class="notes">
 <dt>Overrides:</dt>
 <dd><code><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Control.html#createDefaultSkin()" title="class or interface in javafx.scene.control" class="external-link">createDefaultSkin</a></code>&nbsp;in class&nbsp;<code><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Control.html" title="class or interface in javafx.scene.control" class="external-link">Control</a></code></dd>
@@ -1295,13 +1294,13 @@ modified.</p></div>
 <section class="detail" id="dayChangeListener(javafx.beans.value.ObservableValue,java.time.LocalDate,java.time.LocalDate)">
 <h3>dayChangeListener</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-621">dayChangeListener</a></span><wbr><span class="parameters">(<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/value/ObservableValue.html" title="class or interface in javafx.beans.value" class="external-link">ObservableValue</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;&nbsp;observable,
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-613">dayChangeListener</a></span><wbr><span class="parameters">(<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/value/ObservableValue.html" title="class or interface in javafx.beans.value" class="external-link">ObservableValue</a>&lt;? extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;&nbsp;observable,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;oldValue,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;newValue)</span></div>
-<div class="block">The implementation of
+<div class="block"><p>The implementation of
 <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/value/ChangeListener.html" title="class or interface in javafx.beans.value" class="external-link"><code>ChangeListener</code></a>
 that responds on changes to the
-<a href="#dayProperty()">day property</a>.</div>
+<a href="#dayProperty()">day property</a>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>observable</code> - The observable.</dd>
@@ -1315,7 +1314,7 @@ that responds on changes to the
 <section class="detail" id="dayProperty()">
 <h3>dayProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-655">dayProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-647">dayProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the day for
 the times.</p></div>
 <dl class="notes">
@@ -1336,7 +1335,7 @@ the times.</p></div>
 <section class="detail" id="durationProperty()">
 <h3>durationProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-666">durationProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-658">durationProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the
 duration of the time period between
 <a href="#getLowValue()">low</a>
@@ -1359,8 +1358,8 @@ and
 <section class="detail" id="getDay()">
 <h3>getDay</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-673">getDay</a></span>()</div>
-<div class="block">Returns the day for the times.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-665">getDay</a></span>()</div>
+<div class="block"><p>Returns the day for the times.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The day.</dd>
@@ -1372,8 +1371,8 @@ and
 <section class="detail" id="getDuration()">
 <h3>getDuration</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-680">getDuration</a></span>()</div>
-<div class="block">Returns the duration for the time slider.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/Duration.html" title="class or interface in java.time" class="external-link">Duration</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-672">getDuration</a></span>()</div>
+<div class="block"><p>Returns the duration for the time slider.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The duration.</dd>
@@ -1385,8 +1384,8 @@ and
 <section class="detail" id="getGranularity()">
 <h3>getGranularity</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-687">getGranularity</a></span>()</div>
-<div class="block">Returns the granularity for the time slider.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-679">getGranularity</a></span>()</div>
+<div class="block"><p>Returns the granularity for the time slider.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The granularity.</dd>
@@ -1398,8 +1397,8 @@ and
 <section class="detail" id="getHighValue()">
 <h3>getHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-694">getHighValue</a></span>()</div>
-<div class="block">Returns the current high value for the time slider.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-686">getHighValue</a></span>()</div>
+<div class="block"><p>Returns the current high value for the time slider.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The high value.</dd>
@@ -1411,8 +1410,8 @@ and
 <section class="detail" id="getLowValue()">
 <h3>getLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-701">getLowValue</a></span>()</div>
-<div class="block">Returns the current low value for the range slider.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-693">getLowValue</a></span>()</div>
+<div class="block"><p>Returns the current low value for the range slider.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The low value.</dd>
@@ -1424,7 +1423,7 @@ and
 <section class="detail" id="getMax()">
 <h3>getMax</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-711">getMax</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-703">getMax</a></span>()</div>
 <div class="block"><p>Returns the maximum displayed value for this
 <code>TimeSlider</code>.</p>
 <p>23:59:59 is returned if the maximum value has never been set
@@ -1440,7 +1439,7 @@ explicitly.</p></div>
 <section class="detail" id="getMin()">
 <h3>getMin</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-721">getMin</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-713">getMin</a></span>()</div>
 <div class="block"><p>Returns the minimum displayed value for this
 <code>TimeSlider</code>.</p>
 <p>00:00:00 is returned if the minimum has never been set
@@ -1456,9 +1455,9 @@ explicitly.</p></div>
 <section class="detail" id="getTimeZone()">
 <h3>getTimeZone</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-729">getTimeZone</a></span>()</div>
-<div class="block">Returns the time zone that is used to calculate the offset for the
-times.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-721">getTimeZone</a></span>()</div>
+<div class="block"><p>Returns the time zone that is used to calculate the offset
+for the times.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The time zone.</dd>
@@ -1470,7 +1469,7 @@ times.</div>
 <section class="detail" id="granularityProperty()">
 <h3>granularityProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-738">granularityProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-730">granularityProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the
 granularity for the <code>TimeSlider</code>. The granularity determines the
 steps size for the time selection.</div>
@@ -1492,7 +1491,7 @@ steps size for the time selection.</div>
 <section class="detail" id="highValueProperty()">
 <h3>highValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-752">highValueProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-744">highValueProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the high
 value.</p>
 <p>The high value property represents the current position of the high
@@ -1519,9 +1518,9 @@ properties.</p></div>
 <section class="detail" id="isSnapToTicks()">
 <h3>isSnapToTicks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-763">isSnapToTicks</a></span>()</div>
-<div class="block">Returns the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-755">isSnapToTicks</a></span>()</div>
+<div class="block"><p>Returns the flag that controls whether the thumbs will
+snap to the tick marks.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><code>true</code> if the thumbs will snap to the tick marks,
@@ -1540,7 +1539,7 @@ marks.</div>
 <section class="detail" id="lowValueProperty()">
 <h3>lowValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-777">lowValueProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-769">lowValueProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the low
 value.</p>
 <p>The low value property represents the current position of the low
@@ -1567,7 +1566,7 @@ properties.</p></div>
 <section class="detail" id="maxDisplayProperty()">
 <h3>maxDisplayProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-785">maxDisplayProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-777">maxDisplayProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the maximum
 displayed value for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -1581,7 +1580,7 @@ displayed value for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="maxValueProperty()">
 <h3>maxValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-793">maxValueProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-785">maxValueProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the maximum
 value for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -1595,7 +1594,7 @@ value for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="minDisplayProperty()">
 <h3>minDisplayProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/Property.html" title="class or interface in javafx.beans.property" class="external-link">Property</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-801">minDisplayProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/Property.html" title="class or interface in javafx.beans.property" class="external-link">Property</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-793">minDisplayProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the minimum
 value for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -1609,7 +1608,7 @@ value for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="minValueProperty()">
 <h3>minValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-809">minValueProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZonedDateTime.html" title="class or interface in java.time" class="external-link">ZonedDateTime</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-801">minValueProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the minimum
 for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
@@ -1623,8 +1622,8 @@ for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="setDay(java.time.LocalDate)">
 <h3>setDay</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-816">setDay</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day)</span></div>
-<div class="block">Sets the day for this <code>TimeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-808">setDay</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalDate.html" title="class or interface in java.time" class="external-link">LocalDate</a>&nbsp;day)</span></div>
+<div class="block"><p>Sets the day for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>day</code> - The day.</dd>
@@ -1636,8 +1635,8 @@ for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="setGranularity(org.tquadrat.foundation.fx.control.TimeSlider.Granularity)">
 <h3>setGranularity</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-823">setGranularity</a></span><wbr><span class="parameters">(<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&nbsp;granularity)</span></div>
-<div class="block">Sets the granularity for this <code>TimeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-815">setGranularity</a></span><wbr><span class="parameters">(<a href="TimeSlider.Granularity.html" title="enum class in org.tquadrat.foundation.fx.control">TimeSlider.Granularity</a>&nbsp;granularity)</span></div>
+<div class="block"><p>Sets the granularity for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>granularity</code> - The granularity.</dd>
@@ -1649,13 +1648,13 @@ for this <code>TimeSlider</code>.</p></div>
 <section class="detail" id="setHighValue(java.time.OffsetTime)">
 <h3>setHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-838">setHighValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&nbsp;highValue)</span></div>
-<div class="block">Sets the high value for this <code>TimeSlider</code>, which may or may not
-be clamped to be within the allowable range as specified by the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-830">setHighValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&nbsp;highValue)</span></div>
+<div class="block"><p>Sets the high value for this <code>TimeSlider</code>, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
-properties.</div>
+properties.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>highValue</code> - The value.</dd>
@@ -1667,13 +1666,13 @@ properties.</div>
 <section class="detail" id="setHighValue(java.time.LocalTime)">
 <h3>setHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-850">setHighValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;highValue)</span></div>
-<div class="block">Sets the high value for this <code>TimeSlider</code>, which may or may not
-be clamped to be within the allowable range as specified by the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-842">setHighValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;highValue)</span></div>
+<div class="block"><p>Sets the high value for this <code>TimeSlider</code>, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
-properties.</div>
+properties.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>highValue</code> - The value.</dd>
@@ -1685,13 +1684,13 @@ properties.</div>
 <section class="detail" id="setLowValue(java.time.OffsetTime)">
 <h3>setLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-870">setLowValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&nbsp;lowValue)</span></div>
-<div class="block">Sets the low value for this <code>TimeSlider</code>, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-862">setLowValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/OffsetTime.html" title="class or interface in java.time" class="external-link">OffsetTime</a>&nbsp;lowValue)</span></div>
+<div class="block"><p>Sets the low value for this <code>TimeSlider</code>, which may or may not
+be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
-properties.</div>
+properties.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>lowValue</code> - The value.</dd>
@@ -1703,13 +1702,13 @@ properties.</div>
 <section class="detail" id="setLowValue(java.time.LocalTime)">
 <h3>setLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-882">setLowValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;lowValue)</span></div>
-<div class="block">Sets the low value for this <code>TimeSlider</code>, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-874">setLowValue</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;lowValue)</span></div>
+<div class="block"><p>Sets the low value for this <code>TimeSlider</code>, which may or may not
+be clamped to be within the allowable range as specified by the
 <a href="#minDisplayProperty()"><code>min</code></a>
 and
 <a href="#maxDisplayProperty()"><code>max</code></a>
-properties.</div>
+properties.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>lowValue</code> - The value.</dd>
@@ -1721,8 +1720,8 @@ properties.</div>
 <section class="detail" id="setMax(java.time.LocalTime)">
 <h3>setMax</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-897">setMax</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</span></div>
-<div class="block">Sets the maximum displayed value for this <code>TimeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-889">setMax</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;max)</span></div>
+<div class="block"><p>Sets the maximum displayed value for this <code>TimeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>max</code> - The new value.</dd>
@@ -1734,8 +1733,8 @@ properties.</div>
 <section class="detail" id="setMin(java.time.LocalTime)">
 <h3>setMin</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-904">setMin</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min)</span></div>
-<div class="block">Sets the minimum displayed value for this  <code>TimeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-896">setMin</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/LocalTime.html" title="class or interface in java.time" class="external-link">LocalTime</a>&nbsp;min)</span></div>
+<div class="block"><p>Sets the minimum displayed value for this  <code>TimeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>min</code> - The new value</dd>
@@ -1747,9 +1746,9 @@ properties.</div>
 <section class="detail" id="setSnapToTicks(boolean)">
 <h3>setSnapToTicks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-915">setSnapToTicks</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
-<div class="block">Sets the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-907">setSnapToTicks</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
+<div class="block"><p>Sets the flag that controls whether the thumbs will snap
+to the tick marks.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>flag</code> - <code>true</code> if the thumbs snaps to the tick marks,
@@ -1768,12 +1767,12 @@ marks.</div>
 <section class="detail" id="snapToTicksProperty()">
 <h3>snapToTicksProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-926">snapToTicksProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-918">snapToTicksProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>TimeSlider</code> should always be aligned with the
-tick marks. This is honored even if the tick marks are not shown.</p></div>
+thumbs of the <code>TimeSlider</code> should always be aligned with the tick marks.
+This is honoured even if the tick marks are not shown.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The property reference.</dd>
@@ -1792,7 +1791,7 @@ tick marks. This is honored even if the tick marks are not shown.</p></div>
 <section class="detail" id="timeZoneProperty()">
 <h3>timeZoneProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-934">timeZoneProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ReadOnlyObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ReadOnlyObjectProperty</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/TimeSlider.html#line-926">timeZoneProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the time
 zone that is used to determine the offset for the times.</p></div>
 <dl class="notes">

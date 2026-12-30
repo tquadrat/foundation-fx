@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2025 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -38,17 +38,17 @@ import javafx.stage.Window;
 import javafx.util.Callback;
 
 /**
- *  This class provides a fluent API to build an
- *  {@link Alert}.
+ *  <p>{@summary This class provides a fluent API to build an
+ *  {@link Alert}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: AlertBuilder.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: AlertBuilder.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.1
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( "ClassWithTooManyMethods" )
-@ClassVersion( sourceVersion = "$Id: AlertBuilder.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: AlertBuilder.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.1" )
 public class AlertBuilder
 {
@@ -56,12 +56,12 @@ public class AlertBuilder
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The alert instance to build.
+     *  <p>{@summary The alert instance to build.}</p>
      */
     private final Alert m_Alert;
 
     /**
-     *  Flag that prevents the re-use of the builder.
+     *  <p>{@summary Flag that prevents the re-use of the builder.}</p>
      */
     private boolean m_IsBuilt;
 
@@ -69,7 +69,7 @@ public class AlertBuilder
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code AlertBuilder}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  type    The type of the new alert.
      */
@@ -80,7 +80,7 @@ public class AlertBuilder
     }   //  AlertBuilder()
 
     /**
-     *  Creates a new instance of {@code AlertBuilder}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  type    The type of the new alert.
      *  @param  owner   The parent window for the alert.
@@ -117,7 +117,7 @@ public class AlertBuilder
     }   //  addEventFilter()
 
     /**
-     *  <p>{@summary Registers an even filter for the new alert.}</p>
+     *  <p>{@summary Registers an event filter for the new alert.}</p>
      *
      *  @param  <E> The event class of the filter.
      *  @param  eventType   The type of the events received by the filter.
@@ -139,7 +139,7 @@ public class AlertBuilder
     }   //  addEventFilter()
 
     /**
-     *  Returns the alert instance.
+     *  <p>{@summary Returns the alert instance.}</p>
      *
      *  @return The alert.
      *  @throws IllegalStateException   The method {@code build()} was already
@@ -155,11 +155,11 @@ public class AlertBuilder
     }   //  build()
 
     /**
-     *  Throws an
+     *  <p>{@summary Throws an
      *  {@link IllegalStateException}
      *  when
      *  {@link #m_IsBuilt}
-     *  is {@true}.
+     *  is {@true}.}</p>
      *
      *  @throws IllegalStateException
      *      {@link #m_IsBuilt}
@@ -171,9 +171,9 @@ public class AlertBuilder
     }   //  checkIsBuilt()
 
     /**
-     *  Builds the alert, calls
+     *  <p>{@summary Builds the alert, calls
      *  {@link Alert#showAndWait() showAndWait()}
-     *  on it and returns the result.
+     *  on it and returns the result.}</p>
      *
      *  @return {@true} if the alert was terminated with the
      *      {@linkplain ButtonType#OK Ok button}, {@false} in any other
@@ -225,7 +225,7 @@ public class AlertBuilder
      *  <p>This operation can be called repeatedly; each consecutive call will
      *  overwrite the value set by the previous one.</p>
      *
-     *  @param  dialogPane   The dialog pane; can be {@null}.
+     *  @param  dialogPane   The dialogue pane; can be {@null}.
      *  @return The builder reference.
      *  @throws IllegalStateException   The method
      *      {@link #build()}
@@ -467,7 +467,7 @@ public class AlertBuilder
     }   //  setOnShown()
 
     /**
-     *  Sets the parent window for the new alert.
+     *  <p>{@summary Sets the parent window for the new alert.}</p>
      *
      *  @param  owner   The parent window.
      *  @return The builder reference.

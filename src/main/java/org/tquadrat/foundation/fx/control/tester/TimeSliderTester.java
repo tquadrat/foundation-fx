@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2024 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -42,17 +42,17 @@ import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 /**
- *  Test bed for the custom control
- *  {@link TimeSlider}.
+ *  <p>{@summary Test bed for the custom control
+ *  {@link TimeSlider}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TimeSliderTester.java 1121 2024-03-16 16:51:23Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: TimeSliderTester.java 1363 2026-12-27 19:28:17Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( "UseOfSystemOutOrSystemErr" )
-@ClassVersion( sourceVersion = "$Id: TimeSliderTester.java 1121 2024-03-16 16:51:23Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TimeSliderTester.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = EXPERIMENTAL, since = "0.4.6" )
 @ProgramClass
 public final class TimeSliderTester extends Application
@@ -61,7 +61,7 @@ public final class TimeSliderTester extends Application
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The spacing.
+     *  <p>{@summary The spacing.}</p>
      */
      private final double m_Spacing = 7.5;
 
@@ -69,7 +69,8 @@ public final class TimeSliderTester extends Application
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The flag that tracks the assertion on/off status for this package.
+     *  <p>{@summary The flag that tracks the assertion on/off status for this
+     *  package.}</p>
      */
     private static boolean m_AssertionOn;
 
@@ -85,7 +86,7 @@ public final class TimeSliderTester extends Application
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code TimeSliderTester}.
+     *  <p>{@summary {@constructor}}</p>
      */
     public TimeSliderTester() { /* Just exists */ }
 
@@ -93,8 +94,8 @@ public final class TimeSliderTester extends Application
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Creates an advanced
-     *  {@link TimeSlider}.
+     *  <p>{@summary Creates an advanced
+     *  {@link TimeSlider}.}</p>
      *
      *  @param  root    The parent node.
      */
@@ -157,8 +158,8 @@ public final class TimeSliderTester extends Application
     }   //  createAdvancedTimeSlider()
 
     /**
-     *  Creates a
-     *  {@link TimeSlider}.
+     *  <p>{@summary Creates a
+     *  {@link TimeSlider}.}</p>
      *
      *  @param  root    The parent node.
      */
@@ -223,8 +224,8 @@ public final class TimeSliderTester extends Application
     }   //  createDateChangingTimeSlider()
 
     /**
-     *  Creates a simple
-     *  {@link TimeSlider}.
+     *  <p>{@summary Creates a simple
+     *  {@link TimeSlider}.}</p>
      *
      *  @param  root    The parent node.
      */
@@ -270,7 +271,7 @@ public final class TimeSliderTester extends Application
     }   //  createSimpleTimeSlider()
 
     /**
-     *  The program entry point.
+     *  <p>{@summary The program entry point.}</p>
      *
      *  @param  args    The command line arguments.
      */
@@ -291,7 +292,6 @@ public final class TimeSliderTester extends Application
     /**
      *  {@inheritDoc}
      */
-    @SuppressWarnings( "ProhibitedExceptionDeclared" )
     @Override
     public void start( final Stage primaryStage ) throws Exception
     {
@@ -305,7 +305,7 @@ public final class TimeSliderTester extends Application
         final var scene = new Scene( root, -1, -1 );
         primaryStage.setScene( scene );
         primaryStage.centerOnScreen();
-        primaryStage.setOnCloseRequest( $ -> out.println( "Done!" ) );
+        primaryStage.setOnCloseRequest( _ -> out.println( "Done!" ) );
 
         //---* Show the stage *--------------------------------------------
         primaryStage.show();

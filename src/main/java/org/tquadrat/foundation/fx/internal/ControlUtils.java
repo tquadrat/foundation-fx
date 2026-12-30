@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -27,43 +27,27 @@ import org.tquadrat.foundation.exception.PrivateConstructorForStaticClassCalledE
 import javafx.scene.Node;
 
 /**
- *  Helper functions for the implementation of
+ *  <p>{@summary Helper functions for the implementation of
  *  {@link javafx.scene.control.SkinBase Skin}s
  *  and
- *  {@link javafx.scene.control.Control Control}s.
+ *  {@link javafx.scene.control.Control Control}s.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ControlUtils.java 1112 2024-03-10 14:16:51Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: ControlUtils.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: ControlUtils.java 1112 2024-03-10 14:16:51Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: ControlUtils.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.6" )
 @UtilityClass
 public final class ControlUtils
 {
-        /*---------------*\
-    ====** Inner Classes **====================================================
-        \*---------------*/
-
-        /*-----------*\
-    ====** Constants **========================================================
-        \*-----------*/
-
-        /*------------*\
-    ====** Attributes **=======================================================
-        \*------------*/
-
-        /*------------------------*\
-    ====** Static Initialisations **===========================================
-        \*------------------------*/
-
         /*--------------*\
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  No instance allowed for this class!
+     *  <p>{@summary {@noInstance}}</p>
      */
     private ControlUtils() { throw new PrivateConstructorForStaticClassCalledError( ControlUtils.class ); }
 
@@ -71,7 +55,8 @@ public final class ControlUtils
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Moves the focus to the next node on the same hierarchy level.
+     *  <p>{@summary Moves the focus to the next node on the same hierarchy
+     *  level.}</p>
      *
      *  @param  node    The node that currently has the focus.
      */
@@ -90,7 +75,8 @@ public final class ControlUtils
     }   //  focusNextSibling()
 
     /**
-     *  Moves the focus to the previous node on the same hierarchy level.
+     *  <p>{@summary Moves the focus to the previous node on the same hierarchy
+     *  level.}</p>
      *
      *  @param  node    The node that currently has the focus.
      */

@@ -13,7 +13,7 @@
 <div class="source-container">
 <pre><span class="source-line-no">001</span><span id="line-1">/*</span>
 <span class="source-line-no">002</span><span id="line-2"> * ============================================================================</span>
-<span class="source-line-no">003</span><span id="line-3"> * Copyright © 2002-2022 by Thomas Thrien.</span>
+<span class="source-line-no">003</span><span id="line-3"> * Copyright © 2002-2026 by Thomas Thrien.</span>
 <span class="source-line-no">004</span><span id="line-4"> * All Rights Reserved.</span>
 <span class="source-line-no">005</span><span id="line-5"> * ============================================================================</span>
 <span class="source-line-no">006</span><span id="line-6"> * Licensed to the public under the agreements of the GNU Lesser General Public</span>
@@ -46,18 +46,18 @@
 <span class="source-line-no">033</span><span id="line-33">import javafx.stage.Stage;</span>
 <span class="source-line-no">034</span><span id="line-34"></span>
 <span class="source-line-no">035</span><span id="line-35">/**</span>
-<span class="source-line-no">036</span><span id="line-36"> *  The abstract base class for user data beans that can be used with several</span>
-<span class="source-line-no">037</span><span id="line-37"> *  JavaFX entities.</span>
+<span class="source-line-no">036</span><span id="line-36"> *  &lt;p&gt;{@summary The abstract base class for user data beans that can be used</span>
+<span class="source-line-no">037</span><span id="line-37"> *  with several JavaFX entities.}&lt;/p&gt;</span>
 <span class="source-line-no">038</span><span id="line-38"> *</span>
 <span class="source-line-no">039</span><span id="line-39"> *  @param  &lt;A&gt; The class of the JavaFX application.</span>
 <span class="source-line-no">040</span><span id="line-40"> *</span>
-<span class="source-line-no">041</span><span id="line-41"> *  @version $Id: FXUserDataBean.java 1258 2026-06-04 18:33:06Z tquadrat $</span>
-<span class="source-line-no">042</span><span id="line-42"> *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org</span>
+<span class="source-line-no">041</span><span id="line-41"> *  @version $Id: FXUserDataBean.java 1362 2026-12-27 10:22:01Z tquadrat $</span>
+<span class="source-line-no">042</span><span id="line-42"> *  @author Thomas Thrien - thomas.thrien@tquadrat.org</span>
 <span class="source-line-no">043</span><span id="line-43"> *  @UMLGraph.link</span>
 <span class="source-line-no">044</span><span id="line-44"> *  @since 0.1.0</span>
 <span class="source-line-no">045</span><span id="line-45"> */</span>
 <span class="source-line-no">046</span><span id="line-46">@SuppressWarnings( "AbstractClassWithoutAbstractMethods" )</span>
-<span class="source-line-no">047</span><span id="line-47">@ClassVersion( sourceVersion = "$Id: FXUserDataBean.java 1258 2026-06-04 18:33:06Z tquadrat $" )</span>
+<span class="source-line-no">047</span><span id="line-47">@ClassVersion( sourceVersion = "$Id: FXUserDataBean.java 1362 2026-12-27 10:22:01Z tquadrat $" )</span>
 <span class="source-line-no">048</span><span id="line-48">@API( status = INTERNAL, since = "0.1.0" )</span>
 <span class="source-line-no">049</span><span id="line-49">public abstract sealed class FXUserDataBean&lt;A extends Application&gt;</span>
 <span class="source-line-no">050</span><span id="line-50">    permits SceneUserData</span>
@@ -66,23 +66,23 @@
 <span class="source-line-no">053</span><span id="line-53">    ====** Attributes **=======================================================</span>
 <span class="source-line-no">054</span><span id="line-54">        \*------------*/</span>
 <span class="source-line-no">055</span><span id="line-55">    /**</span>
-<span class="source-line-no">056</span><span id="line-56">     *  A reference to the application's main class.</span>
+<span class="source-line-no">056</span><span id="line-56">     *  &lt;p&gt;{@summary A reference to the application's main class.}&lt;/p&gt;</span>
 <span class="source-line-no">057</span><span id="line-57">     */</span>
 <span class="source-line-no">058</span><span id="line-58">    private final A m_Application;</span>
 <span class="source-line-no">059</span><span id="line-59"></span>
 <span class="source-line-no">060</span><span id="line-60">    /**</span>
-<span class="source-line-no">061</span><span id="line-61">     *  The URL for the application's main CSS file.</span>
+<span class="source-line-no">061</span><span id="line-61">     *  &lt;p&gt;{@summary The URL for the application's main CSS file.}&lt;/p&gt;</span>
 <span class="source-line-no">062</span><span id="line-62">     */</span>
 <span class="source-line-no">063</span><span id="line-63">    @SuppressWarnings( "OptionalUsedAsFieldOrParameterType" )</span>
 <span class="source-line-no">064</span><span id="line-64">    private Optional&lt;URL&gt; m_ApplicationCSS = Optional.empty();</span>
 <span class="source-line-no">065</span><span id="line-65"></span>
 <span class="source-line-no">066</span><span id="line-66">    /**</span>
-<span class="source-line-no">067</span><span id="line-67">     *  A reference to the application's primary stage.</span>
+<span class="source-line-no">067</span><span id="line-67">     *  &lt;p&gt;{@summary A reference to the application's primary stage.}&lt;/p&gt;</span>
 <span class="source-line-no">068</span><span id="line-68">     */</span>
 <span class="source-line-no">069</span><span id="line-69">    private final Stage m_PrimaryStage;</span>
 <span class="source-line-no">070</span><span id="line-70"></span>
 <span class="source-line-no">071</span><span id="line-71">    /**</span>
-<span class="source-line-no">072</span><span id="line-72">     *  The additional properties.</span>
+<span class="source-line-no">072</span><span id="line-72">     *  &lt;p&gt;{@summary The additional properties.}&lt;/p&gt;</span>
 <span class="source-line-no">073</span><span id="line-73">     */</span>
 <span class="source-line-no">074</span><span id="line-74">    private final Map&lt;String,Object&gt; m_Properties = new TreeMap&lt;&gt;();</span>
 <span class="source-line-no">075</span><span id="line-75"></span>
@@ -90,7 +90,7 @@
 <span class="source-line-no">077</span><span id="line-77">    ====** Constructors **=====================================================</span>
 <span class="source-line-no">078</span><span id="line-78">        \*--------------*/</span>
 <span class="source-line-no">079</span><span id="line-79">    /**</span>
-<span class="source-line-no">080</span><span id="line-80">     *  Creates a new {@code FXUserDataBean} instance.</span>
+<span class="source-line-no">080</span><span id="line-80">     *  &lt;p&gt;{@summary {@constructor}}&lt;/p&gt;</span>
 <span class="source-line-no">081</span><span id="line-81">     *</span>
 <span class="source-line-no">082</span><span id="line-82">     *  @param  application The reference for the application's main class.</span>
 <span class="source-line-no">083</span><span id="line-83">     *  @param  primaryStage    The reference for the application's primary</span>
@@ -106,85 +106,88 @@
 <span class="source-line-no">093</span><span id="line-93">    ====** Methods **==========================================================</span>
 <span class="source-line-no">094</span><span id="line-94">        \*---------*/</span>
 <span class="source-line-no">095</span><span id="line-95">    /**</span>
-<span class="source-line-no">096</span><span id="line-96">     *  Returns the reference to the application's main class.</span>
-<span class="source-line-no">097</span><span id="line-97">     *</span>
-<span class="source-line-no">098</span><span id="line-98">     *  @return The application class.</span>
-<span class="source-line-no">099</span><span id="line-99">     */</span>
-<span class="source-line-no">100</span><span id="line-100">    public final A getApplication() { return m_Application; }</span>
-<span class="source-line-no">101</span><span id="line-101"></span>
-<span class="source-line-no">102</span><span id="line-102">    /**</span>
-<span class="source-line-no">103</span><span id="line-103">     *  Returns the URL for tha application's main CSS file.</span>
-<span class="source-line-no">104</span><span id="line-104">     *</span>
-<span class="source-line-no">105</span><span id="line-105">     *  @return An instance of</span>
-<span class="source-line-no">106</span><span id="line-106">     *      {@link Optional}</span>
-<span class="source-line-no">107</span><span id="line-107">     *      that holds the CSS URL.</span>
-<span class="source-line-no">108</span><span id="line-108">     */</span>
-<span class="source-line-no">109</span><span id="line-109">    public final Optional&lt;URL&gt; getApplicationCSS() { return m_ApplicationCSS; }</span>
-<span class="source-line-no">110</span><span id="line-110"></span>
-<span class="source-line-no">111</span><span id="line-111">    /**</span>
-<span class="source-line-no">112</span><span id="line-112">     *  Returns the reference to the application's primary stage.</span>
-<span class="source-line-no">113</span><span id="line-113">     *</span>
-<span class="source-line-no">114</span><span id="line-114">     *  @return The primary stage</span>
-<span class="source-line-no">115</span><span id="line-115">     */</span>
-<span class="source-line-no">116</span><span id="line-116">    public final Stage getPrimaryStage() { return m_PrimaryStage; }</span>
-<span class="source-line-no">117</span><span id="line-117"></span>
-<span class="source-line-no">118</span><span id="line-118">    /**</span>
-<span class="source-line-no">119</span><span id="line-119">     *  Returns the property with the given name.</span>
-<span class="source-line-no">120</span><span id="line-120">     *</span>
-<span class="source-line-no">121</span><span id="line-121">     *  @param  name    The name of the property.</span>
-<span class="source-line-no">122</span><span id="line-122">     *  @return An instance of</span>
-<span class="source-line-no">123</span><span id="line-123">     *      {@link Optional}</span>
-<span class="source-line-no">124</span><span id="line-124">     *      that holds the property.</span>
-<span class="source-line-no">125</span><span id="line-125">     */</span>
-<span class="source-line-no">126</span><span id="line-126">    public final Optional&lt;Object&gt; getProperty( final String name )</span>
-<span class="source-line-no">127</span><span id="line-127">    {</span>
-<span class="source-line-no">128</span><span id="line-128">        final var retValue = Optional.ofNullable( m_Properties.get( requireNotEmptyArgument( name, "name" ) ) );</span>
-<span class="source-line-no">129</span><span id="line-129"></span>
-<span class="source-line-no">130</span><span id="line-130">        //---* Done *----------------------------------------------------------</span>
-<span class="source-line-no">131</span><span id="line-131">        return retValue;</span>
-<span class="source-line-no">132</span><span id="line-132">    }   //  getProperty()</span>
-<span class="source-line-no">133</span><span id="line-133"></span>
-<span class="source-line-no">134</span><span id="line-134">    /**</span>
-<span class="source-line-no">135</span><span id="line-135">     *  Checks whether a property with the given name exists.</span>
-<span class="source-line-no">136</span><span id="line-136">     *</span>
-<span class="source-line-no">137</span><span id="line-137">     *  @param  name    The name of the property.</span>
-<span class="source-line-no">138</span><span id="line-138">     *  @return {@true} if there is a property with the given name (that</span>
-<span class="source-line-no">139</span><span id="line-139">     *      can still be {@null}), {@false} otherwise.</span>
-<span class="source-line-no">140</span><span id="line-140">     */</span>
-<span class="source-line-no">141</span><span id="line-141">    public final boolean hasProperty( final String name ) { return m_Properties.containsKey( requireNotEmptyArgument( name, "name" ) ); }</span>
-<span class="source-line-no">142</span><span id="line-142"></span>
-<span class="source-line-no">143</span><span id="line-143">    /**</span>
-<span class="source-line-no">144</span><span id="line-144">     *  Removes the property with the given name; nothing happens if there is</span>
-<span class="source-line-no">145</span><span id="line-145">     *  no property with the given name.</span>
-<span class="source-line-no">146</span><span id="line-146">     *</span>
-<span class="source-line-no">147</span><span id="line-147">     *  @param  name    The name of the property.</span>
-<span class="source-line-no">148</span><span id="line-148">     */</span>
-<span class="source-line-no">149</span><span id="line-149">    public final void removeProperty( final String name ) { m_Properties.remove( requireNotEmptyArgument( name, "name" ) ); }</span>
-<span class="source-line-no">150</span><span id="line-150"></span>
-<span class="source-line-no">151</span><span id="line-151">    /**</span>
-<span class="source-line-no">152</span><span id="line-152">     *  Sets the URL for the application's CSS file.</span>
-<span class="source-line-no">153</span><span id="line-153">     *</span>
-<span class="source-line-no">154</span><span id="line-154">     *  @param  cssURL  The URL for the CSS file.</span>
-<span class="source-line-no">155</span><span id="line-155">     */</span>
-<span class="source-line-no">156</span><span id="line-156">    public final void setApplicationCSS( final URL cssURL ) { m_ApplicationCSS = Optional.of( requireNonNullArgument( cssURL, "cssURL" ) ); }</span>
-<span class="source-line-no">157</span><span id="line-157"></span>
-<span class="source-line-no">158</span><span id="line-158">    /**</span>
-<span class="source-line-no">159</span><span id="line-159">     *  Sets the property with the given name to the given value.</span>
-<span class="source-line-no">160</span><span id="line-160">     *</span>
-<span class="source-line-no">161</span><span id="line-161">     *  @param  name    The name of the property.</span>
-<span class="source-line-no">162</span><span id="line-162">     *  @param  value   The new value of the property; this can be</span>
-<span class="source-line-no">163</span><span id="line-163">     *      {@null}.</span>
-<span class="source-line-no">164</span><span id="line-164">     */</span>
-<span class="source-line-no">165</span><span id="line-165">    public final void setProperty( final String name, final Object value )</span>
-<span class="source-line-no">166</span><span id="line-166">    {</span>
-<span class="source-line-no">167</span><span id="line-167">        m_Properties.put( requireNotEmptyArgument( name, "name" ), value );</span>
-<span class="source-line-no">168</span><span id="line-168">    }   //  setProperty()</span>
-<span class="source-line-no">169</span><span id="line-169">}</span>
-<span class="source-line-no">170</span><span id="line-170">//  class FXUserDataBean</span>
-<span class="source-line-no">171</span><span id="line-171"></span>
-<span class="source-line-no">172</span><span id="line-172">/*</span>
-<span class="source-line-no">173</span><span id="line-173"> *  End of File</span>
-<span class="source-line-no">174</span><span id="line-174"> */</span>
+<span class="source-line-no">096</span><span id="line-96">     *  &lt;p&gt;{@summary Returns the reference to the application's main</span>
+<span class="source-line-no">097</span><span id="line-97">     *  class.}&lt;/p&gt;</span>
+<span class="source-line-no">098</span><span id="line-98">     *</span>
+<span class="source-line-no">099</span><span id="line-99">     *  @return The application class.</span>
+<span class="source-line-no">100</span><span id="line-100">     */</span>
+<span class="source-line-no">101</span><span id="line-101">    public final A getApplication() { return m_Application; }</span>
+<span class="source-line-no">102</span><span id="line-102"></span>
+<span class="source-line-no">103</span><span id="line-103">    /**</span>
+<span class="source-line-no">104</span><span id="line-104">     *  &lt;p&gt;{@summary Returns the URL for tha application's main CSS file.}&lt;/p&gt;</span>
+<span class="source-line-no">105</span><span id="line-105">     *</span>
+<span class="source-line-no">106</span><span id="line-106">     *  @return An instance of</span>
+<span class="source-line-no">107</span><span id="line-107">     *      {@link Optional}</span>
+<span class="source-line-no">108</span><span id="line-108">     *      that holds the CSS URL.</span>
+<span class="source-line-no">109</span><span id="line-109">     */</span>
+<span class="source-line-no">110</span><span id="line-110">    public final Optional&lt;URL&gt; getApplicationCSS() { return m_ApplicationCSS; }</span>
+<span class="source-line-no">111</span><span id="line-111"></span>
+<span class="source-line-no">112</span><span id="line-112">    /**</span>
+<span class="source-line-no">113</span><span id="line-113">     *  &lt;p&gt;{@summary Returns the reference to the application's primary</span>
+<span class="source-line-no">114</span><span id="line-114">     *  stage.}&lt;/p&gt;</span>
+<span class="source-line-no">115</span><span id="line-115">     *</span>
+<span class="source-line-no">116</span><span id="line-116">     *  @return The primary stage</span>
+<span class="source-line-no">117</span><span id="line-117">     */</span>
+<span class="source-line-no">118</span><span id="line-118">    public final Stage getPrimaryStage() { return m_PrimaryStage; }</span>
+<span class="source-line-no">119</span><span id="line-119"></span>
+<span class="source-line-no">120</span><span id="line-120">    /**</span>
+<span class="source-line-no">121</span><span id="line-121">     *  &lt;p&gt;{@summary Returns the property with the given name.}&lt;/p&gt;</span>
+<span class="source-line-no">122</span><span id="line-122">     *</span>
+<span class="source-line-no">123</span><span id="line-123">     *  @param  name    The name of the property.</span>
+<span class="source-line-no">124</span><span id="line-124">     *  @return An instance of</span>
+<span class="source-line-no">125</span><span id="line-125">     *      {@link Optional}</span>
+<span class="source-line-no">126</span><span id="line-126">     *      that holds the property.</span>
+<span class="source-line-no">127</span><span id="line-127">     */</span>
+<span class="source-line-no">128</span><span id="line-128">    public final Optional&lt;Object&gt; getProperty( final String name )</span>
+<span class="source-line-no">129</span><span id="line-129">    {</span>
+<span class="source-line-no">130</span><span id="line-130">        final var retValue = Optional.ofNullable( m_Properties.get( requireNotEmptyArgument( name, "name" ) ) );</span>
+<span class="source-line-no">131</span><span id="line-131"></span>
+<span class="source-line-no">132</span><span id="line-132">        //---* Done *----------------------------------------------------------</span>
+<span class="source-line-no">133</span><span id="line-133">        return retValue;</span>
+<span class="source-line-no">134</span><span id="line-134">    }   //  getProperty()</span>
+<span class="source-line-no">135</span><span id="line-135"></span>
+<span class="source-line-no">136</span><span id="line-136">    /**</span>
+<span class="source-line-no">137</span><span id="line-137">     *  &lt;p&gt;{@summary Checks whether a property with the given name exists.}&lt;/p&gt;</span>
+<span class="source-line-no">138</span><span id="line-138">     *</span>
+<span class="source-line-no">139</span><span id="line-139">     *  @param  name    The name of the property.</span>
+<span class="source-line-no">140</span><span id="line-140">     *  @return {@true} if there is a property with the given name (that</span>
+<span class="source-line-no">141</span><span id="line-141">     *      can still be {@null}), {@false} otherwise.</span>
+<span class="source-line-no">142</span><span id="line-142">     */</span>
+<span class="source-line-no">143</span><span id="line-143">    public final boolean hasProperty( final String name ) { return m_Properties.containsKey( requireNotEmptyArgument( name, "name" ) ); }</span>
+<span class="source-line-no">144</span><span id="line-144"></span>
+<span class="source-line-no">145</span><span id="line-145">    /**</span>
+<span class="source-line-no">146</span><span id="line-146">     *  &lt;p&gt;{@summary Removes the property with the given name; nothing happens</span>
+<span class="source-line-no">147</span><span id="line-147">     *  if there is no property with the given name.}&lt;/p&gt;</span>
+<span class="source-line-no">148</span><span id="line-148">     *</span>
+<span class="source-line-no">149</span><span id="line-149">     *  @param  name    The name of the property.</span>
+<span class="source-line-no">150</span><span id="line-150">     */</span>
+<span class="source-line-no">151</span><span id="line-151">    public final void removeProperty( final String name ) { m_Properties.remove( requireNotEmptyArgument( name, "name" ) ); }</span>
+<span class="source-line-no">152</span><span id="line-152"></span>
+<span class="source-line-no">153</span><span id="line-153">    /**</span>
+<span class="source-line-no">154</span><span id="line-154">     *  &lt;p&gt;{@summary Sets the URL for the application's CSS file.}&lt;/p&gt;</span>
+<span class="source-line-no">155</span><span id="line-155">     *</span>
+<span class="source-line-no">156</span><span id="line-156">     *  @param  cssURL  The URL for the CSS file.</span>
+<span class="source-line-no">157</span><span id="line-157">     */</span>
+<span class="source-line-no">158</span><span id="line-158">    public final void setApplicationCSS( final URL cssURL ) { m_ApplicationCSS = Optional.of( requireNonNullArgument( cssURL, "cssURL" ) ); }</span>
+<span class="source-line-no">159</span><span id="line-159"></span>
+<span class="source-line-no">160</span><span id="line-160">    /**</span>
+<span class="source-line-no">161</span><span id="line-161">     *  &lt;p&gt;{@summary Sets the property with the given name to the given</span>
+<span class="source-line-no">162</span><span id="line-162">     *  value.}&lt;/p&gt;</span>
+<span class="source-line-no">163</span><span id="line-163">     *</span>
+<span class="source-line-no">164</span><span id="line-164">     *  @param  name    The name of the property.</span>
+<span class="source-line-no">165</span><span id="line-165">     *  @param  value   The new value of the property; this can be</span>
+<span class="source-line-no">166</span><span id="line-166">     *      {@null}.</span>
+<span class="source-line-no">167</span><span id="line-167">     */</span>
+<span class="source-line-no">168</span><span id="line-168">    public final void setProperty( final String name, final Object value )</span>
+<span class="source-line-no">169</span><span id="line-169">    {</span>
+<span class="source-line-no">170</span><span id="line-170">        m_Properties.put( requireNotEmptyArgument( name, "name" ), value );</span>
+<span class="source-line-no">171</span><span id="line-171">    }   //  setProperty()</span>
+<span class="source-line-no">172</span><span id="line-172">}</span>
+<span class="source-line-no">173</span><span id="line-173">//  class FXUserDataBean</span>
+<span class="source-line-no">174</span><span id="line-174"></span>
+<span class="source-line-no">175</span><span id="line-175">/*</span>
+<span class="source-line-no">176</span><span id="line-176"> *  End of File</span>
+<span class="source-line-no">177</span><span id="line-177"> */</span>
 
 
 

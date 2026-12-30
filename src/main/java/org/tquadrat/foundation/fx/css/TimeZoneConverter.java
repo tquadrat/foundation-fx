@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -33,18 +33,18 @@ import javafx.css.StyleConverter;
 import javafx.scene.text.Font;
 
 /**
- *  An implementation of
+ *  <p>{@summary An implementation of
  *  {@link javafx.css.StyleConverter}
  *  for time zones (more precise, for
- *  {@link ZoneId}s).
+ *  {@link ZoneId}s).}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TimeZoneConverter.java 1116 2024-03-13 15:44:33Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: TimeZoneConverter.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: TimeZoneConverter.java 1116 2024-03-13 15:44:33Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TimeZoneConverter.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.6" )
 public final class TimeZoneConverter extends StyleConverter<String,ZoneId>
 {
@@ -52,31 +52,32 @@ public final class TimeZoneConverter extends StyleConverter<String,ZoneId>
     ====** Inner Classes **====================================================
         \*---------------*/
     /**
-     *  The instance holder for this class.
+     *  <p>{@summary The instance holder for this class.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: TimeZoneConverter.java 1116 2024-03-13 15:44:33Z tquadrat $
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @version $Id: TimeZoneConverter.java 1362 2026-12-27 10:22:01Z tquadrat $
      *  @since 0.4.6
      */
-    @ClassVersion( sourceVersion = "$Id: TimeZoneConverter.java 1116 2024-03-13 15:44:33Z tquadrat $" )
+    @SuppressWarnings( "NewClassNamingConvention" )
+    @ClassVersion( sourceVersion = "$Id: TimeZoneConverter.java 1362 2026-12-27 10:22:01Z tquadrat $" )
     @API( status = INTERNAL, since = "0.4.6" )
     @UtilityClass
     private static final class Holder
     {
             /*------------------------*\
-        ====** Static Initialisations **===========================================
+        ====** Static Initialisations **=======================================
             \*------------------------*/
         /**
-         *  The one and only instance of
-         *  {@link TimeZoneConverter}.
+         *  <p>{@summary The one and only instance of
+         *  {@link TimeZoneConverter}.}</p>
          */
         static final TimeZoneConverter INSTANCE = new TimeZoneConverter();
 
             /*--------------*\
-        ====** Constructors **=====================================================
+        ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  No instance allowed for this class!
+         *  <p>{@summary {@noInstance}}</p>
          */
         private Holder() { throw new PrivateConstructorForStaticClassCalledError( Holder.class ); }
     }
@@ -86,7 +87,7 @@ public final class TimeZoneConverter extends StyleConverter<String,ZoneId>
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code TimeZoneConverter}.
+     *  <p>{@summary {@constructor}}</p>
      */
     private TimeZoneConverter() { /* Just exists */ }
 
@@ -99,15 +100,15 @@ public final class TimeZoneConverter extends StyleConverter<String,ZoneId>
     @Override
     public final ZoneId convert( final ParsedValue<String,ZoneId> value, final Font font )
     {
-        final var retValue = retrieveCachedZoneId( (String) value.getValue(), getZoneIdAliasMap() );
+        final var retValue = retrieveCachedZoneId( value.getValue(), getZoneIdAliasMap() );
 
         //---* Done *----------------------------------------------------------
         return retValue;
     }   //  convert()
 
     /**
-     *  Returns a reference to the one and only instance of
-     *   {@code TimeZoneConverter}.
+     *  <p>{@summary Returns a reference to the one and only instance of
+     *  {@code TimeZoneConverter}.}</p>
      *
      *  @return The time zone converter.
      */

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -51,18 +51,18 @@ import javafx.scene.layout.StackPane;
 import javafx.util.Callback;
 
 /**
- *  The skin for instances of
- *  {@link RangeSlider}.
+ *  <p>{@summary The skin for instances of
+ *  {@link RangeSlider}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @inspired  {@href https://controlsfx.github.io/ ControlsFX Project}
- *  @version $Id: RangeSliderSkin.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: RangeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( {"ClassWithTooManyFields", "ClassWithTooManyMethods", "OverlyComplexClass"} )
-@ClassVersion( sourceVersion = "$Id: RangeSliderSkin.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: RangeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = STABLE, since = "0.4.6" )
 public class RangeSliderSkin extends SkinBase<RangeSlider>
 {
@@ -70,17 +70,17 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     ====** Inner Classes **====================================================
         \*---------------*/
     /**
-     *  The indicators for the focus owners.
+     *  <p>{@summary The indicators for the focus owners.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
      *  @inspired  {@href https://controlsfx.github.io/ ControlsFX Project}
-     *  @version $Id: RangeSliderSkin.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @version $Id: RangeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $
      *  @since 0.4.6
      *
      *  @UMLGraph.link
      */
     @SuppressWarnings( "ProtectedInnerClass" )
-    @ClassVersion( sourceVersion = "$Id: RangeSliderSkin.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: RangeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $" )
     @API( status = INTERNAL, since = "0.4.6" )
     protected static enum FocusedChild
     {
@@ -88,44 +88,44 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
         ====** Enum Declaration **=============================================
             \*------------------*/
         /**
-         *  The focus is on the low thumb.
+         *  <p>{@summary The focus is on the low thumb.}</p>
          */
         LOW_THUMB,
 
         /**
-         *  The focus is on the high thump.
+         *  <p>{@summary The focus is on the high thump.}</p>
          */
         HIGH_THUMB,
 
         /**
-         *  The focus is on the range bar.
+         *  <p>{@summary The focus is on the range bar.}</p>
          */
         RANGE_BAR,
 
         /**
-         *  None of the elements of the
+         *  <p>{@summary None of the elements of the
          *  {@link RangeSlider}
-         *  does currently have the focus.
+         *  does currently have the focus.}</p>
          */
-        NONE
+        @SuppressWarnings( "FieldNamingConvention" ) NONE
     }
     //  enum FocusedChild
 
     /**
-     *  The implementation of
+     *  <p>{@summary The implementation of
      *  {@link StackPane}
      *  that is used for the thumbs of a
      *  {@link RangeSlider}
-     *  instance.
+     *  instance.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
      *  @inspired  {@href https://controlsfx.github.io/ ControlsFX Project}
-     *  @version $Id: RangeSliderSkin.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @version $Id: RangeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $
      *  @since 0.4.6
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: RangeSliderSkin.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: RangeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $" )
     @API( status = INTERNAL, since = "0.4.6" )
     private static final class ThumbPane extends StackPane
     {
@@ -133,7 +133,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  Creates a new instance of {@code ThumbPane}.
+         *  <p>{@summary {@constructor}}</p>
          */
         public ThumbPane() { super(); }
 
@@ -141,7 +141,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
         ====** Methods **======================================================
             \*---------*/
         /**
-         *  Sets the focus.
+         *  <p>{@summary Sets the focus.}</p>
          *
          *  @param  flag    {@true} if this instance has the focus,
          *      {@false} if not.
@@ -154,100 +154,103 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The current focus owner.
+     *  <p>{@summary The current focus owner.}</p>
      */
     private FocusedChild m_CurrentFocus = LOW_THUMB;
 
     /**
-     *  The high thumb itself.
+     *  <p>{@summary The high thumb itself.}</p>
      */
     private ThumbPane m_HighThumb;
 
     /**
-     *  The low thumb itself.
+     *  <p>{@summary The low thumb itself.}</p>
      */
     private ThumbPane m_LowThumb;
 
     /**
-     *  The position for the low thumb.
+     *  <p>{@summary The position for the low thumb.}</p>
      */
     private double m_LowThumbPos;
 
     /**
-     *  The orientation for the {@code RangeSlider}.
+     *  <p>{@summary The orientation for the
+     *  {@link RangeSlider}.}</p>
      */
     private Orientation m_Orientation;
 
     /**
-     *  Used as a temp value for low and high thumbs.
+     *  <p>{@summary Used as a temp value for low and high thumbs.}</p>
      */
     private double m_PreDragPos;
 
     /**
-     *  The
+     *  <p>{@summary The
      *  {@link #m_PreDragPos}
-     *  in skin coordinates.
+     *  in skin coordinates.}</p>
      */
     private Point2D m_PreDragThumbPoint;
 
     /**
-     *  The bar between the two thumbs, can be dragged.
+     *  <p>{@summary The bar between the two thumbs, can be dragged.}</p>
      */
     private StackPane m_RangeBar;
 
     /**
-     *  The end of the range.
+     *  <p>{@summary The end of the range.}</p>
      */
     private double m_RangeEnd;
 
     /**
-     *  The start of the range.
+     *  <p>{@summary The start of the range.}</p>
      */
     private double m_RangeStart;
 
     /**
-     *  The callback for the value selection.
+     *  <p>{@summary The callback for the value selection.}</p>
      */
     private Callback<Void,FocusedChild> m_SelectedValue;
 
     /**
-     *  The flag that indicates whether the tick marks are shown or not.
+     *  <p>{@summary The flag that indicates whether the tick marks are shown
+     *  or not.}</p>
      */
     private boolean m_ShowTickMarks;
 
     /**
-     *  The height of the thumbs.
+     *  <p>{@summary The height of the thumbs.}</p>
      */
     @SuppressWarnings( "FieldCanBeLocal" )
     private double m_ThumbHeight;
 
     /**
-     *  The width of the thumbs.
+     *  <p>{@summary The width of the thumbs.}</p>
      */
     private double m_ThumbWidth;
 
     /**
-     *  The tick line.
+     *  <p>{@summary The tick line.}</p>
      */
     private NumberAxis m_TickLine = null;
 
     /**
-     *  The container that represents the slider track.
+     *  <p>{@summary The container that represents the slider track.}</p>
      */
     private StackPane m_Track;
 
     /**
-     *  The length of the track.
+     *  <p>{@summary The length of the track.}</p>
      */
     private double m_TrackLength;
 
     /**
-     *  The start of the track.
+     *  <p>{@summary The start of the track.}</p>
      */
     private double m_TrackStart;
 
     /**
-     *  The width of the gap between the slider track and the tick line.
+     *  <p>{@summary The width of the gap between the slider track and the tick
+     *  line.}</p>
      */
     @SuppressWarnings( {"MagicNumber", "FieldMayBeFinal"} )
     private double m_TrackToTickGap = 2.0;
@@ -256,7 +259,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code RangeSliderSkin}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  control The control for which this Skin should attach to.
      */
@@ -271,7 +274,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
         initHighThumb();
         initRangeBar();
 
-        registerChangeListener( control.lowValueProperty(), $ ->
+        registerChangeListener( control.lowValueProperty(), _ ->
         {
             positionLowThumb();
             if( isHorizontal() )
@@ -283,7 +286,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
                 m_RangeBar.resize( m_RangeBar.getWidth(), m_RangeEnd - m_RangeStart );
             }
         } );
-        registerChangeListener( control.highValueProperty(), $ ->
+        registerChangeListener( control.highValueProperty(), _ ->
         {
             positionHighThumb();
             if( isHorizontal() )
@@ -295,7 +298,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
                 m_RangeBar.resizeRelocate( m_RangeBar.getLayoutX(), m_RangeStart, m_RangeBar.getWidth(), m_RangeEnd - m_RangeStart );
             }
         } );
-        registerChangeListener( control.minProperty(), $ ->
+        registerChangeListener( control.minProperty(), _ ->
         {
             if( m_ShowTickMarks && nonNull( m_TickLine ) )
             {
@@ -303,7 +306,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
             }
             getSkinnable().requestLayout();
         } );
-        registerChangeListener( control.maxProperty(), $ ->
+        registerChangeListener( control.maxProperty(), _ ->
         {
             if( m_ShowTickMarks && nonNull( m_TickLine ) )
             {
@@ -311,7 +314,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
             }
             getSkinnable().requestLayout();
         } );
-        registerChangeListener( control.orientationProperty(), $ ->
+        registerChangeListener( control.orientationProperty(), _ ->
         {
             m_Orientation = getSkinnable().getOrientation();
             if( m_ShowTickMarks && nonNull( m_TickLine ) )
@@ -321,10 +324,10 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
             getSkinnable().requestLayout();
         } );
         registerChangeListener( control.showTickMarksProperty(),
-            $ -> setShowTickMarks( getSkinnable().isShowTickMarks(), getSkinnable().isShowTickLabels() ) );
+            _ -> setShowTickMarks( getSkinnable().isShowTickMarks(), getSkinnable().isShowTickLabels() ) );
         registerChangeListener( control.showTickLabelsProperty(),
-            $ -> setShowTickMarks( getSkinnable().isShowTickMarks(), getSkinnable().isShowTickLabels() ) );
-        registerChangeListener( control.majorTickUnitProperty(), $ ->
+            _ -> setShowTickMarks( getSkinnable().isShowTickMarks(), getSkinnable().isShowTickLabels() ) );
+        registerChangeListener( control.majorTickUnitProperty(), _ ->
         {
             if( nonNull( m_TickLine ) )
             {
@@ -332,7 +335,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
                 getSkinnable().requestLayout();
             }
         } );
-        registerChangeListener( control.minorTickCountProperty(), $ ->
+        registerChangeListener( control.minorTickCountProperty(), _ ->
         {
             if( nonNull( m_TickLine ) )
             {
@@ -341,23 +344,19 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
             }
         } );
 
-        //noinspection LambdaParameterNamingConvention
-        m_LowThumb.focusedProperty().addListener( ($1,$2,hasFocus) ->
+        m_LowThumb.focusedProperty().addListener( (_,_,hasFocus) ->
         {
             if( hasFocus ) m_CurrentFocus = LOW_THUMB;
         } );
-        //noinspection LambdaParameterNamingConvention
-        m_HighThumb.focusedProperty().addListener( ($1,$2,hasFocus) ->
+        m_HighThumb.focusedProperty().addListener( (_,_,hasFocus) ->
         {
             if( hasFocus ) m_CurrentFocus = HIGH_THUMB;
         } );
-        //noinspection LambdaParameterNamingConvention
-        m_RangeBar.focusedProperty().addListener( ($1,$2,hasFocus) ->
+        m_RangeBar.focusedProperty().addListener( (_,_,hasFocus) ->
         {
             if( hasFocus ) m_CurrentFocus = RANGE_BAR;
         } );
-        //noinspection LambdaParameterNamingConvention
-        control.focusedProperty().addListener( ($1,$2,hasFocus) ->
+        control.focusedProperty().addListener( (_,_,hasFocus) ->
         {
             if( hasFocus )
             {
@@ -462,18 +461,18 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
          * Set up a callback to indicate which thumb is currently selected
          * (via enum).
          */
-        setSelectedValue( $ -> m_CurrentFocus );
+        setSelectedValue( _ -> m_CurrentFocus );
     }   //  RangeSliderSkin()
 
         /*---------*\
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Calculates the increment/decrement value that is used by
+     *  <p>{@summary Calculates the increment/decrement value that is used by
      *  {@link #incrementValue()}
      *  and
      *  {@link #decrementValue()}
-     *  to move the thumps.
+     *  to move the thumps.}</p>
      *
      *  @return The increment value (that is also used decrement the position
      *      values for the thumbs).
@@ -597,7 +596,8 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  computePrefWidth()
 
     /**
-     *  Adjusts the range bar's position after it was released.
+     *  <p>{@summary Adjusts the range bar's position after it was
+     *  released.}</p>
      */
     private void confirmRange()
     {
@@ -616,9 +616,9 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  confirmRange()
 
     /**
-     *  Moves the selected thumb in the direction to the
+     *  <p>{@summary Moves the selected thumb in the direction to the
      *  {@link RangeSlider#getMin() min}
-     *  value.
+     *  value.}</p>
      */
     private final void decrementValue()
     {
@@ -651,7 +651,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  decrementValue()
 
     /**
-     *  Responds to the END key.
+     *  <p>{@summary Responds to the END key.}</p>
      */
     private final void end()
     {
@@ -660,13 +660,13 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  end()
 
     /**
-     *  Returns the difference between
+     *  <p>{@summary Returns the difference between
      *  {@link RangeSlider#getMax()}
      *  and
      *  {@link RangeSlider#getMin()},
      *  but if they have the same value, 1.0 is returned instead of 0.0 because
      *  otherwise the division where the result value can be used will return
-     *  {@link Double#NaN}.
+     *  {@link Double#NaN}.}</p>
      *
      *  @return The difference.
      */
@@ -680,10 +680,10 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  getMaxMinusMinNoZero()
 
     /**
-     *  Updates the
+     *  <p>{@summary Updates the
      *  {@linkplain RangeSlider#highValueProperty() high value}
      *  based on the new position of the high thumb after it was dragged with
-     *  the mouse.
+     *  the mouse.}</p>
      *
      *  @param  ignoredMouseEvent   The mouse event.
      *  @param  position    The mouse position on the track with 0.0 being the
@@ -691,8 +691,8 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
      */
     private final void highThumbDragged( final MouseEvent ignoredMouseEvent, final double position )
     {
-        final var rangeSliderlider = getSkinnable();
-        rangeSliderlider.setHighValue( clamp( rangeSliderlider.getMin(), position * (rangeSliderlider.getMax() - rangeSliderlider.getMin()) + rangeSliderlider.getMin(), rangeSliderlider.getMax() ) );
+        final var rangeSlider = getSkinnable();
+        rangeSlider.setHighValue( clamp( rangeSlider.getMin(), position * (rangeSlider.getMax() - rangeSlider.getMin()) + rangeSlider.getMin(), rangeSlider.getMax() ) );
     }   //  highThumbDragged()
 
     /**
@@ -713,9 +713,9 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  highThumbPressed()
 
     /**
-     *  Adjusts the
+     *  <p>{@summary Adjusts the
      *  {@linkplain RangeSlider#highValueProperty() high value}
-     *  when the high thumb is released.
+     *  when the high thumb is released.}</p>
      *
      *  @param  mouseEvent  The mouse event.
      */
@@ -730,7 +730,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  highThumbReleased()
 
     /**
-     *  Responds to the HOME key.
+     *  <p>{@summary Responds to the HOME key.}</p>
      */
     private final void home()
     {
@@ -739,9 +739,9 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  home()
 
     /**
-     *  Moves the selected thumb in the direction to the
+     *  <p>{@summary Moves the selected thumb in the direction to the
      *  {@link RangeSlider#getMax() max}
-     *  value.
+     *  value.}</p>
      */
     private final void incrementValue()
     {
@@ -902,15 +902,15 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
             moveRange( delta );
         } );
 
-        m_RangeBar.setOnMouseReleased( $ -> confirmRange() );
+        m_RangeBar.setOnMouseReleased( _ -> confirmRange() );
         getChildren().add( m_RangeBar );
     }   //  initRangeBar()
 
     /**
-     *  Checks whether the orientation of the
+     *  <p>{@summary Checks whether the orientation of the
      *  {@link RangeSlider}
      *  is
-     *  {@linkplain Orientation#HORIZONTAL horizontal}.
+     *  {@linkplain Orientation#HORIZONTAL horizontal}.}</p>
      *
      *  @return {@true} if the orientation is
      *      {@link Orientation#HORIZONTAL},
@@ -1032,10 +1032,10 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  layoutChildren()
 
     /**
-     *  Updates the
+     *  <p>{@summary Updates the
      *  {@linkplain RangeSlider#lowValueProperty() low value}
      *  based on the new position of the low thumb after it was dragged with
-     *  the mouse.
+     *  the mouse.}</p>
      *
      *  @param  ignoredMouseEvent   The mouse event.
      *  @param  position    The mouse position on the track with 0.0 being the
@@ -1072,9 +1072,9 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  lowThumbPressed()
 
     /**
-     *  Adjusts the
+     *  <p>{@summary Adjusts the
      *  {@linkplain RangeSlider#lowValueProperty() low value}
-     *  when the low thumb is released.
+     *  when the low thumb is released.}</p>
      *
      *  @param  mouseEvent  The mouse event.
      */
@@ -1089,7 +1089,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  lowThumbReleased()
 
     /**
-     *  Calculates the minimum length for the track.
+     *  <p>{@summary Calculates the minimum length for the track.}</p>
      *
      *  @return The minimum track length.
      */
@@ -1102,7 +1102,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  minTrackLength()
 
     /**
-     *  Sets the new positions after a move of the range bar.
+     *  <p>{@summary Sets the new positions after a move of the range bar.}</p>
      *
      *  @param  position    The new position.
      */
@@ -1136,7 +1136,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  moveRange()
 
     /**
-     *  Called whenever either
+     *  <p>{@summary Called whenever either
      *  {@link RangeSlider#getMin() min},
      *  {@link RangeSlider#getMax() max}
      *  or
@@ -1145,7 +1145,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
      *  {@link ThumbPane#setLayoutX(double)}
      *  and
      *  {@link ThumbPane#setLayoutY(double)}
-     *  is recomputed.
+     *  is recomputed.}</p>
      */
     private final void positionHighThumb()
     {
@@ -1182,7 +1182,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  positionHighThumb()
 
     /**
-     *  Called whenever either
+     *  <p>{@summary Called whenever either
      *  {@link RangeSlider#getMin() min},
      *  {@link RangeSlider#getMax() max}
      *  or
@@ -1191,7 +1191,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
      *  {@link ThumbPane#setLayoutX(double)}
      *  and
      *  {@link ThumbPane#setLayoutY(double)}
-     *  is recomputed.
+     *  is recomputed.}</p>
      */
     private final void positionLowThumb()
     {
@@ -1217,7 +1217,7 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  positionLowThumb()
 
     /**
-     *  Implements the inverted orientation.
+     *  <p>{@summary Implements the inverted orientation.}</p>
      *
      *  @param  node    A reference to the node.
      *  @param  rtlMethod   The function that has to be used for an orientation
@@ -1237,8 +1237,8 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  rtl()
 
     /**
-     *  Set up a callback to indicate which thumb is currently selected
-     *  (via enum).
+     *  <p>{@summary Set up a callback to indicate which thumb is currently selected
+     *  (via enum).}</p>
      *
      *  @param  callback    The callback.
      */
@@ -1302,7 +1302,8 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  setShowTickMarks()
 
     /**
-     *  Adjusts the position of a thumb to the nearest tick mark.
+     *  <p>{@summary Adjusts the position of a thumb to the nearest tick
+     *  mark.}</p>
      *
      *  @param  calculatedPosition  The calculated raw position.
      *  @return The adjusted position.
@@ -1326,11 +1327,12 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
     }   //  snapValueToTicks(
 
     /**
-     *  Invoked by the
+     *  <p>{@summary Invoked by the
      *  {@link RangeSlider}'s
      *  {@link Skin}
      *  implementation whenever a mouse press occurs on the &quot;track&quot;
-     *  of the slider. This will cause the thumb to be moved by some amount.
+     *  of the slider.} This will cause the thumb to be moved by some
+     *  amount.</p>
      *
      *  @param  ignoredMouseEvent   The mouse event.
      *  @param  position    The relative mouse position on the track, with 0.0
@@ -1338,7 +1340,6 @@ public class RangeSliderSkin extends SkinBase<RangeSlider>
      */
     private final void trackPress( final MouseEvent ignoredMouseEvent, final double position )
     {
-
         final var rangeSlider = getSkinnable();
         //---* If not already focused, request focus *-------------------------
         if( !rangeSlider.isFocused() )  rangeSlider.requestFocus();

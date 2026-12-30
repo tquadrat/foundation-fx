@@ -13,7 +13,7 @@
 <div class="source-container">
 <pre><span class="source-line-no">001</span><span id="line-1">/*</span>
 <span class="source-line-no">002</span><span id="line-2"> * ============================================================================</span>
-<span class="source-line-no">003</span><span id="line-3"> * Copyright © 2002-2024 by Thomas Thrien.</span>
+<span class="source-line-no">003</span><span id="line-3"> * Copyright © 2002-2026 by Thomas Thrien.</span>
 <span class="source-line-no">004</span><span id="line-4"> * All Rights Reserved.</span>
 <span class="source-line-no">005</span><span id="line-5"> * ============================================================================</span>
 <span class="source-line-no">006</span><span id="line-6"> * Licensed to the public under the agreements of the GNU Lesser General Public</span>
@@ -55,17 +55,17 @@
 <span class="source-line-no">042</span><span id="line-42">import javafx.stage.Stage;</span>
 <span class="source-line-no">043</span><span id="line-43"></span>
 <span class="source-line-no">044</span><span id="line-44">/**</span>
-<span class="source-line-no">045</span><span id="line-45"> *  Test bed for the custom control</span>
-<span class="source-line-no">046</span><span id="line-46"> *  {@link TimeSlider}.</span>
+<span class="source-line-no">045</span><span id="line-45"> *  &lt;p&gt;{@summary Test bed for the custom control</span>
+<span class="source-line-no">046</span><span id="line-46"> *  {@link TimeSlider}.}&lt;/p&gt;</span>
 <span class="source-line-no">047</span><span id="line-47"> *</span>
-<span class="source-line-no">048</span><span id="line-48"> *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org</span>
-<span class="source-line-no">049</span><span id="line-49"> *  @version $Id: TimeSliderTester.java 1121 2024-03-16 16:51:23Z tquadrat $</span>
+<span class="source-line-no">048</span><span id="line-48"> *  @author Thomas Thrien - thomas.thrien@tquadrat.org</span>
+<span class="source-line-no">049</span><span id="line-49"> *  @version $Id: TimeSliderTester.java 1363 2026-12-27 19:28:17Z tquadrat $</span>
 <span class="source-line-no">050</span><span id="line-50"> *  @since 0.4.6</span>
 <span class="source-line-no">051</span><span id="line-51"> *</span>
 <span class="source-line-no">052</span><span id="line-52"> *  @UMLGraph.link</span>
 <span class="source-line-no">053</span><span id="line-53"> */</span>
 <span class="source-line-no">054</span><span id="line-54">@SuppressWarnings( "UseOfSystemOutOrSystemErr" )</span>
-<span class="source-line-no">055</span><span id="line-55">@ClassVersion( sourceVersion = "$Id: TimeSliderTester.java 1121 2024-03-16 16:51:23Z tquadrat $" )</span>
+<span class="source-line-no">055</span><span id="line-55">@ClassVersion( sourceVersion = "$Id: TimeSliderTester.java 1363 2026-12-27 19:28:17Z tquadrat $" )</span>
 <span class="source-line-no">056</span><span id="line-56">@API( status = EXPERIMENTAL, since = "0.4.6" )</span>
 <span class="source-line-no">057</span><span id="line-57">@ProgramClass</span>
 <span class="source-line-no">058</span><span id="line-58">public final class TimeSliderTester extends Application</span>
@@ -74,7 +74,7 @@
 <span class="source-line-no">061</span><span id="line-61">    ====** Attributes **=======================================================</span>
 <span class="source-line-no">062</span><span id="line-62">        \*------------*/</span>
 <span class="source-line-no">063</span><span id="line-63">    /**</span>
-<span class="source-line-no">064</span><span id="line-64">     *  The spacing.</span>
+<span class="source-line-no">064</span><span id="line-64">     *  &lt;p&gt;{@summary The spacing.}&lt;/p&gt;</span>
 <span class="source-line-no">065</span><span id="line-65">     */</span>
 <span class="source-line-no">066</span><span id="line-66">     private final double m_Spacing = 7.5;</span>
 <span class="source-line-no">067</span><span id="line-67"></span>
@@ -82,229 +82,229 @@
 <span class="source-line-no">069</span><span id="line-69">    ====** Static Initialisations **===========================================</span>
 <span class="source-line-no">070</span><span id="line-70">        \*------------------------*/</span>
 <span class="source-line-no">071</span><span id="line-71">    /**</span>
-<span class="source-line-no">072</span><span id="line-72">     *  The flag that tracks the assertion on/off status for this package.</span>
-<span class="source-line-no">073</span><span id="line-73">     */</span>
-<span class="source-line-no">074</span><span id="line-74">    private static boolean m_AssertionOn;</span>
-<span class="source-line-no">075</span><span id="line-75"></span>
-<span class="source-line-no">076</span><span id="line-76">    static</span>
-<span class="source-line-no">077</span><span id="line-77">    {</span>
-<span class="source-line-no">078</span><span id="line-78">        //---* Determine the assertion status *--------------------------------</span>
-<span class="source-line-no">079</span><span id="line-79">        m_AssertionOn = false;</span>
-<span class="source-line-no">080</span><span id="line-80">        //noinspection AssertWithSideEffects,PointlessBooleanExpression,NestedAssignment</span>
-<span class="source-line-no">081</span><span id="line-81">        assert (m_AssertionOn = true) == true : "Assertion is switched off";</span>
-<span class="source-line-no">082</span><span id="line-82">    }</span>
-<span class="source-line-no">083</span><span id="line-83"></span>
-<span class="source-line-no">084</span><span id="line-84">        /*--------------*\</span>
-<span class="source-line-no">085</span><span id="line-85">    ====** Constructors **=====================================================</span>
-<span class="source-line-no">086</span><span id="line-86">        \*--------------*/</span>
-<span class="source-line-no">087</span><span id="line-87">    /**</span>
-<span class="source-line-no">088</span><span id="line-88">     *  Creates a new instance of {@code TimeSliderTester}.</span>
-<span class="source-line-no">089</span><span id="line-89">     */</span>
-<span class="source-line-no">090</span><span id="line-90">    public TimeSliderTester() { /* Just exists */ }</span>
-<span class="source-line-no">091</span><span id="line-91"></span>
-<span class="source-line-no">092</span><span id="line-92">        /*---------*\</span>
-<span class="source-line-no">093</span><span id="line-93">    ====** Methods **==========================================================</span>
-<span class="source-line-no">094</span><span id="line-94">        \*---------*/</span>
-<span class="source-line-no">095</span><span id="line-95">    /**</span>
-<span class="source-line-no">096</span><span id="line-96">     *  Creates an advanced</span>
-<span class="source-line-no">097</span><span id="line-97">     *  {@link TimeSlider}.</span>
-<span class="source-line-no">098</span><span id="line-98">     *</span>
-<span class="source-line-no">099</span><span id="line-99">     *  @param  root    The parent node.</span>
-<span class="source-line-no">100</span><span id="line-100">     */</span>
-<span class="source-line-no">101</span><span id="line-101">    private final void createAdvancedTimeSlider( final Pane root )</span>
-<span class="source-line-no">102</span><span id="line-102">    {</span>
-<span class="source-line-no">103</span><span id="line-103">        final var lowValue = OffsetDateTime.now()</span>
-<span class="source-line-no">104</span><span id="line-104">            .withHour( 8 )</span>
-<span class="source-line-no">105</span><span id="line-105">            .withMinute( 0 )</span>
-<span class="source-line-no">106</span><span id="line-106">            .withSecond( 0 )</span>
-<span class="source-line-no">107</span><span id="line-107">            .withNano( 0 )</span>
-<span class="source-line-no">108</span><span id="line-108">            .toOffsetTime();</span>
-<span class="source-line-no">109</span><span id="line-109">        final var highValue = OffsetDateTime.now()</span>
-<span class="source-line-no">110</span><span id="line-110">            .withHour( 17 )</span>
-<span class="source-line-no">111</span><span id="line-111">            .withMinute( 0 )</span>
-<span class="source-line-no">112</span><span id="line-112">            .withSecond( 0 )</span>
-<span class="source-line-no">113</span><span id="line-113">            .withNano( 0 )</span>
-<span class="source-line-no">114</span><span id="line-114">            .toOffsetTime();</span>
-<span class="source-line-no">115</span><span id="line-115"></span>
-<span class="source-line-no">116</span><span id="line-116">        final var paramBox = new HBox();</span>
-<span class="source-line-no">117</span><span id="line-117">        paramBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">118</span><span id="line-118">        paramBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">119</span><span id="line-119">        root.getChildren().add( paramBox );</span>
-<span class="source-line-no">120</span><span id="line-120">        final var min = new TextField();</span>
-<span class="source-line-no">121</span><span id="line-121">        final var max = new TextField();</span>
-<span class="source-line-no">122</span><span id="line-122">        paramBox.getChildren().addAll( min, max );</span>
-<span class="source-line-no">123</span><span id="line-123"></span>
-<span class="source-line-no">124</span><span id="line-124">        final var sliderBox = new HBox();</span>
-<span class="source-line-no">125</span><span id="line-125">        sliderBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">126</span><span id="line-126">        sliderBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">127</span><span id="line-127">        root.getChildren().add( sliderBox );</span>
-<span class="source-line-no">128</span><span id="line-128"></span>
-<span class="source-line-no">129</span><span id="line-129">        final var timeSlider = new TimeSlider();</span>
-<span class="source-line-no">130</span><span id="line-130"></span>
-<span class="source-line-no">131</span><span id="line-131">        timeSlider.setLowValue( lowValue );</span>
-<span class="source-line-no">132</span><span id="line-132">        timeSlider.setHighValue( highValue );</span>
-<span class="source-line-no">133</span><span id="line-133">        timeSlider.setGranularity( Granularity.ONE_HOUR );</span>
-<span class="source-line-no">134</span><span id="line-134"></span>
-<span class="source-line-no">135</span><span id="line-135">        timeSlider.setMinWidth( 600.0 );</span>
-<span class="source-line-no">136</span><span id="line-136">        timeSlider.setPrefWidth( USE_COMPUTED_SIZE );</span>
-<span class="source-line-no">137</span><span id="line-137">        timeSlider.setMaxWidth( Double.MAX_VALUE );</span>
-<span class="source-line-no">138</span><span id="line-138">        sliderBox.getChildren().add( timeSlider );</span>
-<span class="source-line-no">139</span><span id="line-139">        min.textProperty().set( format( "%s", timeSlider.getMin() ) );</span>
-<span class="source-line-no">140</span><span id="line-140">        max.textProperty().set( format( "%s", timeSlider.getMax() ) );</span>
-<span class="source-line-no">141</span><span id="line-141"></span>
-<span class="source-line-no">142</span><span id="line-142">        final var fieldBox = new HBox();</span>
-<span class="source-line-no">143</span><span id="line-143">        fieldBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">144</span><span id="line-144">        fieldBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">145</span><span id="line-145">        root.getChildren().add( fieldBox );</span>
-<span class="source-line-no">146</span><span id="line-146"></span>
-<span class="source-line-no">147</span><span id="line-147">        final var low = new TextField();</span>
-<span class="source-line-no">148</span><span id="line-148">        final var lowValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getLowValue() ), timeSlider.lowValueProperty() );</span>
-<span class="source-line-no">149</span><span id="line-149">        low.textProperty().bind( lowValueBinding );</span>
-<span class="source-line-no">150</span><span id="line-150">        final var range = new TextField();</span>
-<span class="source-line-no">151</span><span id="line-151">        final var durationBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getDuration() ), timeSlider.durationProperty() );</span>
-<span class="source-line-no">152</span><span id="line-152">        range.textProperty().bind( durationBinding );</span>
-<span class="source-line-no">153</span><span id="line-153">        final var high = new TextField();</span>
-<span class="source-line-no">154</span><span id="line-154">        final var highValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getHighValue() ), timeSlider.highValueProperty() );</span>
-<span class="source-line-no">155</span><span id="line-155">        high.textProperty().bind( highValueBinding );</span>
-<span class="source-line-no">156</span><span id="line-156">        fieldBox.getChildren().addAll( low, range, high );</span>
-<span class="source-line-no">157</span><span id="line-157">    }   //  createAdvancedTimeSlider()</span>
-<span class="source-line-no">158</span><span id="line-158"></span>
-<span class="source-line-no">159</span><span id="line-159">    /**</span>
-<span class="source-line-no">160</span><span id="line-160">     *  Creates a</span>
-<span class="source-line-no">161</span><span id="line-161">     *  {@link TimeSlider}.</span>
-<span class="source-line-no">162</span><span id="line-162">     *</span>
-<span class="source-line-no">163</span><span id="line-163">     *  @param  root    The parent node.</span>
-<span class="source-line-no">164</span><span id="line-164">     */</span>
-<span class="source-line-no">165</span><span id="line-165">    private final void createDateChangingTimeSlider( final Pane root )</span>
-<span class="source-line-no">166</span><span id="line-166">    {</span>
-<span class="source-line-no">167</span><span id="line-167">        final var lowValue = OffsetDateTime.now()</span>
-<span class="source-line-no">168</span><span id="line-168">            .withHour( 8 )</span>
-<span class="source-line-no">169</span><span id="line-169">            .withMinute( 0 )</span>
-<span class="source-line-no">170</span><span id="line-170">            .withSecond( 0 )</span>
-<span class="source-line-no">171</span><span id="line-171">            .withNano( 0 )</span>
-<span class="source-line-no">172</span><span id="line-172">            .toOffsetTime();</span>
-<span class="source-line-no">173</span><span id="line-173">        final var highValue = OffsetDateTime.now()</span>
-<span class="source-line-no">174</span><span id="line-174">            .withHour( 17 )</span>
-<span class="source-line-no">175</span><span id="line-175">            .withMinute( 0 )</span>
-<span class="source-line-no">176</span><span id="line-176">            .withSecond( 0 )</span>
-<span class="source-line-no">177</span><span id="line-177">            .withNano( 0 )</span>
-<span class="source-line-no">178</span><span id="line-178">            .toOffsetTime();</span>
-<span class="source-line-no">179</span><span id="line-179"></span>
-<span class="source-line-no">180</span><span id="line-180">        final var paramBox = new HBox();</span>
-<span class="source-line-no">181</span><span id="line-181">        paramBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">182</span><span id="line-182">        paramBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">183</span><span id="line-183">        root.getChildren().add( paramBox );</span>
-<span class="source-line-no">184</span><span id="line-184">        final var date = new DatePicker();</span>
-<span class="source-line-no">185</span><span id="line-185">        final var min = new TextField();</span>
-<span class="source-line-no">186</span><span id="line-186">        final var max = new TextField();</span>
-<span class="source-line-no">187</span><span id="line-187">        paramBox.getChildren().addAll( date, min, max );</span>
-<span class="source-line-no">188</span><span id="line-188"></span>
-<span class="source-line-no">189</span><span id="line-189">        final var sliderBox = new HBox();</span>
-<span class="source-line-no">190</span><span id="line-190">        sliderBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">191</span><span id="line-191">        sliderBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">192</span><span id="line-192">        root.getChildren().add( sliderBox );</span>
-<span class="source-line-no">193</span><span id="line-193"></span>
-<span class="source-line-no">194</span><span id="line-194">        final var timeSlider = new TimeSlider();</span>
-<span class="source-line-no">195</span><span id="line-195"></span>
-<span class="source-line-no">196</span><span id="line-196">        timeSlider.setLowValue( lowValue );</span>
-<span class="source-line-no">197</span><span id="line-197">        timeSlider.setHighValue( highValue );</span>
-<span class="source-line-no">198</span><span id="line-198">        timeSlider.setGranularity( Granularity.ONE_HOUR );</span>
-<span class="source-line-no">199</span><span id="line-199"></span>
-<span class="source-line-no">200</span><span id="line-200">        timeSlider.setMinWidth( 600.0 );</span>
-<span class="source-line-no">201</span><span id="line-201">        timeSlider.setPrefWidth( USE_COMPUTED_SIZE );</span>
-<span class="source-line-no">202</span><span id="line-202">        timeSlider.setMaxWidth( Double.MAX_VALUE );</span>
-<span class="source-line-no">203</span><span id="line-203">        sliderBox.getChildren().add( timeSlider );</span>
-<span class="source-line-no">204</span><span id="line-204">        date.valueProperty().bindBidirectional( timeSlider.dayProperty() );</span>
-<span class="source-line-no">205</span><span id="line-205">        min.textProperty().set( format( "%s", timeSlider.getMin() ) );</span>
-<span class="source-line-no">206</span><span id="line-206">        max.textProperty().set( format( "%s", timeSlider.getMax() ) );</span>
-<span class="source-line-no">207</span><span id="line-207"></span>
-<span class="source-line-no">208</span><span id="line-208">        final var fieldBox = new HBox();</span>
-<span class="source-line-no">209</span><span id="line-209">        fieldBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">210</span><span id="line-210">        fieldBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">211</span><span id="line-211">        root.getChildren().add( fieldBox );</span>
-<span class="source-line-no">212</span><span id="line-212"></span>
-<span class="source-line-no">213</span><span id="line-213">        final var low = new TextField();</span>
-<span class="source-line-no">214</span><span id="line-214">        final var lowValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getLowValue() ), timeSlider.lowValueProperty() );</span>
-<span class="source-line-no">215</span><span id="line-215">        low.textProperty().bind( lowValueBinding );</span>
-<span class="source-line-no">216</span><span id="line-216">        final var range = new TextField();</span>
-<span class="source-line-no">217</span><span id="line-217">        final var durationBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getDuration() ), timeSlider.durationProperty() );</span>
-<span class="source-line-no">218</span><span id="line-218">        range.textProperty().bind( durationBinding );</span>
-<span class="source-line-no">219</span><span id="line-219">        final var high = new TextField();</span>
-<span class="source-line-no">220</span><span id="line-220">        final var highValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getHighValue() ), timeSlider.highValueProperty() );</span>
-<span class="source-line-no">221</span><span id="line-221">        high.textProperty().bind( highValueBinding );</span>
-<span class="source-line-no">222</span><span id="line-222">        fieldBox.getChildren().addAll( low, range, high );</span>
-<span class="source-line-no">223</span><span id="line-223">    }   //  createDateChangingTimeSlider()</span>
-<span class="source-line-no">224</span><span id="line-224"></span>
-<span class="source-line-no">225</span><span id="line-225">    /**</span>
-<span class="source-line-no">226</span><span id="line-226">     *  Creates a simple</span>
-<span class="source-line-no">227</span><span id="line-227">     *  {@link TimeSlider}.</span>
-<span class="source-line-no">228</span><span id="line-228">     *</span>
-<span class="source-line-no">229</span><span id="line-229">     *  @param  root    The parent node.</span>
-<span class="source-line-no">230</span><span id="line-230">     */</span>
-<span class="source-line-no">231</span><span id="line-231">    private final void createDefaultTimeSlider( final Pane root )</span>
-<span class="source-line-no">232</span><span id="line-232">    {</span>
-<span class="source-line-no">233</span><span id="line-233">        final var paramBox = new HBox();</span>
-<span class="source-line-no">234</span><span id="line-234">        paramBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">235</span><span id="line-235">        paramBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">236</span><span id="line-236">        root.getChildren().add( paramBox );</span>
-<span class="source-line-no">237</span><span id="line-237">        final var min = new TextField();</span>
-<span class="source-line-no">238</span><span id="line-238">        final var max = new TextField();</span>
-<span class="source-line-no">239</span><span id="line-239">        paramBox.getChildren().addAll( min, max );</span>
-<span class="source-line-no">240</span><span id="line-240"></span>
-<span class="source-line-no">241</span><span id="line-241">        final var sliderBox = new HBox();</span>
-<span class="source-line-no">242</span><span id="line-242">        sliderBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">243</span><span id="line-243">        sliderBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">244</span><span id="line-244">        root.getChildren().add( sliderBox );</span>
-<span class="source-line-no">245</span><span id="line-245"></span>
-<span class="source-line-no">246</span><span id="line-246">        final var timeSlider = new TimeSlider();</span>
-<span class="source-line-no">247</span><span id="line-247"></span>
-<span class="source-line-no">248</span><span id="line-248">        timeSlider.setMinWidth( 600.0 );</span>
-<span class="source-line-no">249</span><span id="line-249">        timeSlider.setPrefWidth( USE_COMPUTED_SIZE );</span>
-<span class="source-line-no">250</span><span id="line-250">        timeSlider.setMaxWidth( Double.MAX_VALUE );</span>
-<span class="source-line-no">251</span><span id="line-251">        sliderBox.getChildren().add( timeSlider );</span>
-<span class="source-line-no">252</span><span id="line-252">        min.textProperty().set( format( "%s", timeSlider.getMin() ) );</span>
-<span class="source-line-no">253</span><span id="line-253">        max.textProperty().set( format( "%s", timeSlider.getMax() ) );</span>
-<span class="source-line-no">254</span><span id="line-254"></span>
-<span class="source-line-no">255</span><span id="line-255">        final var fieldBox = new HBox();</span>
-<span class="source-line-no">256</span><span id="line-256">        fieldBox.setSpacing( m_Spacing );</span>
-<span class="source-line-no">257</span><span id="line-257">        fieldBox.setPadding( new Insets( m_Spacing ) );</span>
-<span class="source-line-no">258</span><span id="line-258">        root.getChildren().add( fieldBox );</span>
-<span class="source-line-no">259</span><span id="line-259"></span>
-<span class="source-line-no">260</span><span id="line-260">        final var low = new TextField();</span>
-<span class="source-line-no">261</span><span id="line-261">        final var lowValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getLowValue() ), timeSlider.lowValueProperty() );</span>
-<span class="source-line-no">262</span><span id="line-262">        low.textProperty().bind( lowValueBinding );</span>
-<span class="source-line-no">263</span><span id="line-263">        final var range = new TextField();</span>
-<span class="source-line-no">264</span><span id="line-264">        final var durationBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getDuration() ), timeSlider.durationProperty() );</span>
-<span class="source-line-no">265</span><span id="line-265">        range.textProperty().bind( durationBinding );</span>
-<span class="source-line-no">266</span><span id="line-266">        final var high = new TextField();</span>
-<span class="source-line-no">267</span><span id="line-267">        final var highValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getHighValue() ), timeSlider.highValueProperty() );</span>
-<span class="source-line-no">268</span><span id="line-268">        high.textProperty().bind( highValueBinding );</span>
-<span class="source-line-no">269</span><span id="line-269">        fieldBox.getChildren().addAll( low, range, high );</span>
-<span class="source-line-no">270</span><span id="line-270">    }   //  createSimpleTimeSlider()</span>
-<span class="source-line-no">271</span><span id="line-271"></span>
-<span class="source-line-no">272</span><span id="line-272">    /**</span>
-<span class="source-line-no">273</span><span id="line-273">     *  The program entry point.</span>
-<span class="source-line-no">274</span><span id="line-274">     *</span>
-<span class="source-line-no">275</span><span id="line-275">     *  @param  args    The command line arguments.</span>
-<span class="source-line-no">276</span><span id="line-276">     */</span>
-<span class="source-line-no">277</span><span id="line-277">    public static final void main( final String... args )</span>
-<span class="source-line-no">278</span><span id="line-278">    {</span>
-<span class="source-line-no">279</span><span id="line-279">        out.printf( "Assertion is %s%n".formatted( m_AssertionOn ? "ON" : "OFF" ) );</span>
-<span class="source-line-no">280</span><span id="line-280"></span>
-<span class="source-line-no">281</span><span id="line-281">        try</span>
-<span class="source-line-no">282</span><span id="line-282">        {</span>
-<span class="source-line-no">283</span><span id="line-283">            launch( args );</span>
-<span class="source-line-no">284</span><span id="line-284">        }</span>
-<span class="source-line-no">285</span><span id="line-285">        catch( final Throwable t )</span>
-<span class="source-line-no">286</span><span id="line-286">        {</span>
-<span class="source-line-no">287</span><span id="line-287">            t.printStackTrace( err );</span>
-<span class="source-line-no">288</span><span id="line-288">        }</span>
-<span class="source-line-no">289</span><span id="line-289">    }   //  main()</span>
-<span class="source-line-no">290</span><span id="line-290"></span>
-<span class="source-line-no">291</span><span id="line-291">    /**</span>
-<span class="source-line-no">292</span><span id="line-292">     *  {@inheritDoc}</span>
-<span class="source-line-no">293</span><span id="line-293">     */</span>
-<span class="source-line-no">294</span><span id="line-294">    @SuppressWarnings( "ProhibitedExceptionDeclared" )</span>
+<span class="source-line-no">072</span><span id="line-72">     *  &lt;p&gt;{@summary The flag that tracks the assertion on/off status for this</span>
+<span class="source-line-no">073</span><span id="line-73">     *  package.}&lt;/p&gt;</span>
+<span class="source-line-no">074</span><span id="line-74">     */</span>
+<span class="source-line-no">075</span><span id="line-75">    private static boolean m_AssertionOn;</span>
+<span class="source-line-no">076</span><span id="line-76"></span>
+<span class="source-line-no">077</span><span id="line-77">    static</span>
+<span class="source-line-no">078</span><span id="line-78">    {</span>
+<span class="source-line-no">079</span><span id="line-79">        //---* Determine the assertion status *--------------------------------</span>
+<span class="source-line-no">080</span><span id="line-80">        m_AssertionOn = false;</span>
+<span class="source-line-no">081</span><span id="line-81">        //noinspection AssertWithSideEffects,PointlessBooleanExpression,NestedAssignment</span>
+<span class="source-line-no">082</span><span id="line-82">        assert (m_AssertionOn = true) == true : "Assertion is switched off";</span>
+<span class="source-line-no">083</span><span id="line-83">    }</span>
+<span class="source-line-no">084</span><span id="line-84"></span>
+<span class="source-line-no">085</span><span id="line-85">        /*--------------*\</span>
+<span class="source-line-no">086</span><span id="line-86">    ====** Constructors **=====================================================</span>
+<span class="source-line-no">087</span><span id="line-87">        \*--------------*/</span>
+<span class="source-line-no">088</span><span id="line-88">    /**</span>
+<span class="source-line-no">089</span><span id="line-89">     *  &lt;p&gt;{@summary {@constructor}}&lt;/p&gt;</span>
+<span class="source-line-no">090</span><span id="line-90">     */</span>
+<span class="source-line-no">091</span><span id="line-91">    public TimeSliderTester() { /* Just exists */ }</span>
+<span class="source-line-no">092</span><span id="line-92"></span>
+<span class="source-line-no">093</span><span id="line-93">        /*---------*\</span>
+<span class="source-line-no">094</span><span id="line-94">    ====** Methods **==========================================================</span>
+<span class="source-line-no">095</span><span id="line-95">        \*---------*/</span>
+<span class="source-line-no">096</span><span id="line-96">    /**</span>
+<span class="source-line-no">097</span><span id="line-97">     *  &lt;p&gt;{@summary Creates an advanced</span>
+<span class="source-line-no">098</span><span id="line-98">     *  {@link TimeSlider}.}&lt;/p&gt;</span>
+<span class="source-line-no">099</span><span id="line-99">     *</span>
+<span class="source-line-no">100</span><span id="line-100">     *  @param  root    The parent node.</span>
+<span class="source-line-no">101</span><span id="line-101">     */</span>
+<span class="source-line-no">102</span><span id="line-102">    private final void createAdvancedTimeSlider( final Pane root )</span>
+<span class="source-line-no">103</span><span id="line-103">    {</span>
+<span class="source-line-no">104</span><span id="line-104">        final var lowValue = OffsetDateTime.now()</span>
+<span class="source-line-no">105</span><span id="line-105">            .withHour( 8 )</span>
+<span class="source-line-no">106</span><span id="line-106">            .withMinute( 0 )</span>
+<span class="source-line-no">107</span><span id="line-107">            .withSecond( 0 )</span>
+<span class="source-line-no">108</span><span id="line-108">            .withNano( 0 )</span>
+<span class="source-line-no">109</span><span id="line-109">            .toOffsetTime();</span>
+<span class="source-line-no">110</span><span id="line-110">        final var highValue = OffsetDateTime.now()</span>
+<span class="source-line-no">111</span><span id="line-111">            .withHour( 17 )</span>
+<span class="source-line-no">112</span><span id="line-112">            .withMinute( 0 )</span>
+<span class="source-line-no">113</span><span id="line-113">            .withSecond( 0 )</span>
+<span class="source-line-no">114</span><span id="line-114">            .withNano( 0 )</span>
+<span class="source-line-no">115</span><span id="line-115">            .toOffsetTime();</span>
+<span class="source-line-no">116</span><span id="line-116"></span>
+<span class="source-line-no">117</span><span id="line-117">        final var paramBox = new HBox();</span>
+<span class="source-line-no">118</span><span id="line-118">        paramBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">119</span><span id="line-119">        paramBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">120</span><span id="line-120">        root.getChildren().add( paramBox );</span>
+<span class="source-line-no">121</span><span id="line-121">        final var min = new TextField();</span>
+<span class="source-line-no">122</span><span id="line-122">        final var max = new TextField();</span>
+<span class="source-line-no">123</span><span id="line-123">        paramBox.getChildren().addAll( min, max );</span>
+<span class="source-line-no">124</span><span id="line-124"></span>
+<span class="source-line-no">125</span><span id="line-125">        final var sliderBox = new HBox();</span>
+<span class="source-line-no">126</span><span id="line-126">        sliderBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">127</span><span id="line-127">        sliderBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">128</span><span id="line-128">        root.getChildren().add( sliderBox );</span>
+<span class="source-line-no">129</span><span id="line-129"></span>
+<span class="source-line-no">130</span><span id="line-130">        final var timeSlider = new TimeSlider();</span>
+<span class="source-line-no">131</span><span id="line-131"></span>
+<span class="source-line-no">132</span><span id="line-132">        timeSlider.setLowValue( lowValue );</span>
+<span class="source-line-no">133</span><span id="line-133">        timeSlider.setHighValue( highValue );</span>
+<span class="source-line-no">134</span><span id="line-134">        timeSlider.setGranularity( Granularity.ONE_HOUR );</span>
+<span class="source-line-no">135</span><span id="line-135"></span>
+<span class="source-line-no">136</span><span id="line-136">        timeSlider.setMinWidth( 600.0 );</span>
+<span class="source-line-no">137</span><span id="line-137">        timeSlider.setPrefWidth( USE_COMPUTED_SIZE );</span>
+<span class="source-line-no">138</span><span id="line-138">        timeSlider.setMaxWidth( Double.MAX_VALUE );</span>
+<span class="source-line-no">139</span><span id="line-139">        sliderBox.getChildren().add( timeSlider );</span>
+<span class="source-line-no">140</span><span id="line-140">        min.textProperty().set( format( "%s", timeSlider.getMin() ) );</span>
+<span class="source-line-no">141</span><span id="line-141">        max.textProperty().set( format( "%s", timeSlider.getMax() ) );</span>
+<span class="source-line-no">142</span><span id="line-142"></span>
+<span class="source-line-no">143</span><span id="line-143">        final var fieldBox = new HBox();</span>
+<span class="source-line-no">144</span><span id="line-144">        fieldBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">145</span><span id="line-145">        fieldBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">146</span><span id="line-146">        root.getChildren().add( fieldBox );</span>
+<span class="source-line-no">147</span><span id="line-147"></span>
+<span class="source-line-no">148</span><span id="line-148">        final var low = new TextField();</span>
+<span class="source-line-no">149</span><span id="line-149">        final var lowValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getLowValue() ), timeSlider.lowValueProperty() );</span>
+<span class="source-line-no">150</span><span id="line-150">        low.textProperty().bind( lowValueBinding );</span>
+<span class="source-line-no">151</span><span id="line-151">        final var range = new TextField();</span>
+<span class="source-line-no">152</span><span id="line-152">        final var durationBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getDuration() ), timeSlider.durationProperty() );</span>
+<span class="source-line-no">153</span><span id="line-153">        range.textProperty().bind( durationBinding );</span>
+<span class="source-line-no">154</span><span id="line-154">        final var high = new TextField();</span>
+<span class="source-line-no">155</span><span id="line-155">        final var highValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getHighValue() ), timeSlider.highValueProperty() );</span>
+<span class="source-line-no">156</span><span id="line-156">        high.textProperty().bind( highValueBinding );</span>
+<span class="source-line-no">157</span><span id="line-157">        fieldBox.getChildren().addAll( low, range, high );</span>
+<span class="source-line-no">158</span><span id="line-158">    }   //  createAdvancedTimeSlider()</span>
+<span class="source-line-no">159</span><span id="line-159"></span>
+<span class="source-line-no">160</span><span id="line-160">    /**</span>
+<span class="source-line-no">161</span><span id="line-161">     *  &lt;p&gt;{@summary Creates a</span>
+<span class="source-line-no">162</span><span id="line-162">     *  {@link TimeSlider}.}&lt;/p&gt;</span>
+<span class="source-line-no">163</span><span id="line-163">     *</span>
+<span class="source-line-no">164</span><span id="line-164">     *  @param  root    The parent node.</span>
+<span class="source-line-no">165</span><span id="line-165">     */</span>
+<span class="source-line-no">166</span><span id="line-166">    private final void createDateChangingTimeSlider( final Pane root )</span>
+<span class="source-line-no">167</span><span id="line-167">    {</span>
+<span class="source-line-no">168</span><span id="line-168">        final var lowValue = OffsetDateTime.now()</span>
+<span class="source-line-no">169</span><span id="line-169">            .withHour( 8 )</span>
+<span class="source-line-no">170</span><span id="line-170">            .withMinute( 0 )</span>
+<span class="source-line-no">171</span><span id="line-171">            .withSecond( 0 )</span>
+<span class="source-line-no">172</span><span id="line-172">            .withNano( 0 )</span>
+<span class="source-line-no">173</span><span id="line-173">            .toOffsetTime();</span>
+<span class="source-line-no">174</span><span id="line-174">        final var highValue = OffsetDateTime.now()</span>
+<span class="source-line-no">175</span><span id="line-175">            .withHour( 17 )</span>
+<span class="source-line-no">176</span><span id="line-176">            .withMinute( 0 )</span>
+<span class="source-line-no">177</span><span id="line-177">            .withSecond( 0 )</span>
+<span class="source-line-no">178</span><span id="line-178">            .withNano( 0 )</span>
+<span class="source-line-no">179</span><span id="line-179">            .toOffsetTime();</span>
+<span class="source-line-no">180</span><span id="line-180"></span>
+<span class="source-line-no">181</span><span id="line-181">        final var paramBox = new HBox();</span>
+<span class="source-line-no">182</span><span id="line-182">        paramBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">183</span><span id="line-183">        paramBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">184</span><span id="line-184">        root.getChildren().add( paramBox );</span>
+<span class="source-line-no">185</span><span id="line-185">        final var date = new DatePicker();</span>
+<span class="source-line-no">186</span><span id="line-186">        final var min = new TextField();</span>
+<span class="source-line-no">187</span><span id="line-187">        final var max = new TextField();</span>
+<span class="source-line-no">188</span><span id="line-188">        paramBox.getChildren().addAll( date, min, max );</span>
+<span class="source-line-no">189</span><span id="line-189"></span>
+<span class="source-line-no">190</span><span id="line-190">        final var sliderBox = new HBox();</span>
+<span class="source-line-no">191</span><span id="line-191">        sliderBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">192</span><span id="line-192">        sliderBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">193</span><span id="line-193">        root.getChildren().add( sliderBox );</span>
+<span class="source-line-no">194</span><span id="line-194"></span>
+<span class="source-line-no">195</span><span id="line-195">        final var timeSlider = new TimeSlider();</span>
+<span class="source-line-no">196</span><span id="line-196"></span>
+<span class="source-line-no">197</span><span id="line-197">        timeSlider.setLowValue( lowValue );</span>
+<span class="source-line-no">198</span><span id="line-198">        timeSlider.setHighValue( highValue );</span>
+<span class="source-line-no">199</span><span id="line-199">        timeSlider.setGranularity( Granularity.ONE_HOUR );</span>
+<span class="source-line-no">200</span><span id="line-200"></span>
+<span class="source-line-no">201</span><span id="line-201">        timeSlider.setMinWidth( 600.0 );</span>
+<span class="source-line-no">202</span><span id="line-202">        timeSlider.setPrefWidth( USE_COMPUTED_SIZE );</span>
+<span class="source-line-no">203</span><span id="line-203">        timeSlider.setMaxWidth( Double.MAX_VALUE );</span>
+<span class="source-line-no">204</span><span id="line-204">        sliderBox.getChildren().add( timeSlider );</span>
+<span class="source-line-no">205</span><span id="line-205">        date.valueProperty().bindBidirectional( timeSlider.dayProperty() );</span>
+<span class="source-line-no">206</span><span id="line-206">        min.textProperty().set( format( "%s", timeSlider.getMin() ) );</span>
+<span class="source-line-no">207</span><span id="line-207">        max.textProperty().set( format( "%s", timeSlider.getMax() ) );</span>
+<span class="source-line-no">208</span><span id="line-208"></span>
+<span class="source-line-no">209</span><span id="line-209">        final var fieldBox = new HBox();</span>
+<span class="source-line-no">210</span><span id="line-210">        fieldBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">211</span><span id="line-211">        fieldBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">212</span><span id="line-212">        root.getChildren().add( fieldBox );</span>
+<span class="source-line-no">213</span><span id="line-213"></span>
+<span class="source-line-no">214</span><span id="line-214">        final var low = new TextField();</span>
+<span class="source-line-no">215</span><span id="line-215">        final var lowValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getLowValue() ), timeSlider.lowValueProperty() );</span>
+<span class="source-line-no">216</span><span id="line-216">        low.textProperty().bind( lowValueBinding );</span>
+<span class="source-line-no">217</span><span id="line-217">        final var range = new TextField();</span>
+<span class="source-line-no">218</span><span id="line-218">        final var durationBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getDuration() ), timeSlider.durationProperty() );</span>
+<span class="source-line-no">219</span><span id="line-219">        range.textProperty().bind( durationBinding );</span>
+<span class="source-line-no">220</span><span id="line-220">        final var high = new TextField();</span>
+<span class="source-line-no">221</span><span id="line-221">        final var highValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getHighValue() ), timeSlider.highValueProperty() );</span>
+<span class="source-line-no">222</span><span id="line-222">        high.textProperty().bind( highValueBinding );</span>
+<span class="source-line-no">223</span><span id="line-223">        fieldBox.getChildren().addAll( low, range, high );</span>
+<span class="source-line-no">224</span><span id="line-224">    }   //  createDateChangingTimeSlider()</span>
+<span class="source-line-no">225</span><span id="line-225"></span>
+<span class="source-line-no">226</span><span id="line-226">    /**</span>
+<span class="source-line-no">227</span><span id="line-227">     *  &lt;p&gt;{@summary Creates a simple</span>
+<span class="source-line-no">228</span><span id="line-228">     *  {@link TimeSlider}.}&lt;/p&gt;</span>
+<span class="source-line-no">229</span><span id="line-229">     *</span>
+<span class="source-line-no">230</span><span id="line-230">     *  @param  root    The parent node.</span>
+<span class="source-line-no">231</span><span id="line-231">     */</span>
+<span class="source-line-no">232</span><span id="line-232">    private final void createDefaultTimeSlider( final Pane root )</span>
+<span class="source-line-no">233</span><span id="line-233">    {</span>
+<span class="source-line-no">234</span><span id="line-234">        final var paramBox = new HBox();</span>
+<span class="source-line-no">235</span><span id="line-235">        paramBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">236</span><span id="line-236">        paramBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">237</span><span id="line-237">        root.getChildren().add( paramBox );</span>
+<span class="source-line-no">238</span><span id="line-238">        final var min = new TextField();</span>
+<span class="source-line-no">239</span><span id="line-239">        final var max = new TextField();</span>
+<span class="source-line-no">240</span><span id="line-240">        paramBox.getChildren().addAll( min, max );</span>
+<span class="source-line-no">241</span><span id="line-241"></span>
+<span class="source-line-no">242</span><span id="line-242">        final var sliderBox = new HBox();</span>
+<span class="source-line-no">243</span><span id="line-243">        sliderBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">244</span><span id="line-244">        sliderBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">245</span><span id="line-245">        root.getChildren().add( sliderBox );</span>
+<span class="source-line-no">246</span><span id="line-246"></span>
+<span class="source-line-no">247</span><span id="line-247">        final var timeSlider = new TimeSlider();</span>
+<span class="source-line-no">248</span><span id="line-248"></span>
+<span class="source-line-no">249</span><span id="line-249">        timeSlider.setMinWidth( 600.0 );</span>
+<span class="source-line-no">250</span><span id="line-250">        timeSlider.setPrefWidth( USE_COMPUTED_SIZE );</span>
+<span class="source-line-no">251</span><span id="line-251">        timeSlider.setMaxWidth( Double.MAX_VALUE );</span>
+<span class="source-line-no">252</span><span id="line-252">        sliderBox.getChildren().add( timeSlider );</span>
+<span class="source-line-no">253</span><span id="line-253">        min.textProperty().set( format( "%s", timeSlider.getMin() ) );</span>
+<span class="source-line-no">254</span><span id="line-254">        max.textProperty().set( format( "%s", timeSlider.getMax() ) );</span>
+<span class="source-line-no">255</span><span id="line-255"></span>
+<span class="source-line-no">256</span><span id="line-256">        final var fieldBox = new HBox();</span>
+<span class="source-line-no">257</span><span id="line-257">        fieldBox.setSpacing( m_Spacing );</span>
+<span class="source-line-no">258</span><span id="line-258">        fieldBox.setPadding( new Insets( m_Spacing ) );</span>
+<span class="source-line-no">259</span><span id="line-259">        root.getChildren().add( fieldBox );</span>
+<span class="source-line-no">260</span><span id="line-260"></span>
+<span class="source-line-no">261</span><span id="line-261">        final var low = new TextField();</span>
+<span class="source-line-no">262</span><span id="line-262">        final var lowValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getLowValue() ), timeSlider.lowValueProperty() );</span>
+<span class="source-line-no">263</span><span id="line-263">        low.textProperty().bind( lowValueBinding );</span>
+<span class="source-line-no">264</span><span id="line-264">        final var range = new TextField();</span>
+<span class="source-line-no">265</span><span id="line-265">        final var durationBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getDuration() ), timeSlider.durationProperty() );</span>
+<span class="source-line-no">266</span><span id="line-266">        range.textProperty().bind( durationBinding );</span>
+<span class="source-line-no">267</span><span id="line-267">        final var high = new TextField();</span>
+<span class="source-line-no">268</span><span id="line-268">        final var highValueBinding = createStringBinding( () -&gt; format( "%s", timeSlider.getHighValue() ), timeSlider.highValueProperty() );</span>
+<span class="source-line-no">269</span><span id="line-269">        high.textProperty().bind( highValueBinding );</span>
+<span class="source-line-no">270</span><span id="line-270">        fieldBox.getChildren().addAll( low, range, high );</span>
+<span class="source-line-no">271</span><span id="line-271">    }   //  createSimpleTimeSlider()</span>
+<span class="source-line-no">272</span><span id="line-272"></span>
+<span class="source-line-no">273</span><span id="line-273">    /**</span>
+<span class="source-line-no">274</span><span id="line-274">     *  &lt;p&gt;{@summary The program entry point.}&lt;/p&gt;</span>
+<span class="source-line-no">275</span><span id="line-275">     *</span>
+<span class="source-line-no">276</span><span id="line-276">     *  @param  args    The command line arguments.</span>
+<span class="source-line-no">277</span><span id="line-277">     */</span>
+<span class="source-line-no">278</span><span id="line-278">    public static final void main( final String... args )</span>
+<span class="source-line-no">279</span><span id="line-279">    {</span>
+<span class="source-line-no">280</span><span id="line-280">        out.printf( "Assertion is %s%n".formatted( m_AssertionOn ? "ON" : "OFF" ) );</span>
+<span class="source-line-no">281</span><span id="line-281"></span>
+<span class="source-line-no">282</span><span id="line-282">        try</span>
+<span class="source-line-no">283</span><span id="line-283">        {</span>
+<span class="source-line-no">284</span><span id="line-284">            launch( args );</span>
+<span class="source-line-no">285</span><span id="line-285">        }</span>
+<span class="source-line-no">286</span><span id="line-286">        catch( final Throwable t )</span>
+<span class="source-line-no">287</span><span id="line-287">        {</span>
+<span class="source-line-no">288</span><span id="line-288">            t.printStackTrace( err );</span>
+<span class="source-line-no">289</span><span id="line-289">        }</span>
+<span class="source-line-no">290</span><span id="line-290">    }   //  main()</span>
+<span class="source-line-no">291</span><span id="line-291"></span>
+<span class="source-line-no">292</span><span id="line-292">    /**</span>
+<span class="source-line-no">293</span><span id="line-293">     *  {@inheritDoc}</span>
+<span class="source-line-no">294</span><span id="line-294">     */</span>
 <span class="source-line-no">295</span><span id="line-295">    @Override</span>
 <span class="source-line-no">296</span><span id="line-296">    public void start( final Stage primaryStage ) throws Exception</span>
 <span class="source-line-no">297</span><span id="line-297">    {</span>
@@ -318,7 +318,7 @@
 <span class="source-line-no">305</span><span id="line-305">        final var scene = new Scene( root, -1, -1 );</span>
 <span class="source-line-no">306</span><span id="line-306">        primaryStage.setScene( scene );</span>
 <span class="source-line-no">307</span><span id="line-307">        primaryStage.centerOnScreen();</span>
-<span class="source-line-no">308</span><span id="line-308">        primaryStage.setOnCloseRequest( $ -&gt; out.println( "Done!" ) );</span>
+<span class="source-line-no">308</span><span id="line-308">        primaryStage.setOnCloseRequest( _ -&gt; out.println( "Done!" ) );</span>
 <span class="source-line-no">309</span><span id="line-309"></span>
 <span class="source-line-no">310</span><span id="line-310">        //---* Show the stage *--------------------------------------------</span>
 <span class="source-line-no">311</span><span id="line-311">        primaryStage.show();</span>

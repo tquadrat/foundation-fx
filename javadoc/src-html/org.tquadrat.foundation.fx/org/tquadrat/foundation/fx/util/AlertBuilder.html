@@ -13,7 +13,7 @@
 <div class="source-container">
 <pre><span class="source-line-no">001</span><span id="line-1">/*</span>
 <span class="source-line-no">002</span><span id="line-2"> * ============================================================================</span>
-<span class="source-line-no">003</span><span id="line-3"> *  Copyright © 2002-2025 by Thomas Thrien.</span>
+<span class="source-line-no">003</span><span id="line-3"> *  Copyright © 2002-2026 by Thomas Thrien.</span>
 <span class="source-line-no">004</span><span id="line-4"> *  All Rights Reserved.</span>
 <span class="source-line-no">005</span><span id="line-5"> * ============================================================================</span>
 <span class="source-line-no">006</span><span id="line-6"> *  Licensed to the public under the agreements of the GNU Lesser General Public</span>
@@ -51,17 +51,17 @@
 <span class="source-line-no">038</span><span id="line-38">import javafx.util.Callback;</span>
 <span class="source-line-no">039</span><span id="line-39"></span>
 <span class="source-line-no">040</span><span id="line-40">/**</span>
-<span class="source-line-no">041</span><span id="line-41"> *  This class provides a fluent API to build an</span>
-<span class="source-line-no">042</span><span id="line-42"> *  {@link Alert}.</span>
+<span class="source-line-no">041</span><span id="line-41"> *  &lt;p&gt;{@summary This class provides a fluent API to build an</span>
+<span class="source-line-no">042</span><span id="line-42"> *  {@link Alert}.}&lt;/p&gt;</span>
 <span class="source-line-no">043</span><span id="line-43"> *</span>
-<span class="source-line-no">044</span><span id="line-44"> *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org</span>
-<span class="source-line-no">045</span><span id="line-45"> *  @version $Id: AlertBuilder.java 1258 2026-06-04 18:33:06Z tquadrat $</span>
+<span class="source-line-no">044</span><span id="line-44"> *  @author Thomas Thrien - thomas.thrien@tquadrat.org</span>
+<span class="source-line-no">045</span><span id="line-45"> *  @version $Id: AlertBuilder.java 1362 2026-12-27 10:22:01Z tquadrat $</span>
 <span class="source-line-no">046</span><span id="line-46"> *  @since 0.4.1</span>
 <span class="source-line-no">047</span><span id="line-47"> *</span>
 <span class="source-line-no">048</span><span id="line-48"> *  @UMLGraph.link</span>
 <span class="source-line-no">049</span><span id="line-49"> */</span>
 <span class="source-line-no">050</span><span id="line-50">@SuppressWarnings( "ClassWithTooManyMethods" )</span>
-<span class="source-line-no">051</span><span id="line-51">@ClassVersion( sourceVersion = "$Id: AlertBuilder.java 1258 2026-06-04 18:33:06Z tquadrat $" )</span>
+<span class="source-line-no">051</span><span id="line-51">@ClassVersion( sourceVersion = "$Id: AlertBuilder.java 1362 2026-12-27 10:22:01Z tquadrat $" )</span>
 <span class="source-line-no">052</span><span id="line-52">@API( status = STABLE, since = "0.4.1" )</span>
 <span class="source-line-no">053</span><span id="line-53">public class AlertBuilder</span>
 <span class="source-line-no">054</span><span id="line-54">{</span>
@@ -69,12 +69,12 @@
 <span class="source-line-no">056</span><span id="line-56">    ====** Attributes **=======================================================</span>
 <span class="source-line-no">057</span><span id="line-57">        \*------------*/</span>
 <span class="source-line-no">058</span><span id="line-58">    /**</span>
-<span class="source-line-no">059</span><span id="line-59">     *  The alert instance to build.</span>
+<span class="source-line-no">059</span><span id="line-59">     *  &lt;p&gt;{@summary The alert instance to build.}&lt;/p&gt;</span>
 <span class="source-line-no">060</span><span id="line-60">     */</span>
 <span class="source-line-no">061</span><span id="line-61">    private final Alert m_Alert;</span>
 <span class="source-line-no">062</span><span id="line-62"></span>
 <span class="source-line-no">063</span><span id="line-63">    /**</span>
-<span class="source-line-no">064</span><span id="line-64">     *  Flag that prevents the re-use of the builder.</span>
+<span class="source-line-no">064</span><span id="line-64">     *  &lt;p&gt;{@summary Flag that prevents the re-use of the builder.}&lt;/p&gt;</span>
 <span class="source-line-no">065</span><span id="line-65">     */</span>
 <span class="source-line-no">066</span><span id="line-66">    private boolean m_IsBuilt;</span>
 <span class="source-line-no">067</span><span id="line-67"></span>
@@ -82,7 +82,7 @@
 <span class="source-line-no">069</span><span id="line-69">    ====** Constructors **=====================================================</span>
 <span class="source-line-no">070</span><span id="line-70">        \*--------------*/</span>
 <span class="source-line-no">071</span><span id="line-71">    /**</span>
-<span class="source-line-no">072</span><span id="line-72">     *  Creates a new instance of {@code AlertBuilder}.</span>
+<span class="source-line-no">072</span><span id="line-72">     *  &lt;p&gt;{@summary {@constructor}}&lt;/p&gt;</span>
 <span class="source-line-no">073</span><span id="line-73">     *</span>
 <span class="source-line-no">074</span><span id="line-74">     *  @param  type    The type of the new alert.</span>
 <span class="source-line-no">075</span><span id="line-75">     */</span>
@@ -93,7 +93,7 @@
 <span class="source-line-no">080</span><span id="line-80">    }   //  AlertBuilder()</span>
 <span class="source-line-no">081</span><span id="line-81"></span>
 <span class="source-line-no">082</span><span id="line-82">    /**</span>
-<span class="source-line-no">083</span><span id="line-83">     *  Creates a new instance of {@code AlertBuilder}.</span>
+<span class="source-line-no">083</span><span id="line-83">     *  &lt;p&gt;{@summary {@constructor}}&lt;/p&gt;</span>
 <span class="source-line-no">084</span><span id="line-84">     *</span>
 <span class="source-line-no">085</span><span id="line-85">     *  @param  type    The type of the new alert.</span>
 <span class="source-line-no">086</span><span id="line-86">     *  @param  owner   The parent window for the alert.</span>
@@ -130,7 +130,7 @@
 <span class="source-line-no">117</span><span id="line-117">    }   //  addEventFilter()</span>
 <span class="source-line-no">118</span><span id="line-118"></span>
 <span class="source-line-no">119</span><span id="line-119">    /**</span>
-<span class="source-line-no">120</span><span id="line-120">     *  &lt;p&gt;{@summary Registers an even filter for the new alert.}&lt;/p&gt;</span>
+<span class="source-line-no">120</span><span id="line-120">     *  &lt;p&gt;{@summary Registers an event filter for the new alert.}&lt;/p&gt;</span>
 <span class="source-line-no">121</span><span id="line-121">     *</span>
 <span class="source-line-no">122</span><span id="line-122">     *  @param  &lt;E&gt; The event class of the filter.</span>
 <span class="source-line-no">123</span><span id="line-123">     *  @param  eventType   The type of the events received by the filter.</span>
@@ -152,7 +152,7 @@
 <span class="source-line-no">139</span><span id="line-139">    }   //  addEventFilter()</span>
 <span class="source-line-no">140</span><span id="line-140"></span>
 <span class="source-line-no">141</span><span id="line-141">    /**</span>
-<span class="source-line-no">142</span><span id="line-142">     *  Returns the alert instance.</span>
+<span class="source-line-no">142</span><span id="line-142">     *  &lt;p&gt;{@summary Returns the alert instance.}&lt;/p&gt;</span>
 <span class="source-line-no">143</span><span id="line-143">     *</span>
 <span class="source-line-no">144</span><span id="line-144">     *  @return The alert.</span>
 <span class="source-line-no">145</span><span id="line-145">     *  @throws IllegalStateException   The method {@code build()} was already</span>
@@ -168,11 +168,11 @@
 <span class="source-line-no">155</span><span id="line-155">    }   //  build()</span>
 <span class="source-line-no">156</span><span id="line-156"></span>
 <span class="source-line-no">157</span><span id="line-157">    /**</span>
-<span class="source-line-no">158</span><span id="line-158">     *  Throws an</span>
+<span class="source-line-no">158</span><span id="line-158">     *  &lt;p&gt;{@summary Throws an</span>
 <span class="source-line-no">159</span><span id="line-159">     *  {@link IllegalStateException}</span>
 <span class="source-line-no">160</span><span id="line-160">     *  when</span>
 <span class="source-line-no">161</span><span id="line-161">     *  {@link #m_IsBuilt}</span>
-<span class="source-line-no">162</span><span id="line-162">     *  is {@true}.</span>
+<span class="source-line-no">162</span><span id="line-162">     *  is {@true}.}&lt;/p&gt;</span>
 <span class="source-line-no">163</span><span id="line-163">     *</span>
 <span class="source-line-no">164</span><span id="line-164">     *  @throws IllegalStateException</span>
 <span class="source-line-no">165</span><span id="line-165">     *      {@link #m_IsBuilt}</span>
@@ -184,9 +184,9 @@
 <span class="source-line-no">171</span><span id="line-171">    }   //  checkIsBuilt()</span>
 <span class="source-line-no">172</span><span id="line-172"></span>
 <span class="source-line-no">173</span><span id="line-173">    /**</span>
-<span class="source-line-no">174</span><span id="line-174">     *  Builds the alert, calls</span>
+<span class="source-line-no">174</span><span id="line-174">     *  &lt;p&gt;{@summary Builds the alert, calls</span>
 <span class="source-line-no">175</span><span id="line-175">     *  {@link Alert#showAndWait() showAndWait()}</span>
-<span class="source-line-no">176</span><span id="line-176">     *  on it and returns the result.</span>
+<span class="source-line-no">176</span><span id="line-176">     *  on it and returns the result.}&lt;/p&gt;</span>
 <span class="source-line-no">177</span><span id="line-177">     *</span>
 <span class="source-line-no">178</span><span id="line-178">     *  @return {@true} if the alert was terminated with the</span>
 <span class="source-line-no">179</span><span id="line-179">     *      {@linkplain ButtonType#OK Ok button}, {@false} in any other</span>
@@ -238,7 +238,7 @@
 <span class="source-line-no">225</span><span id="line-225">     *  &lt;p&gt;This operation can be called repeatedly; each consecutive call will</span>
 <span class="source-line-no">226</span><span id="line-226">     *  overwrite the value set by the previous one.&lt;/p&gt;</span>
 <span class="source-line-no">227</span><span id="line-227">     *</span>
-<span class="source-line-no">228</span><span id="line-228">     *  @param  dialogPane   The dialog pane; can be {@null}.</span>
+<span class="source-line-no">228</span><span id="line-228">     *  @param  dialogPane   The dialogue pane; can be {@null}.</span>
 <span class="source-line-no">229</span><span id="line-229">     *  @return The builder reference.</span>
 <span class="source-line-no">230</span><span id="line-230">     *  @throws IllegalStateException   The method</span>
 <span class="source-line-no">231</span><span id="line-231">     *      {@link #build()}</span>
@@ -480,7 +480,7 @@
 <span class="source-line-no">467</span><span id="line-467">    }   //  setOnShown()</span>
 <span class="source-line-no">468</span><span id="line-468"></span>
 <span class="source-line-no">469</span><span id="line-469">    /**</span>
-<span class="source-line-no">470</span><span id="line-470">     *  Sets the parent window for the new alert.</span>
+<span class="source-line-no">470</span><span id="line-470">     *  &lt;p&gt;{@summary Sets the parent window for the new alert.}&lt;/p&gt;</span>
 <span class="source-line-no">471</span><span id="line-471">     *</span>
 <span class="source-line-no">472</span><span id="line-472">     *  @param  owner   The parent window.</span>
 <span class="source-line-no">473</span><span id="line-473">     *  @return The builder reference.</span>

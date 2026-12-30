@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -46,16 +46,16 @@ import javafx.scene.control.SkinBase;
 import javafx.util.StringConverter;
 
 /**
- *  The default skin for instances of
- *  {@link TimeSlider}.
+ *  <p>{@summary The default skin for instances of
+ *  {@link TimeSlider}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TimeSliderSkin.java 1121 2024-03-16 16:51:23Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: TimeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: TimeSliderSkin.java 1121 2024-03-16 16:51:23Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TimeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = STABLE, since = "0.4.6" )
 public class TimeSliderSkin extends SkinBase<TimeSlider>
 {
@@ -64,7 +64,7 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
         \*---------------*/
     /**
      *  <p>{@summary The
-     *  {@link #toString(Object)}
+     *  {@link #toString(Number)}
      *  method of this implementation of
      *  {@link StringConverter}
      *  takes a number representing the number of seconds  since the beginning
@@ -79,13 +79,13 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
      *  will do nothing; therefore this implementation of
      *  {@code StringConverter} is incomplete.</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: TimeSliderSkin.java 1121 2024-03-16 16:51:23Z tquadrat $
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @version $Id: TimeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $
      *  @since 0.4.6
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: TimeSliderSkin.java 1121 2024-03-16 16:51:23Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: TimeSliderSkin.java 1363 2026-12-27 19:28:17Z tquadrat $" )
     @API( status = INTERNAL, since = "0.4.6" )
     private final class OffsetTimeConverter extends StringConverter<Number>
     {
@@ -93,11 +93,11 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
         ====** Static Initialisations **===========================================
             \*------------------------*/
         /**
-         *  The
+         *  <p>{@summary The
          *  {@link java.time.format.DateTimeFormatter}
          *  that is used to convert the
          *  {@link OffsetTime}
-         *  instances to Strings.
+         *  instances to Strings.}</p>
          */
         private static final DateTimeFormatter m_TimeFormatter;
 
@@ -114,7 +114,7 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  Creates a new instance of {@code OffsetTimeConverter}.
+         *  <p>{@summary {@constructor}}</p>
          */
         public OffsetTimeConverter() { /* Just exists */ }
 
@@ -154,7 +154,7 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  Nearly 24h in seconds: {@value}.
+     *  {@summary Nearly 24h in seconds: {@value}.}
      */
     public static final double TWENTY_FOUR_HOURS = 86_399.0;
 
@@ -162,9 +162,9 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The
+     *  <p>{@summary The
      *  {@link RangeSlider}
-     *  instance that does the work for the {@code TimeSlider}.
+     *  instance that does the work for the {@code TimeSlider}.}</p>
      */
     private final RangeSlider m_Content;
 
@@ -172,7 +172,7 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code TimeSliderSkin}.
+     *  <p>{@summary Creates a new instance of {@code TimeSliderSkin}.}</p>
      *
      *  @param  control The reference for the control.
      */
@@ -200,14 +200,14 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
 
         m_Content.snapToTicksProperty().bind( control.snapToTicksProperty() );
 
-        m_Content.lowValueProperty().addListener( ($,oldValue,newValue) ->
+        m_Content.lowValueProperty().addListener( (_,oldValue,newValue) ->
         {
            if( nonNull( newValue ) && !newValue.equals( oldValue ) )
            {
                getSkinnable().lowValueProperty().set( convertSecondsToOffsetTime( newValue.longValue() ) );
            }
         });
-        m_Content.highValueProperty().addListener( ($,oldValue,newValue) ->
+        m_Content.highValueProperty().addListener( (_,oldValue,newValue) ->
         {
            if( nonNull( newValue ) && !newValue.equals( oldValue ) )
            {
@@ -215,7 +215,7 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
            }
         });
 
-        control.lowValueProperty().addListener( $ ->
+        control.lowValueProperty().addListener( _ ->
         {
             final var timeSlider = getSkinnable();
             final var day = timeSlider.getDay();
@@ -224,7 +224,7 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
             m_Content.setLowValue( (double) day.atTime( time ).atZoneSameInstant( timeZone ).toEpochSecond() );
         });
 
-        control.highValueProperty().addListener( $ ->
+        control.highValueProperty().addListener( _ ->
         {
             final var timeSlider = getSkinnable();
             final var day = timeSlider.getDay();
@@ -246,9 +246,9 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Composes an instance of
+     *  <p>{@summary Composes an instance of
      *  {@link ZonedDateTime}
-     *  from the given components.
+     *  from the given components.}</p>
      *
      *  @param  day The day.
      *  @param  time    The time.
@@ -264,9 +264,9 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
     }   //  composeZonedDateTime()
 
     /**
-     *  Converts the given
+     *  <p>{@summary Converts the given
      *  {@link ZonedDateTime}
-     *  to seconds since the start of the epoch.
+     *  to seconds since the start of the epoch.}</p>
      *
      *  @param  dateTime    The time and date.
      *  @return The seconds since the epoch.
@@ -280,11 +280,11 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
     }   //  convertZonedDateTimeToSeconds()
 
     /**
-     *  Converts the
+     *  <p>{@summary Converts the
      *  {@link ZonedDateTime}
      *  value of the given
      *  {@link ObjectProperty}
-     *  to seconds since the start of the epoch.
+     *  to seconds since the start of the epoch.}</p>
      *
      *  @param  dateTimeProperty    The property with the time and date.
      *  @return The seconds since the epoch.
@@ -298,9 +298,9 @@ public class TimeSliderSkin extends SkinBase<TimeSlider>
     }   //  convertZonedDateTimeToSeconds()
 
     /**
-     *  Convert the given {@code long} value, representing the seconds since
-     *  the start of the epoch, to an instance of
-     *  {@link OffsetTime}.
+     *  <p>{@summary Convert the given {@code long} value, representing the
+     *  seconds since the start of the epoch, to an instance of
+     *  {@link OffsetTime}.}</p>
      *
      *  @param  seconds The seconds.
      *  @return The offset time.

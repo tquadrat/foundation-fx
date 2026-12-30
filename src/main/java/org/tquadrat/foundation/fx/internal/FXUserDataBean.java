@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2022 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -33,18 +33,18 @@ import javafx.application.Application;
 import javafx.stage.Stage;
 
 /**
- *  The abstract base class for user data beans that can be used with several
- *  JavaFX entities.
+ *  <p>{@summary The abstract base class for user data beans that can be used
+ *  with several JavaFX entities.}</p>
  *
  *  @param  <A> The class of the JavaFX application.
  *
- *  @version $Id: FXUserDataBean.java 1258 2026-06-04 18:33:06Z tquadrat $
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: FXUserDataBean.java 1362 2026-12-27 10:22:01Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @UMLGraph.link
  *  @since 0.1.0
  */
 @SuppressWarnings( "AbstractClassWithoutAbstractMethods" )
-@ClassVersion( sourceVersion = "$Id: FXUserDataBean.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: FXUserDataBean.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = INTERNAL, since = "0.1.0" )
 public abstract sealed class FXUserDataBean<A extends Application>
     permits SceneUserData
@@ -53,23 +53,23 @@ public abstract sealed class FXUserDataBean<A extends Application>
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  A reference to the application's main class.
+     *  <p>{@summary A reference to the application's main class.}</p>
      */
     private final A m_Application;
 
     /**
-     *  The URL for the application's main CSS file.
+     *  <p>{@summary The URL for the application's main CSS file.}</p>
      */
     @SuppressWarnings( "OptionalUsedAsFieldOrParameterType" )
     private Optional<URL> m_ApplicationCSS = Optional.empty();
 
     /**
-     *  A reference to the application's primary stage.
+     *  <p>{@summary A reference to the application's primary stage.}</p>
      */
     private final Stage m_PrimaryStage;
 
     /**
-     *  The additional properties.
+     *  <p>{@summary The additional properties.}</p>
      */
     private final Map<String,Object> m_Properties = new TreeMap<>();
 
@@ -77,7 +77,7 @@ public abstract sealed class FXUserDataBean<A extends Application>
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code FXUserDataBean} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  application The reference for the application's main class.
      *  @param  primaryStage    The reference for the application's primary
@@ -93,14 +93,15 @@ public abstract sealed class FXUserDataBean<A extends Application>
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Returns the reference to the application's main class.
+     *  <p>{@summary Returns the reference to the application's main
+     *  class.}</p>
      *
      *  @return The application class.
      */
     public final A getApplication() { return m_Application; }
 
     /**
-     *  Returns the URL for tha application's main CSS file.
+     *  <p>{@summary Returns the URL for tha application's main CSS file.}</p>
      *
      *  @return An instance of
      *      {@link Optional}
@@ -109,14 +110,15 @@ public abstract sealed class FXUserDataBean<A extends Application>
     public final Optional<URL> getApplicationCSS() { return m_ApplicationCSS; }
 
     /**
-     *  Returns the reference to the application's primary stage.
+     *  <p>{@summary Returns the reference to the application's primary
+     *  stage.}</p>
      *
      *  @return The primary stage
      */
     public final Stage getPrimaryStage() { return m_PrimaryStage; }
 
     /**
-     *  Returns the property with the given name.
+     *  <p>{@summary Returns the property with the given name.}</p>
      *
      *  @param  name    The name of the property.
      *  @return An instance of
@@ -132,7 +134,7 @@ public abstract sealed class FXUserDataBean<A extends Application>
     }   //  getProperty()
 
     /**
-     *  Checks whether a property with the given name exists.
+     *  <p>{@summary Checks whether a property with the given name exists.}</p>
      *
      *  @param  name    The name of the property.
      *  @return {@true} if there is a property with the given name (that
@@ -141,22 +143,23 @@ public abstract sealed class FXUserDataBean<A extends Application>
     public final boolean hasProperty( final String name ) { return m_Properties.containsKey( requireNotEmptyArgument( name, "name" ) ); }
 
     /**
-     *  Removes the property with the given name; nothing happens if there is
-     *  no property with the given name.
+     *  <p>{@summary Removes the property with the given name; nothing happens
+     *  if there is no property with the given name.}</p>
      *
      *  @param  name    The name of the property.
      */
     public final void removeProperty( final String name ) { m_Properties.remove( requireNotEmptyArgument( name, "name" ) ); }
 
     /**
-     *  Sets the URL for the application's CSS file.
+     *  <p>{@summary Sets the URL for the application's CSS file.}</p>
      *
      *  @param  cssURL  The URL for the CSS file.
      */
     public final void setApplicationCSS( final URL cssURL ) { m_ApplicationCSS = Optional.of( requireNonNullArgument( cssURL, "cssURL" ) ); }
 
     /**
-     *  Sets the property with the given name to the given value.
+     *  <p>{@summary Sets the property with the given name to the given
+     *  value.}</p>
      *
      *  @param  name    The name of the property.
      *  @param  value   The new value of the property; this can be

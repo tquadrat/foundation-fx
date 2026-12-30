@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -66,20 +66,20 @@ import javafx.scene.control.Skin;
 import javafx.scene.text.Font;
 
 /**
- *  <p>{@summary A {@code TimeSlider} is basically a
+ *  <p>{@summary A {@class} is basically a
  *  {@link RangeSlider}
  *  for the input of times and durations.}</p>
  *  <p>In fact, this implementation wraps a {@code RangeSlider} instance that
  *  is configured in a special way.</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( {"ClassWithTooManyMethods", "ClassWithTooManyConstructors", "ClassWithTooManyFields"} )
-@ClassVersion( sourceVersion = "$Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.6" )
 public final class TimeSlider extends FoundationFXControl
 {
@@ -87,14 +87,14 @@ public final class TimeSlider extends FoundationFXControl
     ====** Inner Classes **====================================================
         \*---------------*/
     /**
-     *  The granularity for the
-     *  {@link TimeSlider}.
+     *  <p>{@summary The granularity for the
+     *  {@link TimeSlider}.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @version $Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $
      *  @since 0.4.6
      */
-    @ClassVersion( sourceVersion = "$Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $" )
     @API( status = STABLE, since = "0.4.6" )
     public static enum Granularity
     {
@@ -102,46 +102,45 @@ public final class TimeSlider extends FoundationFXControl
         ====** Enum Declaration **=============================================
             \*------------------*/
         /**
-         *  Only full hours can be selected.
+         *  <p>{@summary Only full hours can be selected.}</p>
          */
         ONE_HOUR( -1 ),
 
         /**
-         *  Half hour steps are possible.
+         *  <p>{@summary Half hour steps are possible.}</p>
          */
         HALF_HOUR( 1 ),
 
         /**
-         *  20 minutes steps can be selected.
+         *  <p>{@summary 20 minutes steps can be selected.}</p>
          */
         TWENTY_MINUTES( 2 ),
 
         /**
-         *  Quarter hour steps are possible.
+         *  <p>{@summary Quarter hour steps are possible.}</p>
          */
         QUARTER_HOUR( 3 ),
 
         /**
-         *  10 minutes steps can be selected.
+         *  <p>{@summary 10 minutes steps can be selected.}</p>
          */
         TEN_MINUTES( 5 ),
 
         /**
-         *  5 minutes steps can be selected.
+         *  <p>{@summary 5 minutes steps can be selected.}</p>
          */
         FIVE_MINUTES( 11 ),
 
         /**
-         *  One minute steps can be selected.
+         *  <p>{@summary One minute steps can be selected.}</p>
          */
         ONE_MINUTE( 59 );
-
 
             /*------------*\
         ====** Attributes **===================================================
             \*------------*/
         /**
-         *  The minor tick count for this granularity.
+         *  <p>{@summary The minor tick count for this granularity.}</p>
          */
         private final int m_MinorTickCount;
 
@@ -149,7 +148,7 @@ public final class TimeSlider extends FoundationFXControl
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  Creates a new instance of {@code Granularity}.
+         *  <p>{@summary {@constructor}}</p>
          *
          *  @param  tickCount   The minor tick count for this granularity.
          */
@@ -162,7 +161,8 @@ public final class TimeSlider extends FoundationFXControl
         ====** Methods **======================================================
             \*---------*/
         /**
-         *  Returns the minor tick count for this granularity.
+         *  <p>{@summary Returns the minor tick count for this
+         *  granularity.}</p>
          *
          *  @return The tick count.
          */
@@ -171,18 +171,18 @@ public final class TimeSlider extends FoundationFXControl
     //  enum Granularity
 
     /**
-     *  An implementation of
+     *  <p>{@summary An implementation of
      *  {@link javafx.css.StyleConverter}
      *  for the
-     *  {@link Granularity}.
+     *  {@link Granularity}.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @version $Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $
      *  @since 0.4.6
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $" )
     @API( status = INTERNAL, since = "0.4.6" )
     private static final class GranularityConverter extends StyleConverter<String,Granularity>
     {
@@ -190,7 +190,7 @@ public final class TimeSlider extends FoundationFXControl
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  Creates a new instance of {@code GranularityConverter}.
+         *  <p>{@summary {@constructor}}</p>
          */
         public GranularityConverter() { /* Just exists */ }
 
@@ -206,7 +206,7 @@ public final class TimeSlider extends FoundationFXControl
             Granularity retValue;
             try
             {
-                retValue = Granularity.valueOf( ((String) value.getValue()).toUpperCase( ROOT ) );
+                retValue = Granularity.valueOf( value.getValue().toUpperCase( ROOT ) );
             }
             catch( final IllegalArgumentException ignored )
             {
@@ -223,19 +223,19 @@ public final class TimeSlider extends FoundationFXControl
         @Override
         public final String toString() { return "GranularityConverter";  }
     }
-    //  class TimeZoneConverter
+    //  class GranularityConverter
 
     /**
-     *  The styleable properties for
-     *  {@link TimeSlider}.
+     *  <p>{@summary The styleable properties for
+     *  {@link TimeSlider}.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @version $Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $
      *  @since 0.4.6
      */
     @SuppressWarnings( {"ProtectedInnerClass", "InnerClassTooDeeplyNested", "AnonymousInnerClass"} )
     @UtilityClass
-    @ClassVersion( sourceVersion = "$Id: TimeSlider.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: TimeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $" )
     @API( status = STABLE, since = "0.4.6" )
     protected static final class StyleableProperties
     {
@@ -243,7 +243,7 @@ public final class TimeSlider extends FoundationFXControl
         ====** Static Initialisations **=======================================
             \*------------------------*/
         /**
-         *  The CSS attribute for {@code GRANULARITY}.
+         *  <p>{@summary The CSS attribute for {@code GRANULARITY}.}</p>
          *
          *  @see #granularityProperty()
          */
@@ -263,7 +263,7 @@ public final class TimeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for {@code SNAP_TO_TICKS}.
+         *  <p>{@summary The CSS attribute for {@code SNAP_TO_TICKS}.}</p>
          *
          *  @see #snapToTicksProperty()
          */
@@ -283,7 +283,7 @@ public final class TimeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for the {@code TIME_ZONE}.
+         *  <p>{@summary The CSS attribute for the {@code TIME_ZONE}.}</p>
          *
          *  @see #timeZoneProperty()
          */
@@ -303,32 +303,28 @@ public final class TimeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attributes for
-         *  {@link TimeSlider}.
+         *  <p>{@summary The CSS attributes for
+         *  {@link TimeSlider}.}</p>
          */
-        @SuppressWarnings( "StaticCollection" )
+        @SuppressWarnings( {"StaticCollection", "FieldNamingConvention"} )
         public static final List<CssMetaData<? extends Styleable, ?>> STYLEABLES = List.of( GRANULARITY, SNAP_TO_TICKS, TIME_ZONE );
 
             /*--------------*\
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  No instance allowed for this class!
+         *  <p>{@summary {@noInstance}}</p>
          */
         private StyleableProperties() { throw new PrivateConstructorForStaticClassCalledError( RangeSlider.StyleableProperties.class ); }
     }
     //  class StyleableProperties
 
-        /*-----------*\
-    ====** Constants **========================================================
-        \*-----------*/
-
         /*------------*\
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  <p>{@summary The property for the day for that the times should be set.}
-     *  The value for this property may not be {@null}.</p>
+     *  <p>{@summary The property for the day for that the times should be
+     *  set.} The value for this property may not be {@null}.</p>
      */
     @SuppressWarnings( "AnonymousInnerClass" )
     private final ObjectProperty<LocalDate> m_DayProperty = new SimpleObjectProperty<>( this, "day", LocalDate.now() )
@@ -356,7 +352,7 @@ public final class TimeSlider extends FoundationFXControl
     /**
      *  <p>{@summary The property that holds the granularity for the
      *  {@code TimeSlider}.} The granularity determines the steps size for the
-     *  time selection.
+     *  time selection.</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableObjectProperty<Granularity> m_GranularityProperty = new SimpleStyleableObjectProperty<>( GRANULARITY, this, "granularity", Granularity.QUARTER_HOUR );
@@ -386,8 +382,8 @@ public final class TimeSlider extends FoundationFXControl
     private final ObjectProperty<OffsetTime> m_LowValueProperty = new SimpleObjectProperty<>(this, "lowValue" );
 
     /**
-     *  The property for the maximum displayed value of this
-     *  {@code TimeSlider}.
+     *  <p>{@summary The property for the maximum displayed value of this
+     *  {@class}.}</p>
      */
     @SuppressWarnings( "AnonymousInnerClass" )
     private final ObjectProperty<LocalTime> m_MaxDisplayProperty = new SimpleObjectProperty<>(this, "maxDisplay" )
@@ -415,14 +411,14 @@ public final class TimeSlider extends FoundationFXControl
     private final ObjectProperty<ZonedDateTime> m_MaxValueProperty = new SimpleObjectProperty<>(this, "maxValue" );
 
     /**
-     *  The binding that updates the internal
-     *  {@link #m_MaxValueProperty}.
+     *  <p>{@summary The binding that updates the internal
+     *  {@link #m_MaxValueProperty}.}</p>
      */
     private final ObjectBinding<ZonedDateTime> m_MaxValueBinding;
 
     /**
-     *  The property for the minimum displayed value of this
-     *  {@code TimeSlider}.
+     *  <p>{@summary The property for the minimum displayed value of this
+     *  {@code TimeSlider}.}</p>
      */
     @SuppressWarnings( "AnonymousInnerClass" )
     private final ObjectProperty<LocalTime> m_MinDisplayProperty = new SimpleObjectProperty<>( this, "minDisplay" )
@@ -450,37 +446,33 @@ public final class TimeSlider extends FoundationFXControl
     private final ObjectProperty<ZonedDateTime> m_MinValueProperty = new SimpleObjectProperty<>( this, "minValue" );
 
     /**
-     *  The binding that updates the internal
-     *  {@link #m_MinValueProperty}.
+     *  <p>{@summary The binding that updates the internal
+     *  {@link #m_MinValueProperty}.}</p>
      */
     private final ObjectBinding<ZonedDateTime> m_MinValueBinding;
 
     /**
-     *  The property for the flag that controls whether the thumbs will snap to
-     *  the tick marks.
+     *  <p>{@summary The property for the flag that controls whether the thumbs
+     *  will snap to the tick marks.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableBooleanProperty m_SnapToTicksProperty = new SimpleStyleableBooleanProperty( SNAP_TO_TICKS, this, "snapToTicks", true );
 
     /**
-     *  The property for the time zone that is used to calculate the offset for
-     *  the times.
+     *  {@summary The property for the time zone that is used to calculate the
+     *  offset for the times.}
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableObjectProperty<ZoneId> m_TimeZoneProperty = new SimpleStyleableObjectProperty<>( TIME_ZONE,this, "timeZone", ZoneId.systemDefault() );
-
-        /*------------------------*\
-    ====** Static Initialisations **===========================================
-        \*------------------------*/
 
         /*--------------*\
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  <p>{@summary Creates a new instance of {@code TimeSlider} for the
-     *  current day and the default time zone.} The time range will be set from
-     *  00:00 to 23:59.</p>
-     *  <p>Once created, the time zone  for the {@code TimeSlider} cannot be
+     *  <p>{@summary Creates a new instance of {@class} for the current day and
+     *  the default time zone.} The time range will be set from 00:00 to
+     *  23:59.</p>
+     *  <p>Once created, the time zone  for the {@class} cannot be
      *  modified.</p>
      */
     public TimeSlider()
@@ -489,10 +481,10 @@ public final class TimeSlider extends FoundationFXControl
     }   //  TimeSlider()
 
     /**
-     *  <p>{@summary Creates a new instance of {@code TimeSlider} for the given
-     *  day and the default time zone.} The time range will be set from 00:00
-     *  to 23:59.</p>
-     *  <p>Once created, the time zone  for the {@code TimeSlider} cannot be
+     *  <p>{@summary Creates a new instance of {@class} for the given day and
+     *  the default time zone.} The time range will be set from 00:00 to
+     *  23:59.</p>
+     *  <p>Once created, the time zone  for the {@class} cannot be
      *  modified.</p>
      *
      *  @param  day The day for the time slider.
@@ -503,10 +495,10 @@ public final class TimeSlider extends FoundationFXControl
     }   //  TimeSlider()
 
     /**
-     *  <p>{@summary Creates a new instance of {@code TimeSlider} for the given
-     *  day and the given time zone.} The time range will be set from 00:00
-     *  to 23:59.</p>
-     *  <p>Once created, the time zone  for the {@code TimeSlider} cannot be
+     *  <p>{@summary Creates a new instance of {@class} for the given day and
+     *  the given time zone.} The time range will be set from 00:00 to
+     *  23:59.</p>
+     *  <p>Once created, the time zone  for the {@class} cannot be
      *  modified.</p>
      *
      *  @param  day The day for the time slider.
@@ -518,9 +510,9 @@ public final class TimeSlider extends FoundationFXControl
     }   //  TimeSlider()
 
     /**
-     *  <p>{@summary Creates a new instance of {@code TimeSlider} for the
-     *  current day and the default time zone.}</p>
-     *  <p>Once created, the time zone  for the {@code TimeSlider} cannot be
+     *  <p>{@summary Creates a new instance of {@class} for the current day and
+     *  the default time zone.}</p>
+     *  <p>Once created, the time zone  for the {@class} cannot be
      *  modified.</p>
      *
      *  @param  min The minimum displayed time for the slider.
@@ -533,9 +525,9 @@ public final class TimeSlider extends FoundationFXControl
     }   //  TimeSlider()
 
     /**
-     *  <p>{@summary Creates a new instance of {@code TimeSlider} for the
-     *  given day and the default time zone.}</p>
-     *  <p>Once created, the time zone  for the {@code TimeSlider} cannot be
+     *  <p>{@summary Creates a new instance of {@class} for the given day and
+     *  the default time zone.}</p>
+     *  <p>Once created, the time zone  for the {@class} cannot be
      *  modified.</p>
      *
      *  @param  day The day for the time slider.
@@ -549,9 +541,9 @@ public final class TimeSlider extends FoundationFXControl
     }   //  TimeSlider()
 
     /**
-     *  <p>{@summary Creates a new instance of {@code TimeSlider} for the
-     *  given day and the given time zone.}</p>
-     *  <p>Once created, the time zone  for the {@code TimeSlider} cannot be
+     *  <p>{@summary Creates a new instance of {@class} for the given day and
+     *  the given time zone.}</p>
+     *  <p>Once created, the time zone  for the {@class} cannot be
      *  modified.</p>
      *
      *  @param  day The day for the time slider.
@@ -609,10 +601,10 @@ public final class TimeSlider extends FoundationFXControl
     }   //  createDefaultSkin()
 
     /**
-     *  The implementation of
+     *  <p>{@summary The implementation of
      *  {@link ChangeListener}
      *  that responds on changes to the
-     *  {@linkplain #dayProperty() day property}.
+     *  {@linkplain #dayProperty() day property}.}</p>
      *
      *  @param  observable    The observable.
      *  @param  oldValue    The old value.
@@ -666,35 +658,35 @@ public final class TimeSlider extends FoundationFXControl
     public final ReadOnlyObjectProperty<Duration> durationProperty(){ return m_DurationProperty; }
 
     /**
-     *  Returns the day for the times.
+     *  <p>{@summary Returns the day for the times.}</p>
      *
      *  @return The day.
      */
     public final LocalDate getDay() { return m_DayProperty.get(); }
 
     /**
-     *  Returns the duration for the time slider.
+     *  <p>{@summary Returns the duration for the time slider.}</p>
      *
      *  @return The duration.
      */
     public final Duration getDuration() { return m_DurationProperty.get(); }
 
     /**
-     *  Returns the granularity for the time slider.
+     *  <p>{@summary Returns the granularity for the time slider.}</p>
      *
      *  @return The granularity.
      */
     public final Granularity getGranularity() { return m_GranularityProperty.get(); }
 
     /**
-     *  Returns the current high value for the time slider.
+     *  <p>{@summary Returns the current high value for the time slider.}</p>
      *
      *  @return The high value.
      */
     public final OffsetTime getHighValue() { return m_HighValueProperty.get(); }
 
     /**
-     *  Returns the current low value for the range slider.
+     *  <p>{@summary Returns the current low value for the range slider.}</p>
      *
      *  @return The low value.
      */
@@ -721,8 +713,8 @@ public final class TimeSlider extends FoundationFXControl
     public final LocalTime getMin() { return m_MinDisplayProperty.get(); }
 
     /**
-     *  Returns the time zone that is used to calculate the offset for the
-     *  times.
+     *  <p>{@summary Returns the time zone that is used to calculate the offset
+     *  for the times.}</p>
      *
      *  @return The time zone.
      */
@@ -752,8 +744,8 @@ public final class TimeSlider extends FoundationFXControl
     public final ObjectProperty<OffsetTime> highValueProperty() { return m_HighValueProperty; }
 
     /**
-     *  Returns the flag that controls whether the thumbs will snap to the tick
-     *  marks.
+     *  <p>{@summary Returns the flag that controls whether the thumbs will
+     *  snap to the tick marks.}</p>
      *
      *  @return {@true} if the thumbs will snap to the tick marks,
      *      otherwise {@false}.
@@ -778,7 +770,7 @@ public final class TimeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that holds the maximum
-     *  displayed value for this {@code TimeSlider}.}</p>
+     *  displayed value for this {@class}.}</p>
      *
      *  @return The property reference.
      */
@@ -786,7 +778,7 @@ public final class TimeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that holds the maximum
-     *  value for this {@code TimeSlider}.}</p>
+     *  value for this {@class}.}</p>
      *
      *  @return The property reference.
      */
@@ -794,7 +786,7 @@ public final class TimeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that holds the minimum
-     *  value for this {@code TimeSlider}.}</p>
+     *  value for this {@class}.}</p>
      *
      *  @return The property reference.
      */
@@ -802,21 +794,21 @@ public final class TimeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that holds the minimum
-     *  for this {@code TimeSlider}.}</p>
+     *  for this {@class}.}</p>
      *
      *  @return The property reference.
      */
     public final ReadOnlyObjectProperty<ZonedDateTime> minValueProperty() { return m_MinValueProperty; }
 
     /**
-     *  Sets the day for this {@code TimeSlider}.
+     *  <p>{@summary Sets the day for this {@class}.}</p>
      *
      *  @param  day The day.
      */
     public final void setDay( final LocalDate day ) { m_DayProperty.set( requireNonNullArgument( day, "day" ) ); }
 
     /**
-     *  Sets the granularity for this {@code TimeSlider}.
+     *  <p>{@summary Sets the granularity for this {@class}.}</p>
      *
      *  @param  granularity The granularity.
      */
@@ -826,24 +818,24 @@ public final class TimeSlider extends FoundationFXControl
     }   //  setGranularity()
 
     /**
-     *  Sets the high value for this {@code TimeSlider}, which may or may not
-     *  be clamped to be within the allowable range as specified by the
+     *  <p>{@summary Sets the high value for this {@class}, which may or may
+     *  not be clamped to be within the allowable range as specified by the
      *  {@link #minDisplayProperty() min}
      *  and
      *  {@link #maxDisplayProperty() max}
-     *  properties.
+     *  properties.}</p>
      *
      *  @param  highValue   The value.
      */
     public final void setHighValue( final OffsetTime highValue ) { m_HighValueProperty.set( highValue ); }
 
     /**
-     *  Sets the high value for this {@code TimeSlider}, which may or may not
-     *  be clamped to be within the allowable range as specified by the
+     *  <p>{@summary Sets the high value for this {@class}, which may or may
+     *  not be clamped to be within the allowable range as specified by the
      *  {@link #minDisplayProperty() min}
      *  and
      *  {@link #maxDisplayProperty() max}
-     *  properties.
+     *  properties.}</p>
      *
      *  @param  highValue   The value.
      */
@@ -858,24 +850,24 @@ public final class TimeSlider extends FoundationFXControl
     }   //  setHighValue()
 
     /**
-     *  Sets the low value for this {@code TimeSlider}, which may or may not be
-     *  clamped to be within the allowable range as specified by the
+     *  <p>{@summary Sets the low value for this {@class}, which may or may not
+     *  be clamped to be within the allowable range as specified by the
      *  {@link #minDisplayProperty() min}
      *  and
      *  {@link #maxDisplayProperty() max}
-     *  properties.
+     *  properties.}</p>
      *
      *  @param  lowValue The value.
      */
     public final void setLowValue( final OffsetTime lowValue ) { m_LowValueProperty.set( lowValue ); }
 
     /**
-     *  Sets the low value for this {@code TimeSlider}, which may or may not be
-     *  clamped to be within the allowable range as specified by the
+     *  <p>{@summary Sets the low value for this {@class}, which may or may not
+     *  be clamped to be within the allowable range as specified by the
      *  {@link #minDisplayProperty() min}
      *  and
      *  {@link #maxDisplayProperty() max}
-     *  properties.
+     *  properties.}</p>
      *
      *  @param  lowValue The value.
      */
@@ -890,22 +882,22 @@ public final class TimeSlider extends FoundationFXControl
     }   //  setLowValue()
 
     /**
-     *  Sets the maximum displayed value for this {@code TimeSlider}.
+     *  <p>{@summary Sets the maximum displayed value for this {@class}.}</p>
      *
      *  @param  max The new value.
      */
     public final void setMax( final LocalTime max ) { m_MaxDisplayProperty.set( max ); }
 
     /**
-     *  Sets the minimum displayed value for this  {@code TimeSlider}.
+     *  <p>{@summary Sets the minimum displayed value for this  {@class}.}</p>
      *
      *  @param  min The new value
      */
     public final void setMin( final LocalTime min ) { m_MinDisplayProperty.set( min ); }
 
     /**
-     *  Sets the flag that controls whether the thumbs will snap to the tick
-     *  marks.
+     *  <p>{@summary Sets the flag that controls whether the thumbs will snap
+     *  to the tick marks.}</p>
      *
      *  @param  flag    {@true} if the thumbs snaps to the tick marks,
      *      {@false} if not.
@@ -918,8 +910,8 @@ public final class TimeSlider extends FoundationFXControl
      *  <p>{@summary Returns a reference to the property that holds the flag
      *  that indicates whether the
      *  {@linkplain #lowValueProperty() low value}/{@linkplain #highValueProperty() high value}
-     *  thumbs of the {@code TimeSlider} should always be aligned with the
-     *  tick marks.} This is honored even if the tick marks are not shown.</p>
+     *  thumbs of the {@class} should always be aligned with the tick marks.}
+     *  This is honoured even if the tick marks are not shown.</p>
      *
      *  @return The property reference.
      */

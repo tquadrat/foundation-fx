@@ -93,7 +93,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.fx 0.25.17 API</p></div>      <p>Build: 2026-12-26T16:33:28.632542250Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.fx 0.25.17 API</p></div>      <p>Build: 2026-12-30T19:00:59.855053224Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -270,18 +270,18 @@ loadScripts(document, 'script');</script>
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: RangeSlider.java 1303 2026-11-24 01:38:28Z tquadrat $")
+<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: RangeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $")
 <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html" title="class or interface in org.apiguardian.api" class="external-link">@API</a>(<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#status()" title="class or interface in org.apiguardian.api" class="external-link">status</a>=<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.Status.html#STABLE" title="class or interface in org.apiguardian.api" class="external-link">STABLE</a>,
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.4.6")
-</span><span class="modifiers">public final class </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-143">RangeSlider</a></span>
+</span><span class="modifiers">public final class </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-146">RangeSlider</a></span>
 <span class="extends-implements">extends <a href="../internal/FoundationFXControl.html" title="class in org.tquadrat.foundation.fx.internal">FoundationFXControl</a></span></div>
 <div class="block"><p>The <code>RangeSlider</code> control is simply a JavaFX
 <a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Slider.html" title="class or interface in javafx.scene.control" class="external-link"><code>Slider</code></a>
 control with support for two 'thumbs', rather than one. A thumb is the
 non-technical name for the draggable area inside the
 <code>Slider</code>/<code>RangeSlider</code> that allows for a value to be set.</p>
-<p>Because the RangeSlider has two thumbs, it also has a few additional
-rules and user interactions:</p>
+<p>Because the <code>RangeSlider</code> has two thumbs, it also has a few additional rules
+and user interactions:</p>
 <ol>
   <li>The 'lower value' thumb can not move past the 'higher value'
     thumb.</li>
@@ -307,10 +307,9 @@ rules and user interactions:</p>
  </ol>
 
 <h2 id="code-samples-heading">Code Samples</h2>
-<p>Instantiating a <code>RangeSlider</code> is simple. The first decision is to
-decide whether a horizontal or a vertical track is more appropriate. By
-default <code>RangeSlider</code> instances are horizontal, but this can be
-changed by setting the
+<p>Instantiating a <code>RangeSlider</code> is simple. The first decision is to decide
+whether a horizontal or a vertical track is more appropriate. By default
+<code>RangeSlider</code> instances are horizontal, but this can be changed by setting the
 <a href="#orientationProperty()"><code>orientation</code></a>
 property.</p>
 <p>Once the orientation is determined, the next most important decision is
@@ -327,21 +326,29 @@ to instantiate a <code>RangeSlider</code>: the
 <a href="#%3Cinit%3E(double,double,double,double)">constructor</a>
 takes four doubles, representing <code>min</code>, <code>max</code>, <code>lowValue</code>
 and <code>highValue</code> (in that order).</p>
-<p>For example, here is a simple horizontal <code>RangeSlider</code> that has a
-minimum value of 0, a maximum value of 100, a low value of 10 and a high
-value of 90:</p>
-<pre><code>final RangeSlider hSlider = new RangeSlider( 0, 100, 10, 90 );</code></pre>
+<p>For example, here is a simple horizontal <code>RangeSlider</code> that has a minimum
+value of 0, a maximum value of 100, a low value of 10 and a high value of
+90:</p>
+<div class="snippet-container"><button class="copy snippet-copy" aria-label="Copy snippet" onclick="copySnippet(this)"><span data-copied="Copied!">Copy</span><img src="../../../../../../resource-files/copy.svg" alt="Copy snippet"></button>
+<pre class="snippet" id="snippet-org.tquadrat.foundation.fx.control.RangeSlider1"><code class="language-java">final RangeSlider hSlider = new RangeSlider( 0, 100, 10, 90 );
+</code></pre>
+</div>
+
 <p>To create a vertical slider, simply do the following:</p>
-<pre><code> final RangeSlider vSlider = new RangeSlider( 0, 200, 30, 150 );
-vSlider.setOrientation( Orientation.VERTICAL );</code></pre>
-<p>This code creates a vertical <code>RangeSlider</code> with a <code>min</code>
-value of 0, a <code>max</code> value of 200, a <code>low</code> value of 30, and a
-<code>high</code> value of 150.</p></div>
+<div class="snippet-container"><button class="copy snippet-copy" aria-label="Copy snippet" onclick="copySnippet(this)"><span data-copied="Copied!">Copy</span><img src="../../../../../../resource-files/copy.svg" alt="Copy snippet"></button>
+<pre class="snippet" id="snippet-org.tquadrat.foundation.fx.control.RangeSlider2"><code class="language-java">final RangeSlider vSlider = new RangeSlider( 0, 200, 30, 150 );
+vSlider.setOrientation( Orientation.VERTICAL );
+</code></pre>
+</div>
+
+<p>This code creates a vertical <code>RangeSlider</code> with a <code>min</code> value of 0, a
+<code>max</code> value of 200, a <code>low</code> value of 30, and a <code>high</code>
+value of 150.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
-<dd>$Id: RangeSlider.java 1303 2026-11-24 01:38:28Z tquadrat $</dd>
+<dd>$Id: RangeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $</dd>
 <dt>Since:</dt>
 <dd>0.4.6</dd>
 <dt>See Also:</dt>
@@ -493,8 +500,7 @@ implementation should show tick marks.</div>
 <div class="block">Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>RangeSlider</code> should always be aligned with the
-tick marks.</div>
+thumbs of the <code>RangeSlider</code> should always be aligned with the tick marks.</div>
 </div>
 </div>
 <div class="inherited-list">
@@ -523,7 +529,8 @@ tick marks.</div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#DEFAULT_STYLE_CLASS" class="member-name-link">DEFAULT_STYLE_CLASS</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The default style class for <code>RangeSlider</code> instances: "range-slider".</div>
+<div class="block">The default style class for <code>RangeSlider</code> instances:
+"range-slider".</div>
 </div>
 <div class="col-first odd-row-color"><code>private static final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/PseudoClass.html" title="class or interface in javafx.css" class="external-link">PseudoClass</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#HORIZONTAL_PSEUDOCLASS_STATE" class="member-name-link">HORIZONTAL_PSEUDOCLASS_STATE</a></code></div>
@@ -534,8 +541,8 @@ tick marks.</div>
 <div class="col-first even-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableDoubleProperty.html" title="class or interface in javafx.css" class="external-link">StyleableDoubleProperty</a></code></div>
 <div class="col-second even-row-color"><code><a href="#m_BlockIncrementProperty" class="member-name-link">m_BlockIncrementProperty</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The property for the amount by which to adjust the slider if the track
-of the slider is clicked.</div>
+<div class="block">The property for the amount by which to adjust the slider
+if the track of the slider is clicked.</div>
 </div>
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#m_HighValueChangingProperty" class="member-name-link">m_HighValueChangingProperty</a></code></div>
@@ -562,7 +569,8 @@ this <code>RangeSlider</code>.</div>
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableDoubleProperty.html" title="class or interface in javafx.css" class="external-link">StyleableDoubleProperty</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#m_MajorTickUnitProperty" class="member-name-link">m_MajorTickUnitProperty</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The property for the unit distance between major tick marks.</div>
+<div class="block">The property for the unit distance between major tick
+marks.</div>
 </div>
 <div class="col-first even-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></code></div>
 <div class="col-second even-row-color"><code><a href="#m_MaxProperty" class="member-name-link">m_MaxProperty</a></code></div>
@@ -572,8 +580,8 @@ this <code>RangeSlider</code>.</div>
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableIntegerProperty.html" title="class or interface in javafx.css" class="external-link">StyleableIntegerProperty</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#m_MinorTickCountProperty" class="member-name-link">m_MinorTickCountProperty</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The property for the number of minor ticks to place between any two
-major ticks.</div>
+<div class="block">The property for the number of minor ticks to place
+between any two major ticks.</div>
 </div>
 <div class="col-first even-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></code></div>
 <div class="col-second even-row-color"><code><a href="#m_MinProperty" class="member-name-link">m_MinProperty</a></code></div>
@@ -583,26 +591,28 @@ major ticks.</div>
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a><wbr>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&gt;</code></div>
 <div class="col-second odd-row-color"><code><a href="#m_OrientationProperty" class="member-name-link">m_OrientationProperty</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The property that holds the orientation of this <code>RangeSlider</code>.</div>
+<div class="block">The property that holds the orientation of this
+<code>RangeSlider</code>.</div>
 </div>
 <div class="col-first even-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></code></div>
 <div class="col-second even-row-color"><code><a href="#m_ShowTickLabelsProperty" class="member-name-link">m_ShowTickLabelsProperty</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The property for the flag that indicates whether the labels for the
-tick marks are shown or not.</div>
+<div class="block">The property for the flag that indicates whether the
+labels for the tick marks are shown or not.</div>
 </div>
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#m_ShowTickMarksProperty" class="member-name-link">m_ShowTickMarksProperty</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The property that holds the flag that specifies whether the
+<div class="block">The property that holds the flag that specifies whether
+the
 <a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link"><code>Skin</code></a>
 implementation should show tick marks for this <code>RangeSlider</code>.</div>
 </div>
 <div class="col-first even-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></code></div>
 <div class="col-second even-row-color"><code><a href="#m_SnapToTicksProperty" class="member-name-link">m_SnapToTicksProperty</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The property for the flag that controls whether the thumbs will snap to
-the tick marks.</div>
+<div class="block">The property for the flag that controls whether the thumbs
+will snap to the tick marks.</div>
 </div>
 <div class="col-first odd-row-color"><code>private final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a><wbr>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</code></div>
 <div class="col-second odd-row-color"><code><a href="#m_TickLabelFormatterProperty" class="member-name-link">m_TickLabelFormatterProperty</a></code></div>
@@ -635,7 +645,8 @@ the tick marks.</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">RangeSlider</a>()</code></div>
 <div class="col-last even-row-color">
 <div class="block">Creates a new <code>RangeSlider</code> instance using default values
-of 0.0, 0.25, 0.75 and 1.0 for min/lowValue/highValue/max, respectively.</div>
+of 0.0, 0.25, 0.75 and 1.0 for min/lowValue/highValue/max,
+respectively.</div>
 </div>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(double,double,double,double)" class="member-name-link">RangeSlider</a><wbr>(double&nbsp;min,
  double&nbsp;max,
@@ -696,10 +707,10 @@ properties.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#adjustValues()" class="member-name-link">adjustValues</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Ensures that <code>min</code> is always &lt;&nbsp;<code>max</code>, that the
-current <code>value</code> is always somewhere between the two, and that if
-<code>snapToTicks</code> is set then the <code>value</code> will always be set to
-align with a tick mark.</div>
+<div class="block">Ensures that <code>min</code> is always &lt;&nbsp;<code>max</code>,
+that the current <code>value</code> is always somewhere between the two, and
+that if <code>snapToTicks</code> is set then the <code>value</code> will always
+be set to align with a tick mark.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#blockIncrementProperty()" class="member-name-link">blockIncrementProperty</a>()</code></div>
@@ -732,8 +743,8 @@ amount.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final double</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getBlockIncrement()" class="member-name-link">getBlockIncrement</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the amount by which to adjust the slider if the track of the
- slider is clicked.</div>
+<div class="block">Returns the amount by which to adjust the slider if the
+ track of the slider is clicked.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/CssMetaData.html" title="class or interface in javafx.css" class="external-link">CssMetaData</a>&lt;? extends <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/Styleable.html" title="class or interface in javafx.css" class="external-link">Styleable</a>, ?&gt;&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#getClassCssMetaData()" class="member-name-link">getClassCssMetaData</a>()</code></div>
@@ -769,19 +780,18 @@ of its super classes.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final double</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getMax()" class="member-name-link">getMax</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the maximum value for this
-<code>RangeSlider</code>.</div>
+<div class="block">Returns the maximum value for this <code>RangeSlider</code>.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final double</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getMin()" class="member-name-link">getMin</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the minimum value for this
-<code>RangeSlider</code>.</div>
+<div class="block">Returns the minimum value for this <code>RangeSlider</code>.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final int</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getMinorTickCount()" class="member-name-link">getMinorTickCount</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the number of minor ticks to place between any two major ticks.</div>
+<div class="block">Returns the number of minor ticks to place between any two
+major ticks.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getOrientation()" class="member-name-link">getOrientation</a>()</code></div>
@@ -824,31 +834,32 @@ amount.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isHighValueChanging()" class="member-name-link">isHighValueChanging</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns whether the high value of this <code>RangeSlider</code> is currently
-changing.</div>
+<div class="block">Returns whether the high value of this <code>RangeSlider</code> is
+currently changing.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isLowValueChanging()" class="member-name-link">isLowValueChanging</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns whether the low value of this <code>RangeSlider</code> is currently
-changing.</div>
+<div class="block">Returns whether the low value of this <code>RangeSlider</code> is
+currently changing.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isShowTickLabels()" class="member-name-link">isShowTickLabels</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the flag indicating whether labels of tick marks are being
-shown.</div>
+<div class="block">Returns the flag indicating whether labels of tick marks
+are being shown.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isShowTickMarks()" class="member-name-link">isShowTickMarks</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the flag indication whether the tick marks are shown.</div>
+<div class="block">Returns the flag indication whether the tick marks are
+shown.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isSnapToTicks()" class="member-name-link">isSnapToTicks</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="block">Returns the flag that controls whether the thumbs will
+snap to the tick marks.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a><wbr>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#labelFormatterProperty()" class="member-name-link">labelFormatterProperty</a>()</code></div>
@@ -902,14 +913,14 @@ orientation of this <code>RangeSlider</code>.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setBlockIncrement(double)" class="member-name-link">setBlockIncrement</a><wbr>(double&nbsp;value)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the amount by which to adjust the slider if the track of the
-slider is clicked.</div>
+<div class="block">Sets the amount by which to adjust the slider if the track
+of the slider is clicked.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setHighValue(double)" class="member-name-link">setHighValue</a><wbr>(double&nbsp;high)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the high value for the range slider, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="block">Sets the high value for the range slider, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minProperty()"><code>min</code></a>
 and
 <a href="#maxProperty()"><code>max</code></a>
@@ -928,8 +939,8 @@ properties.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setLowValue(double)" class="member-name-link">setLowValue</a><wbr>(double&nbsp;low)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the low value for the range slider, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="block">Sets the low value for the range slider, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minProperty()"><code>min</code></a>
 and
 <a href="#maxProperty()"><code>max</code></a>
@@ -953,12 +964,13 @@ properties.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setMin(double)" class="member-name-link">setMin</a><wbr>(double&nbsp;min)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the minimum value for this  <code>RangeSlider</code>.</div>
+<div class="block">Sets the minimum value for this <code>RangeSlider</code>.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setMinorTickCount(int)" class="member-name-link">setMinorTickCount</a><wbr>(int&nbsp;numberOfTicks)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the number of minor ticks to place between any two major ticks.</div>
+<div class="block">Sets the number of minor ticks to place between any two
+major ticks.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setOrientation(javafx.geometry.Orientation)" class="member-name-link">setOrientation</a><wbr>(<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&nbsp;orientation)</code></div>
@@ -968,7 +980,8 @@ properties.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setShowTickLabels(boolean)" class="member-name-link">setShowTickLabels</a><wbr>(boolean&nbsp;flag)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets whether labels of tick marks should be shown or not.</div>
+<div class="block">Sets whether labels of tick marks should be shown or
+not.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setShowTickMarks(boolean)" class="member-name-link">setShowTickMarks</a><wbr>(boolean&nbsp;flag)</code></div>
@@ -978,8 +991,8 @@ properties.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setSnapToTicks(boolean)" class="member-name-link">setSnapToTicks</a><wbr>(boolean&nbsp;flag)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="block">Sets the flag that controls whether the thumbs will snap
+to the tick marks.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#showTickLabelsProperty()" class="member-name-link">showTickLabelsProperty</a>()</code></div>
@@ -1001,13 +1014,13 @@ implementation should show tick marks.</div>
 <div class="block">Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>RangeSlider</code> should always be aligned with the
-tick marks.</div>
+thumbs of the <code>RangeSlider</code> should always be aligned with the tick marks.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>private final double</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#snapValueToTicks(double)" class="member-name-link">snapValueToTicks</a><wbr>(double&nbsp;value)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Aligns the given value with the nearest tick mark value.</div>
+<div class="block">Aligns the given value with the nearest tick mark
+value.</div>
 </div>
 </div>
 </div>
@@ -1048,7 +1061,7 @@ tick marks.</div>
 <section class="detail" id="blockIncrementProperty">
 <h3>blockIncrement</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-705">blockIncrementProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-717">blockIncrementProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the amount
 by which to adjust the slider if the track of the slider is
 clicked. This is used when manipulating the slider position using
@@ -1073,7 +1086,7 @@ be used.</p></div>
 <section class="detail" id="highValueChangingProperty">
 <h3>highValueChanging</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-854">highValueChangingProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-866">highValueChangingProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that indicates a
 change to the high value of this <code>RangeSlider</code>.</p>
 <p>When the property is set to <code>true</code>, it indicates that the
@@ -1097,7 +1110,7 @@ computed, it is set back to <code>false</code>.</p></div>
 <section class="detail" id="highValueProperty">
 <h3>highValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-868">highValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-880">highValueProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the high
 value.</p>
 <p>The high value property represents the current position of the high
@@ -1123,7 +1136,7 @@ properties. By default, this value is 100.</p></div>
 <section class="detail" id="labelFormatterProperty">
 <h3>labelFormatter</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-942">labelFormatterProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-955">labelFormatterProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the
 <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link"><code>StringConverter</code></a>
 that is used to format the tick mark labels.</p>
@@ -1145,7 +1158,7 @@ that is used to format the tick mark labels.</p>
 <section class="detail" id="lowValueChangingProperty">
 <h3>lowValueChanging</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-957">lowValueChangingProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-970">lowValueChangingProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that indicates a
 change to the low value of this <code>RangeSlider</code>.</p>
 <p>When the property is set to <code>true</code>, it indicates that the
@@ -1169,7 +1182,7 @@ computed, the property is set back to <code>false</code>.</p></div>
 <section class="detail" id="lowValueProperty">
 <h3>lowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-971">lowValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-984">lowValueProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the low
 value.</p>
 <p>The low value property represents the current position of the low
@@ -1195,7 +1208,7 @@ properties. By default, this value is 0.</p></div>
 <section class="detail" id="majorTickUnitProperty">
 <h3>majorTickUnit</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-988">majorTickUnitProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1001">majorTickUnitProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the unit
 distance between major tick marks. For example, if the
 <a href="#minProperty()">min value</a>
@@ -1224,7 +1237,7 @@ marks.</p></div>
 <section class="detail" id="maxProperty">
 <h3>max</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-996">maxProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1009">maxProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the maximum
 value for this <code>RangeSlider</code>.</p></div>
 <dl class="notes">
@@ -1244,7 +1257,7 @@ value for this <code>RangeSlider</code>.</p></div>
 <section class="detail" id="minorTickCountProperty">
 <h3>minorTickCount</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/IntegerProperty.html" title="class or interface in javafx.beans.property" class="external-link">IntegerProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1006">minorTickCountProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/IntegerProperty.html" title="class or interface in javafx.beans.property" class="external-link">IntegerProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1019">minorTickCountProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the number
 of minor ticks to place between any two major ticks. This number
 should be positive or zero. Out of range values will disable minor
@@ -1266,7 +1279,7 @@ ticks, as will a value of zero.</p></div>
 <section class="detail" id="minProperty">
 <h3>min</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1014">minProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1027">minProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the minimum
 value for this <code>RangeSlider</code>.</p></div>
 <dl class="notes">
@@ -1286,7 +1299,7 @@ value for this <code>RangeSlider</code>.</p></div>
 <section class="detail" id="orientationProperty">
 <h3>orientation</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1026">orientationProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1039">orientationProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the
 orientation of this <code>RangeSlider</code>.</p>
 <p>The orientation can either be
@@ -1310,7 +1323,7 @@ or
 <section class="detail" id="showTickLabelsProperty">
 <h3>showTickLabels</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1177">showTickLabelsProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1192">showTickLabelsProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that indicates that the labels for tick marks should be shown.</p>
 <p>Typically, a
@@ -1335,7 +1348,7 @@ is also <code>true</code>.</p></div>
 <section class="detail" id="showTickMarksProperty">
 <h3>showTickMarks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1187">showTickMarksProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1202">showTickMarksProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that specifies whether the
 <a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link"><code>Skin</code></a>
@@ -1357,12 +1370,12 @@ implementation should show tick marks.</p></div>
 <section class="detail" id="snapToTicksProperty">
 <h3>snapToTicks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1198">snapToTicksProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1213">snapToTicksProperty</a></span></div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>RangeSlider</code> should always be aligned with the
-tick marks. This is honored even if the tick marks are not shown.</p></div>
+thumbs of the <code>RangeSlider</code> should always be aligned with the tick marks.
+This is honoured even if the tick marks are not shown.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -1388,8 +1401,9 @@ tick marks. This is honored even if the tick marks are not shown.</p></div>
 <section class="detail" id="DEFAULT_STYLE_CLASS">
 <h3>DEFAULT_STYLE_CLASS</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-359">DEFAULT_STYLE_CLASS</a></span></div>
-<div class="block">The default style class for <code>RangeSlider</code> instances: "range-slider".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-367">DEFAULT_STYLE_CLASS</a></span></div>
+<div class="block"><p>The default style class for <code>RangeSlider</code> instances:
+"range-slider".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -1405,9 +1419,9 @@ tick marks. This is honored even if the tick marks are not shown.</p></div>
 <section class="detail" id="m_BlockIncrementProperty">
 <h3>m_BlockIncrementProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableDoubleProperty.html" title="class or interface in javafx.css" class="external-link">StyleableDoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-368">m_BlockIncrementProperty</a></span></div>
-<div class="block">The property for the amount by which to adjust the slider if the track
-of the slider is clicked.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableDoubleProperty.html" title="class or interface in javafx.css" class="external-link">StyleableDoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-376">m_BlockIncrementProperty</a></span></div>
+<div class="block"><p>The property for the amount by which to adjust the slider
+if the track of the slider is clicked.</p></div>
 </div>
 </section>
 </li>
@@ -1415,7 +1429,7 @@ of the slider is clicked.</div>
 <section class="detail" id="m_HighValueChangingProperty">
 <h3>m_HighValueChangingProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-375">m_HighValueChangingProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-383">m_HighValueChangingProperty</a></span></div>
 <div class="block"><p>The property that indicates a change to the high value of
 this <code>RangeSlider</code>.</p></div>
 </div>
@@ -1425,7 +1439,7 @@ this <code>RangeSlider</code>.</p></div>
 <section class="detail" id="m_HighValueProperty">
 <h3>m_HighValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-387">m_HighValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-395">m_HighValueProperty</a></span></div>
 <div class="block"><p>The high value property. It represents the current
 position of the high value thumb, and is within the allowable range as
 specified by the
@@ -1440,7 +1454,7 @@ properties. By default, this value is 100.</p></div>
 <section class="detail" id="m_LowValueChangingProperty">
 <h3>m_LowValueChangingProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-401">m_LowValueChangingProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-409">m_LowValueChangingProperty</a></span></div>
 <div class="block"><p>The property that indicates a change to the low value of
 this <code>RangeSlider</code>.</p></div>
 </div>
@@ -1450,7 +1464,7 @@ this <code>RangeSlider</code>.</p></div>
 <section class="detail" id="m_LowValueProperty">
 <h3>m_LowValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-413">m_LowValueProperty</a></span></div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-421">m_LowValueProperty</a></span></div>
 <div class="block"><p>The low value property. It represents the current
 position of the low value thumb, and is within the allowable range as
 specified by the
@@ -1465,8 +1479,9 @@ properties. By default, this value is 0.</p></div>
 <section class="detail" id="m_MajorTickUnitProperty">
 <h3>m_MajorTickUnitProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableDoubleProperty.html" title="class or interface in javafx.css" class="external-link">StyleableDoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-426">m_MajorTickUnitProperty</a></span></div>
-<div class="block">The property for the unit distance between major tick marks.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableDoubleProperty.html" title="class or interface in javafx.css" class="external-link">StyleableDoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-435">m_MajorTickUnitProperty</a></span></div>
+<div class="block"><p>The property for the unit distance between major tick
+marks.</p></div>
 </div>
 </section>
 </li>
@@ -1474,8 +1489,8 @@ properties. By default, this value is 0.</p></div>
 <section class="detail" id="m_MaxProperty">
 <h3>m_MaxProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-445">m_MaxProperty</a></span></div>
-<div class="block">The property for the maximum value of this <code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-454">m_MaxProperty</a></span></div>
+<div class="block"><p>The property for the maximum value of this <code>RangeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1483,9 +1498,9 @@ properties. By default, this value is 0.</p></div>
 <section class="detail" id="m_MinorTickCountProperty">
 <h3>m_MinorTickCountProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableIntegerProperty.html" title="class or interface in javafx.css" class="external-link">StyleableIntegerProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-463">m_MinorTickCountProperty</a></span></div>
-<div class="block">The property for the number of minor ticks to place between any two
-major ticks.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableIntegerProperty.html" title="class or interface in javafx.css" class="external-link">StyleableIntegerProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-472">m_MinorTickCountProperty</a></span></div>
+<div class="block"><p>The property for the number of minor ticks to place
+between any two major ticks.</p></div>
 </div>
 </section>
 </li>
@@ -1493,8 +1508,8 @@ major ticks.</div>
 <section class="detail" id="m_MinProperty">
 <h3>m_MinProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-469">m_MinProperty</a></span></div>
-<div class="block">The property for the maximum value of this <code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-478">m_MinProperty</a></span></div>
+<div class="block"><p>The property for the maximum value of this <code>RangeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1502,8 +1517,9 @@ major ticks.</div>
 <section class="detail" id="m_OrientationProperty">
 <h3>m_OrientationProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-486">m_OrientationProperty</a></span></div>
-<div class="block">The property that holds the orientation of this <code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableObjectProperty.html" title="class or interface in javafx.css" class="external-link">StyleableObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-496">m_OrientationProperty</a></span></div>
+<div class="block"><p>The property that holds the orientation of this
+<code>RangeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1511,9 +1527,9 @@ major ticks.</div>
 <section class="detail" id="m_ShowTickLabelsProperty">
 <h3>m_ShowTickLabelsProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-505">m_ShowTickLabelsProperty</a></span></div>
-<div class="block">The property for the flag that indicates whether the labels for the
-tick marks are shown or not.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-515">m_ShowTickLabelsProperty</a></span></div>
+<div class="block"><p>The property for the flag that indicates whether the
+labels for the tick marks are shown or not.</p></div>
 </div>
 </section>
 </li>
@@ -1521,10 +1537,11 @@ tick marks are shown or not.</div>
 <section class="detail" id="m_ShowTickMarksProperty">
 <h3>m_ShowTickMarksProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-513">m_ShowTickMarksProperty</a></span></div>
-<div class="block">The property that holds the flag that specifies whether the
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-524">m_ShowTickMarksProperty</a></span></div>
+<div class="block"><p>The property that holds the flag that specifies whether
+the
 <a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link"><code>Skin</code></a>
-implementation should show tick marks for this <code>RangeSlider</code>.</div>
+implementation should show tick marks for this <code>RangeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1532,9 +1549,9 @@ implementation should show tick marks for this <code>RangeSlider</code>.</div>
 <section class="detail" id="m_SnapToTicksProperty">
 <h3>m_SnapToTicksProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-520">m_SnapToTicksProperty</a></span></div>
-<div class="block">The property for the flag that controls whether the thumbs will snap to
-the tick marks.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/StyleableBooleanProperty.html" title="class or interface in javafx.css" class="external-link">StyleableBooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-531">m_SnapToTicksProperty</a></span></div>
+<div class="block"><p>The property for the flag that controls whether the thumbs
+will snap to the tick marks.</p></div>
 </div>
 </section>
 </li>
@@ -1542,8 +1559,8 @@ the tick marks.</div>
 <section class="detail" id="m_TickLabelFormatterProperty">
 <h3>m_TickLabelFormatterProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-526">m_TickLabelFormatterProperty</a></span></div>
-<div class="block">The property for the tick label formatter.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-537">m_TickLabelFormatterProperty</a></span></div>
+<div class="block"><p>The property for the tick label formatter.</p></div>
 </div>
 </section>
 </li>
@@ -1551,9 +1568,9 @@ the tick marks.</div>
 <section class="detail" id="HORIZONTAL_PSEUDOCLASS_STATE">
 <h3>HORIZONTAL_PSEUDOCLASS_STATE</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/PseudoClass.html" title="class or interface in javafx.css" class="external-link">PseudoClass</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-536">HORIZONTAL_PSEUDOCLASS_STATE</a></span></div>
-<div class="block">The CSS pseudo class for the horizontal orientation of a
-<code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/PseudoClass.html" title="class or interface in javafx.css" class="external-link">PseudoClass</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-547">HORIZONTAL_PSEUDOCLASS_STATE</a></span></div>
+<div class="block"><p>The CSS pseudo class for the horizontal orientation of a
+<code>RangeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1561,9 +1578,9 @@ the tick marks.</div>
 <section class="detail" id="VERTICAL_PSEUDOCLASS_STATE">
 <h3>VERTICAL_PSEUDOCLASS_STATE</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/PseudoClass.html" title="class or interface in javafx.css" class="external-link">PseudoClass</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-542">VERTICAL_PSEUDOCLASS_STATE</a></span></div>
-<div class="block">The CSS pseudo class for the vertical orientation of a
-<code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/PseudoClass.html" title="class or interface in javafx.css" class="external-link">PseudoClass</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-553">VERTICAL_PSEUDOCLASS_STATE</a></span></div>
+<div class="block"><p>The CSS pseudo class for the vertical orientation of a
+<code>RangeSlider</code>.</p></div>
 </div>
 </section>
 </li>
@@ -1579,9 +1596,10 @@ the tick marks.</div>
 <section class="detail" id="&lt;init&gt;()">
 <h3>RangeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-551">RangeSlider</a></span>()</div>
-<div class="block">Creates a new <code>RangeSlider</code> instance using default values
-of 0.0, 0.25, 0.75 and 1.0 for min/lowValue/highValue/max, respectively.</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-563">RangeSlider</a></span>()</div>
+<div class="block"><p>Creates a new <code>RangeSlider</code> instance using default values
+of 0.0, 0.25, 0.75 and 1.0 for min/lowValue/highValue/max,
+respectively.</p></div>
 </div>
 </section>
 </li>
@@ -1589,12 +1607,12 @@ of 0.0, 0.25, 0.75 and 1.0 for min/lowValue/highValue/max, respectively.</div>
 <section class="detail" id="&lt;init&gt;(double,double,double,double)">
 <h3>RangeSlider</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-570">RangeSlider</a></span><wbr><span class="parameters">(double&nbsp;min,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-582">RangeSlider</a></span><wbr><span class="parameters">(double&nbsp;min,
  double&nbsp;max,
  double&nbsp;lowValue,
  double&nbsp;highValue)</span></div>
-<div class="block">Instantiates a default, horizontal <code>RangeSlider</code> instance with
-the specified min/max/low/high values.</div>
+<div class="block"><p>Instantiates a default, horizontal <code>RangeSlider</code> instance with
+the specified min/max/low/high values.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>min</code> - The minimum allowable value that the <code>RangeSlider</code>
@@ -1621,7 +1639,7 @@ the specified min/max/low/high values.</div>
 <section class="detail" id="adjustHighValue(double)">
 <h3>adjustHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-599">adjustHighValue</a></span><wbr><span class="parameters">(double&nbsp;newHigh)</span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-611">adjustHighValue</a></span><wbr><span class="parameters">(double&nbsp;newHigh)</span></div>
 <div class="block"><p>Adjusts
 <a href="#highValueProperty()">highValue</a>
 to match the given <code>newHigh</code>, or as closely as possible within
@@ -1644,8 +1662,8 @@ difference between <code>adjustHighValue()</code> and
 <section class="detail" id="adjustHighValues()">
 <h3>adjustHighValues</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-615">adjustHighValues</a></span>()</div>
-<div class="block">Adjusts the high value.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-627">adjustHighValues</a></span>()</div>
+<div class="block"><p>Adjusts the high value.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -1661,7 +1679,7 @@ difference between <code>adjustHighValue()</code> and
 <section class="detail" id="adjustLowValue(double)">
 <h3>adjustLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-642">adjustLowValue</a></span><wbr><span class="parameters">(double&nbsp;newLow)</span></div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-654">adjustLowValue</a></span><wbr><span class="parameters">(double&nbsp;newLow)</span></div>
 <div class="block"><p>Adjusts the
 <a href="#lowValueProperty()">lowValue</a>
 to match the given <code>newLow</code>, or as closely as possible within
@@ -1684,8 +1702,8 @@ flag, which is the main difference between <code>adjustLowValue()</code> and
 <section class="detail" id="adjustLowValues()">
 <h3>adjustLowValues</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-658">adjustLowValues</a></span>()</div>
-<div class="block">Adjusts the low value.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-670">adjustLowValues</a></span>()</div>
+<div class="block"><p>Adjusts the low value.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -1701,11 +1719,11 @@ flag, which is the main difference between <code>adjustLowValue()</code> and
 <section class="detail" id="adjustValues()">
 <h3>adjustValues</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-688">adjustValues</a></span>()</div>
-<div class="block">Ensures that <code>min</code> is always &lt;&nbsp;<code>max</code>, that the
-current <code>value</code> is always somewhere between the two, and that if
-<code>snapToTicks</code> is set then the <code>value</code> will always be set to
-align with a tick mark.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-700">adjustValues</a></span>()</div>
+<div class="block"><p>Ensures that <code>min</code> is always &lt;&nbsp;<code>max</code>,
+that the current <code>value</code> is always somewhere between the two, and
+that if <code>snapToTicks</code> is set then the <code>value</code> will always
+be set to align with a tick mark.</p></div>
 </div>
 </section>
 </li>
@@ -1713,7 +1731,7 @@ align with a tick mark.</div>
 <section class="detail" id="blockIncrementProperty()">
 <h3>blockIncrementProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-705">blockIncrementProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-717">blockIncrementProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the amount
 by which to adjust the slider if the track of the slider is
 clicked. This is used when manipulating the slider position using
@@ -1739,7 +1757,7 @@ be used.</p></div>
 <section class="detail" id="createDefaultSkin()">
 <h3>createDefaultSkin</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link">Skin</a>&lt;?&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-710">createDefaultSkin</a></span>()</div>
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link">Skin</a>&lt;?&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-722">createDefaultSkin</a></span>()</div>
 <dl class="notes">
 <dt>Overrides:</dt>
 <dd><code><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Control.html#createDefaultSkin()" title="class or interface in javafx.scene.control" class="external-link">createDefaultSkin</a></code>&nbsp;in class&nbsp;<code><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Control.html" title="class or interface in javafx.scene.control" class="external-link">Control</a></code></dd>
@@ -1751,12 +1769,12 @@ be used.</p></div>
 <section class="detail" id="decrementHighValue()">
 <h3>decrementHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-726">decrementHighValue</a></span>()</div>
-<div class="block">Decrements the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-738">decrementHighValue</a></span>()</div>
+<div class="block"><p>Decrements the
 <a href="#highValueProperty()">high value</a>
 by the
 <a href="#blockIncrementProperty()">block increment</a>
-amount.</div>
+amount.</p></div>
 </div>
 </section>
 </li>
@@ -1764,12 +1782,12 @@ amount.</div>
 <section class="detail" id="decrementLowValue()">
 <h3>decrementLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-735">decrementLowValue</a></span>()</div>
-<div class="block">Decrements the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-747">decrementLowValue</a></span>()</div>
+<div class="block"><p>Decrements the
 <a href="#lowValueProperty()">low value</a>
 by the
 <a href="#blockIncrementProperty()">block increment</a>
-amount.</div>
+amount.</p></div>
 </div>
 </section>
 </li>
@@ -1777,9 +1795,9 @@ amount.</div>
 <section class="detail" id="getBlockIncrement()">
 <h3>getBlockIncrement</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-746">getBlockIncrement</a></span>()</div>
-<div class="block">Returns the amount by which to adjust the slider if the track of the
- slider is clicked.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-758">getBlockIncrement</a></span>()</div>
+<div class="block"><p>Returns the amount by which to adjust the slider if the
+ track of the slider is clicked.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The amount by which to adjust the slider if the track of the
@@ -1798,11 +1816,11 @@ amount.</div>
 <section class="detail" id="getClassCssMetaData()">
 <h3>getClassCssMetaData</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/CssMetaData.html" title="class or interface in javafx.css" class="external-link">CssMetaData</a>&lt;? extends <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/Styleable.html" title="class or interface in javafx.css" class="external-link">Styleable</a>, ?&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-756">getClassCssMetaData</a></span>()</div>
-<div class="block">Gets the
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/CssMetaData.html" title="class or interface in javafx.css" class="external-link">CssMetaData</a>&lt;? extends <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/Styleable.html" title="class or interface in javafx.css" class="external-link">Styleable</a>, ?&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-768">getClassCssMetaData</a></span>()</div>
+<div class="block"><p>Gets the
 <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/CssMetaData.html" title="class or interface in javafx.css" class="external-link"><code>CssMetaData</code></a>
 associated with this class, which may include the <code>CssMetaData</code>
-of its super classes.</div>
+of its super classes.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The <code>CssMetaData</code> for this class.</dd>
@@ -1814,7 +1832,7 @@ of its super classes.</div>
 <section class="detail" id="getControlCssMetaData()">
 <h3>getControlCssMetaData</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/CssMetaData.html" title="class or interface in javafx.css" class="external-link">CssMetaData</a>&lt;? extends <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/Styleable.html" title="class or interface in javafx.css" class="external-link">Styleable</a>, ?&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-762">getControlCssMetaData</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/CssMetaData.html" title="class or interface in javafx.css" class="external-link">CssMetaData</a>&lt;? extends <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/css/Styleable.html" title="class or interface in javafx.css" class="external-link">Styleable</a>, ?&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-774">getControlCssMetaData</a></span>()</div>
 <dl class="notes">
 <dt>Overrides:</dt>
 <dd><code><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Control.html#getControlCssMetaData()" title="class or interface in javafx.scene.control" class="external-link">getControlCssMetaData</a></code>&nbsp;in class&nbsp;<code><a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Control.html" title="class or interface in javafx.scene.control" class="external-link">Control</a></code></dd>
@@ -1826,8 +1844,8 @@ of its super classes.</div>
 <section class="detail" id="getHighValue()">
 <h3>getHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-770">getHighValue</a></span>()</div>
-<div class="block">Returns the current high value for the range slider.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-782">getHighValue</a></span>()</div>
+<div class="block"><p>Returns the current high value for the range slider.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The high value.</dd>
@@ -1839,8 +1857,8 @@ of its super classes.</div>
 <section class="detail" id="getLabelFormatter()">
 <h3>getLabelFormatter</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-779">getLabelFormatter</a></span>()</div>
-<div class="block">Returns the tick label formatter.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-791">getLabelFormatter</a></span>()</div>
+<div class="block"><p>Returns the tick label formatter.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The
@@ -1854,8 +1872,8 @@ of its super classes.</div>
 <section class="detail" id="getLowValue()">
 <h3>getLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-786">getLowValue</a></span>()</div>
-<div class="block">Returns the current low value for the range slider.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-798">getLowValue</a></span>()</div>
+<div class="block"><p>Returns the current low value for the range slider.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The low value.</dd>
@@ -1867,8 +1885,8 @@ of its super classes.</div>
 <section class="detail" id="getMajorTickUnit()">
 <h3>getMajorTickUnit</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-795">getMajorTickUnit</a></span>()</div>
-<div class="block">Returns the unit distance between major tick marks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-807">getMajorTickUnit</a></span>()</div>
+<div class="block"><p>Returns the unit distance between major tick marks.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The unit distance between major tick marks.</dd>
@@ -1886,9 +1904,8 @@ of its super classes.</div>
 <section class="detail" id="getMax()">
 <h3>getMax</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-804">getMax</a></span>()</div>
-<div class="block"><p>Returns the maximum value for this
-<code>RangeSlider</code>.</p>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-815">getMax</a></span>()</div>
+<div class="block"><p>Returns the maximum value for this <code>RangeSlider</code>.</p>
 <p>100 is returned if the maximum value has never been set.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
@@ -1901,9 +1918,8 @@ of its super classes.</div>
 <section class="detail" id="getMin()">
 <h3>getMin</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-813">getMin</a></span>()</div>
-<div class="block"><p>Returns the minimum value for this
-<code>RangeSlider</code>.</p>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-823">getMin</a></span>()</div>
+<div class="block"><p>Returns the minimum value for this <code>RangeSlider</code>.</p>
 <p>0 is returned if the minimum has never been set.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
@@ -1916,8 +1932,9 @@ of its super classes.</div>
 <section class="detail" id="getMinorTickCount()">
 <h3>getMinorTickCount</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-822">getMinorTickCount</a></span>()</div>
-<div class="block">Returns the number of minor ticks to place between any two major ticks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-833">getMinorTickCount</a></span>()</div>
+<div class="block"><p>Returns the number of minor ticks to place between any two
+major ticks.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The number of minor ticks to place between any two major ticks.</dd>
@@ -1935,12 +1952,13 @@ of its super classes.</div>
 <section class="detail" id="getOrientation()">
 <h3>getOrientation</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-830">getOrientation</a></span>()</div>
-<div class="block">Returns the orientation of the <code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-842">getOrientation</a></span>()</div>
+<div class="block"><p>Returns the orientation of the <code>RangeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The orientation of the <code>RangeSlider</code>.
-    <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html#HORIZONTAL" title="class or interface in javafx.geometry" class="external-link"><code>Orientation.HORIZONTAL</code></a> is returned by default.</dd>
+    <a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html#HORIZONTAL" title="class or interface in javafx.geometry" class="external-link"><code>Orientation.HORIZONTAL</code></a>
+    is returned by default.</dd>
 </dl>
 </div>
 </section>
@@ -1949,7 +1967,7 @@ of its super classes.</div>
 <section class="detail" id="getUserAgentStylesheet()">
 <h3>getUserAgentStylesheet</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-835">getUserAgentStylesheet</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-847">getUserAgentStylesheet</a></span>()</div>
 <dl class="notes">
 <dt>Overrides:</dt>
 <dd><code><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/scene/layout/Region.html#getUserAgentStylesheet()" title="class or interface in javafx.scene.layout" class="external-link">getUserAgentStylesheet</a></code>&nbsp;in class&nbsp;<code><a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/scene/layout/Region.html" title="class or interface in javafx.scene.layout" class="external-link">Region</a></code></dd>
@@ -1961,7 +1979,7 @@ of its super classes.</div>
 <section class="detail" id="highValueChangingProperty()">
 <h3>highValueChangingProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-854">highValueChangingProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-866">highValueChangingProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that indicates a
 change to the high value of this <code>RangeSlider</code>.</p>
 <p>When the property is set to <code>true</code>, it indicates that the
@@ -1986,7 +2004,7 @@ computed, it is set back to <code>false</code>.</p></div>
 <section class="detail" id="highValueProperty()">
 <h3>highValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-868">highValueProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-880">highValueProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the high
 value.</p>
 <p>The high value property represents the current position of the high
@@ -2013,12 +2031,12 @@ properties. By default, this value is 100.</p></div>
 <section class="detail" id="incrementHighValue()">
 <h3>incrementHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-877">incrementHighValue</a></span>()</div>
-<div class="block">Increments the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-889">incrementHighValue</a></span>()</div>
+<div class="block"><p>Increments the
 <a href="#highValueProperty()">high value</a>
 by the
 <a href="#blockIncrementProperty()">block increment</a>
-amount.</div>
+amount.</p></div>
 </div>
 </section>
 </li>
@@ -2026,12 +2044,12 @@ amount.</div>
 <section class="detail" id="incrementLowValue()">
 <h3>incrementLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-886">incrementLowValue</a></span>()</div>
-<div class="block">Increments the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-898">incrementLowValue</a></span>()</div>
+<div class="block"><p>Increments the
 <a href="#lowValueProperty()">low value</a>
 value by the
 <a href="#blockIncrementProperty()">block increment</a>
-amount.</div>
+amount.</p></div>
 </div>
 </section>
 </li>
@@ -2039,9 +2057,9 @@ amount.</div>
 <section class="detail" id="isHighValueChanging()">
 <h3>isHighValueChanging</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-895">isHighValueChanging</a></span>()</div>
-<div class="block">Returns whether the high value of this <code>RangeSlider</code> is currently
-changing.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-907">isHighValueChanging</a></span>()</div>
+<div class="block"><p>Returns whether the high value of this <code>RangeSlider</code> is
+currently changing.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><code>true</code> if the high value is currently changing, otherwise
@@ -2054,9 +2072,9 @@ changing.</div>
 <section class="detail" id="isLowValueChanging()">
 <h3>isLowValueChanging</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-904">isLowValueChanging</a></span>()</div>
-<div class="block">Returns whether the low value of this <code>RangeSlider</code> is currently
-changing.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-916">isLowValueChanging</a></span>()</div>
+<div class="block"><p>Returns whether the low value of this <code>RangeSlider</code> is
+currently changing.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><code>true</code> if the low value is currently changing, otherwise
@@ -2069,9 +2087,9 @@ changing.</div>
 <section class="detail" id="isShowTickLabels()">
 <h3>isShowTickLabels</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-913">isShowTickLabels</a></span>()</div>
-<div class="block">Returns the flag indicating whether labels of tick marks are being
-shown.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-925">isShowTickLabels</a></span>()</div>
+<div class="block"><p>Returns the flag indicating whether labels of tick marks
+are being shown.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><code>true</code> if the tick mark label are shown, otherwise
@@ -2084,8 +2102,9 @@ shown.</div>
 <section class="detail" id="isShowTickMarks()">
 <h3>isShowTickMarks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-921">isShowTickMarks</a></span>()</div>
-<div class="block">Returns the flag indication whether the tick marks are shown.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-934">isShowTickMarks</a></span>()</div>
+<div class="block"><p>Returns the flag indication whether the tick marks are
+shown.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><code>true</code> if the tick marks are shown, otherwise
@@ -2098,9 +2117,9 @@ shown.</div>
 <section class="detail" id="isSnapToTicks()">
 <h3>isSnapToTicks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-932">isSnapToTicks</a></span>()</div>
-<div class="block">Returns the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-945">isSnapToTicks</a></span>()</div>
+<div class="block"><p>Returns the flag that controls whether the thumbs will
+snap to the tick marks.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><code>true</code> if the thumbs will snap to the tick marks,
@@ -2119,7 +2138,7 @@ marks.</div>
 <section class="detail" id="labelFormatterProperty()">
 <h3>labelFormatterProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-942">labelFormatterProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-955">labelFormatterProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the
 <a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link"><code>StringConverter</code></a>
 that is used to format the tick mark labels.</p>
@@ -2142,7 +2161,7 @@ that is used to format the tick mark labels.</p>
 <section class="detail" id="lowValueChangingProperty()">
 <h3>lowValueChangingProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-957">lowValueChangingProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-970">lowValueChangingProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that indicates a
 change to the low value of this <code>RangeSlider</code>.</p>
 <p>When the property is set to <code>true</code>, it indicates that the
@@ -2167,7 +2186,7 @@ computed, the property is set back to <code>false</code>.</p></div>
 <section class="detail" id="lowValueProperty()">
 <h3>lowValueProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-971">lowValueProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-984">lowValueProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the low
 value.</p>
 <p>The low value property represents the current position of the low
@@ -2194,7 +2213,7 @@ properties. By default, this value is 0.</p></div>
 <section class="detail" id="majorTickUnitProperty()">
 <h3>majorTickUnitProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-988">majorTickUnitProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1001">majorTickUnitProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the unit
 distance between major tick marks. For example, if the
 <a href="#minProperty()">min value</a>
@@ -2224,7 +2243,7 @@ marks.</p></div>
 <section class="detail" id="maxProperty()">
 <h3>maxProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-996">maxProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1009">maxProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the maximum
 value for this <code>RangeSlider</code>.</p></div>
 <dl class="notes">
@@ -2245,7 +2264,7 @@ value for this <code>RangeSlider</code>.</p></div>
 <section class="detail" id="minorTickCountProperty()">
 <h3>minorTickCountProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/IntegerProperty.html" title="class or interface in javafx.beans.property" class="external-link">IntegerProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1006">minorTickCountProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/IntegerProperty.html" title="class or interface in javafx.beans.property" class="external-link">IntegerProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1019">minorTickCountProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the number
 of minor ticks to place between any two major ticks. This number
 should be positive or zero. Out of range values will disable minor
@@ -2268,7 +2287,7 @@ ticks, as will a value of zero.</p></div>
 <section class="detail" id="minProperty()">
 <h3>minProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1014">minProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/DoubleProperty.html" title="class or interface in javafx.beans.property" class="external-link">DoubleProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1027">minProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the minimum
 value for this <code>RangeSlider</code>.</p></div>
 <dl class="notes">
@@ -2289,7 +2308,7 @@ value for this <code>RangeSlider</code>.</p></div>
 <section class="detail" id="orientationProperty()">
 <h3>orientationProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1026">orientationProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/ObjectProperty.html" title="class or interface in javafx.beans.property" class="external-link">ObjectProperty</a>&lt;<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1039">orientationProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the
 orientation of this <code>RangeSlider</code>.</p>
 <p>The orientation can either be
@@ -2314,9 +2333,9 @@ or
 <section class="detail" id="setBlockIncrement(double)">
 <h3>setBlockIncrement</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1036">setBlockIncrement</a></span><wbr><span class="parameters">(double&nbsp;value)</span></div>
-<div class="block">Sets the amount by which to adjust the slider if the track of the
-slider is clicked.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1049">setBlockIncrement</a></span><wbr><span class="parameters">(double&nbsp;value)</span></div>
+<div class="block"><p>Sets the amount by which to adjust the slider if the track
+of the slider is clicked.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The adjustment value.</dd>
@@ -2334,8 +2353,8 @@ slider is clicked.</div>
 <section class="detail" id="setHighValueChanging(boolean)">
 <h3>setHighValueChanging</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1044">setHighValueChanging</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
-<div class="block">Call this when high value is changing.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1057">setHighValueChanging</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
+<div class="block"><p>Call this when high value is changing.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>flag</code> - <code>true</code> if the high value is currently changing,
@@ -2348,13 +2367,13 @@ slider is clicked.</div>
 <section class="detail" id="setHighValue(double)">
 <h3>setHighValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1056">setHighValue</a></span><wbr><span class="parameters">(double&nbsp;high)</span></div>
-<div class="block">Sets the high value for the range slider, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1069">setHighValue</a></span><wbr><span class="parameters">(double&nbsp;high)</span></div>
+<div class="block"><p>Sets the high value for the range slider, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minProperty()"><code>min</code></a>
 and
 <a href="#maxProperty()"><code>max</code></a>
-properties.</div>
+properties.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>high</code> - The value.</dd>
@@ -2366,8 +2385,8 @@ properties.</div>
 <section class="detail" id="setLabelFormatter(javafx.util.StringConverter)">
 <h3>setLabelFormatter</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1068">setLabelFormatter</a></span><wbr><span class="parameters">(<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&nbsp;formatter)</span></div>
-<div class="block">Sets the tick label formatter.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1081">setLabelFormatter</a></span><wbr><span class="parameters">(<a href="https://openjfx.io/javadoc/25/javafx.base/javafx/util/StringConverter.html" title="class or interface in javafx.util" class="external-link">StringConverter</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Number.html" title="class or interface in java.lang" class="external-link">Number</a>&gt;&nbsp;formatter)</span></div>
+<div class="block"><p>Sets the tick label formatter.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>formatter</code> - The
@@ -2381,13 +2400,13 @@ properties.</div>
 <section class="detail" id="setLowValue(double)">
 <h3>setLowValue</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1083">setLowValue</a></span><wbr><span class="parameters">(double&nbsp;low)</span></div>
-<div class="block">Sets the low value for the range slider, which may or may not be
-clamped to be within the allowable range as specified by the
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1096">setLowValue</a></span><wbr><span class="parameters">(double&nbsp;low)</span></div>
+<div class="block"><p>Sets the low value for the range slider, which may or may
+not be clamped to be within the allowable range as specified by the
 <a href="#minProperty()"><code>min</code></a>
 and
 <a href="#maxProperty()"><code>max</code></a>
-properties.</div>
+properties.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>low</code> - The value.</dd>
@@ -2399,8 +2418,8 @@ properties.</div>
 <section class="detail" id="setLowValueChanging(boolean)">
 <h3>setLowValueChanging</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1094">setLowValueChanging</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
-<div class="block">Call this when the low value is changing.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1107">setLowValueChanging</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
+<div class="block"><p>Call this when the low value is changing.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>flag</code> - <code>true</code> if the low value is changing, <code>false</code>
@@ -2413,8 +2432,8 @@ properties.</div>
 <section class="detail" id="setMajorTickUnit(double)">
 <h3>setMajorTickUnit</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1103">setMajorTickUnit</a></span><wbr><span class="parameters">(double&nbsp;tickUnit)</span></div>
-<div class="block">Sets the unit distance between major tick marks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1116">setMajorTickUnit</a></span><wbr><span class="parameters">(double&nbsp;tickUnit)</span></div>
+<div class="block"><p>Sets the unit distance between major tick marks.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>tickUnit</code> - The unit distance.</dd>
@@ -2432,8 +2451,8 @@ properties.</div>
 <section class="detail" id="setMax(double)">
 <h3>setMax</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1113">setMax</a></span><wbr><span class="parameters">(double&nbsp;max)</span></div>
-<div class="block">Sets the maximum value for this <code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1126">setMax</a></span><wbr><span class="parameters">(double&nbsp;max)</span></div>
+<div class="block"><p>Sets the maximum value for this <code>RangeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>max</code> - The new value.</dd>
@@ -2445,8 +2464,8 @@ properties.</div>
 <section class="detail" id="setMin(double)">
 <h3>setMin</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1120">setMin</a></span><wbr><span class="parameters">(double&nbsp;min)</span></div>
-<div class="block">Sets the minimum value for this  <code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1133">setMin</a></span><wbr><span class="parameters">(double&nbsp;min)</span></div>
+<div class="block"><p>Sets the minimum value for this <code>RangeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>min</code> - The new value</dd>
@@ -2458,8 +2477,9 @@ properties.</div>
 <section class="detail" id="setMinorTickCount(int)">
 <h3>setMinorTickCount</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1130">setMinorTickCount</a></span><wbr><span class="parameters">(int&nbsp;numberOfTicks)</span></div>
-<div class="block">Sets the number of minor ticks to place between any two major ticks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1144">setMinorTickCount</a></span><wbr><span class="parameters">(int&nbsp;numberOfTicks)</span></div>
+<div class="block"><p>Sets the number of minor ticks to place between any two
+major ticks.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>numberOfTicks</code> - The number of minor ticks; should be 0 or a
@@ -2478,8 +2498,8 @@ properties.</div>
 <section class="detail" id="setOrientation(javafx.geometry.Orientation)">
 <h3>setOrientation</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1137">setOrientation</a></span><wbr><span class="parameters">(<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&nbsp;orientation)</span></div>
-<div class="block">Sets the orientation of the <code>RangeSlider</code>.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1151">setOrientation</a></span><wbr><span class="parameters">(<a href="https://openjfx.io/javadoc/25/javafx.graphics/javafx/geometry/Orientation.html" title="class or interface in javafx.geometry" class="external-link">Orientation</a>&nbsp;orientation)</span></div>
+<div class="block"><p>Sets the orientation of the <code>RangeSlider</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>orientation</code> - The orientation.</dd>
@@ -2491,9 +2511,9 @@ properties.</div>
 <section class="detail" id="setSnapToTicks(boolean)">
 <h3>setSnapToTicks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1148">setSnapToTicks</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
-<div class="block">Sets the flag that controls whether the thumbs will snap to the tick
-marks.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1162">setSnapToTicks</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
+<div class="block"><p>Sets the flag that controls whether the thumbs will snap
+to the tick marks.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>flag</code> - <code>true</code> if the thumbs snaps to the tick marks,
@@ -2512,8 +2532,9 @@ marks.</div>
 <section class="detail" id="setShowTickLabels(boolean)">
 <h3>setShowTickLabels</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1156">setShowTickLabels</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
-<div class="block">Sets whether labels of tick marks should be shown or not.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1171">setShowTickLabels</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
+<div class="block"><p>Sets whether labels of tick marks should be shown or
+not.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>flag</code> - <code>true</code> if the tick mark labels should be shown,
@@ -2526,8 +2547,8 @@ marks.</div>
 <section class="detail" id="setShowTickMarks(boolean)">
 <h3>setShowTickMarks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1164">setShowTickMarks</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
-<div class="block">Sets whether tick marks should be shown or not.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1179">setShowTickMarks</a></span><wbr><span class="parameters">(boolean&nbsp;flag)</span></div>
+<div class="block"><p>Sets whether tick marks should be shown or not.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>flag</code> - <code>true</code> if the tick marks are shown, <code>false</code>
@@ -2540,7 +2561,7 @@ marks.</div>
 <section class="detail" id="showTickLabelsProperty()">
 <h3>showTickLabelsProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1177">showTickLabelsProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1192">showTickLabelsProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that indicates that the labels for tick marks should be shown.</p>
 <p>Typically, a
@@ -2566,7 +2587,7 @@ is also <code>true</code>.</p></div>
 <section class="detail" id="showTickMarksProperty()">
 <h3>showTickMarksProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1187">showTickMarksProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1202">showTickMarksProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that specifies whether the
 <a href="https://openjfx.io/javadoc/25/javafx.controls/javafx/scene/control/Skin.html" title="class or interface in javafx.scene.control" class="external-link"><code>Skin</code></a>
@@ -2589,12 +2610,12 @@ implementation should show tick marks.</p></div>
 <section class="detail" id="snapToTicksProperty()">
 <h3>snapToTicksProperty</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1198">snapToTicksProperty</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://openjfx.io/javadoc/25/javafx.base/javafx/beans/property/BooleanProperty.html" title="class or interface in javafx.beans.property" class="external-link">BooleanProperty</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1213">snapToTicksProperty</a></span>()</div>
 <div class="block"><p>Returns a reference to the property that holds the flag
 that indicates whether the
 <a href="#lowValueProperty()">low value</a>/<a href="#highValueProperty()">high value</a>
-thumbs of the <code>RangeSlider</code> should always be aligned with the
-tick marks. This is honored even if the tick marks are not shown.</p></div>
+thumbs of the <code>RangeSlider</code> should always be aligned with the tick marks.
+This is honoured even if the tick marks are not shown.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The property reference.</dd>
@@ -2613,8 +2634,9 @@ tick marks. This is honored even if the tick marks are not shown.</p></div>
 <section class="detail" id="snapValueToTicks(double)">
 <h3>snapValueToTicks</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1206">snapValueToTicks</a></span><wbr><span class="parameters">(double&nbsp;value)</span></div>
-<div class="block">Aligns the given value with the nearest tick mark value.</div>
+<div class="member-signature"><span class="modifiers">private final</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.fx/org/tquadrat/foundation/fx/control/RangeSlider.html#line-1222">snapValueToTicks</a></span><wbr><span class="parameters">(double&nbsp;value)</span></div>
+<div class="block"><p>Aligns the given value with the nearest tick mark
+value.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - The value.</dd>

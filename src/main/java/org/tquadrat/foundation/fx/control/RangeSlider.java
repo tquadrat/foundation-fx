@@ -68,13 +68,13 @@ import javafx.scene.control.Skin;
 import javafx.util.StringConverter;
 
 /**
- *  <p>{@summary The {@code RangeSlider} control is simply a JavaFX
+ *  <p>{@summary The {@class} control is simply a JavaFX
  *  {@link javafx.scene.control.Slider}
  *  control with support for two 'thumbs', rather than one.} A thumb is the
  *  non-technical name for the draggable area inside the
- *  {@code Slider}/{@code RangeSlider} that allows for a value to be set.</p>
- *  <p>Because the RangeSlider has two thumbs, it also has a few additional
- *  rules and user interactions:</p>
+ *  {@code Slider}/{@class} that allows for a value to be set.</p>
+ *  <p>Because the {@class} has two thumbs, it also has a few additional rules
+ *  and user interactions:</p>
  *  <ol>
  *    <li>The 'lower value' thumb can not move past the 'higher value'
  *      thumb.</li>
@@ -82,7 +82,7 @@ import javafx.util.StringConverter;
  *      {@link javafx.scene.control.Slider}
  *      control only has one
  *      {@link javafx.scene.control.Slider#valueProperty() value}
- *      property, the {@code RangeSlider} has a
+ *      property, the {@class} has a
  *      {@link #lowValueProperty() low value}
  *      and a
  *      {@link #highValueProperty() high value}
@@ -100,10 +100,9 @@ import javafx.util.StringConverter;
  *   </ol>
  *
  *  <h2>Code Samples</h2>
- *  <p>Instantiating a {@code RangeSlider} is simple. The first decision is to
- *  decide whether a horizontal or a vertical track is more appropriate. By
- *  default {@code RangeSlider} instances are horizontal, but this can be
- *  changed by setting the
+ *  <p>Instantiating a {@class} is simple. The first decision is to decide
+ *  whether a horizontal or a vertical track is more appropriate. By default
+ *  {@class} instances are horizontal, but this can be changed by setting the
  *  {@link #orientationProperty() orientation}
  *  property.</p>
  *  <p>Once the orientation is determined, the next most important decision is
@@ -116,32 +115,36 @@ import javafx.util.StringConverter;
  *  {@code low}/{@code high} values represent where the thumbs are currently,
  *  within the bounds of the {@code min}/{@code max} values. Because all four
  *  values are required in all circumstances, they are all required parameters
- *  to instantiate a {@code RangeSlider}: the
+ *  to instantiate a {@class}: the
  *  {@linkplain #RangeSlider(double,double,double,double) constructor}
  *  takes four doubles, representing {@code min}, {@code max}, {@code lowValue}
  *  and {@code highValue} (in that order).</p>
- *  <p>For example, here is a simple horizontal {@code RangeSlider} that has a
- *  minimum value of 0, a maximum value of 100, a low value of 10 and a high
- *  value of 90:</p>
- *  <pre>{@code final RangeSlider hSlider = new RangeSlider( 0, 100, 10, 90 );}</pre>
+ *  <p>For example, here is a simple horizontal {@class} that has a minimum
+ *  value of 0, a maximum value of 100, a low value of 10 and a high value of
+ *  90:</p>
+ *  {@snippet :
+ *  final RangeSlider hSlider = new RangeSlider( 0, 100, 10, 90 );
+ *  }
  *  <p>To create a vertical slider, simply do the following:</p>
- *  <pre>{@code  final RangeSlider vSlider = new RangeSlider( 0, 200, 30, 150 );
- *  vSlider.setOrientation( Orientation.VERTICAL );}</pre>
- *  <p>This code creates a vertical {@code RangeSlider} with a {@code min}
- *  value of 0, a {@code max} value of 200, a {@code low} value of 30, and a
- *  {@code high} value of 150.</p>
+ *  {@snippet :
+ *  final RangeSlider vSlider = new RangeSlider( 0, 200, 30, 150 );
+ *  vSlider.setOrientation( Orientation.VERTICAL );
+ *  }
+ *  <p>This code creates a vertical {@class} with a {@code min} value of 0, a
+ *  {@code max} value of 200, a {@code low} value of 30, and a {@code high}
+ *  value of 150.</p>
  *
  *  @see javafx.scene.control.Slider
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @inspired  {@href https://controlsfx.github.io/ ControlsFX Project}
- *  @version $Id: RangeSlider.java 1303 2026-11-24 01:38:28Z tquadrat $
+ *  @version $Id: RangeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( {"ClassWithTooManyFields", "ClassWithTooManyMethods"} )
-@ClassVersion( sourceVersion = "$Id: RangeSlider.java 1303 2026-11-24 01:38:28Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: RangeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.6" )
 public final class RangeSlider extends FoundationFXControl
 {
@@ -149,17 +152,17 @@ public final class RangeSlider extends FoundationFXControl
     ====** Inner Classes **====================================================
         \*---------------*/
     /**
-     *  The styleable properties for
-     *  {@link RangeSlider}.
+     *  <p>{@summary The styleable properties for
+     *  {@link RangeSlider}.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
      *  @inspired  {@href https://controlsfx.github.io/ ControlsFX Project}
-     *  @version $Id: RangeSlider.java 1303 2026-11-24 01:38:28Z tquadrat $
+     *  @version $Id: RangeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $
      *  @since 0.4.6
      */
     @SuppressWarnings( {"ProtectedInnerClass", "InnerClassTooDeeplyNested", "AnonymousInnerClass"} )
     @UtilityClass
-    @ClassVersion( sourceVersion = "$Id: RangeSlider.java 1303 2026-11-24 01:38:28Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: RangeSlider.java 1362 2026-12-27 10:22:01Z tquadrat $" )
     @API( status = STABLE, since = "0.4.6" )
     protected static final class StyleableProperties
     {
@@ -167,7 +170,8 @@ public final class RangeSlider extends FoundationFXControl
         ====** Static Initialisations **=======================================
             \*------------------------*/
         /**
-         *  The CSS attribute for the {@code BLOCK_INCREMENT}.
+         *  <p>{@summary The CSS attribute for the
+         *  {@code BLOCK_INCREMENT}.}</p>
          *
          *  @see #blockIncrementProperty()
          */
@@ -187,7 +191,8 @@ public final class RangeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for the {@code MAJOR_TICK_UNIT}.
+         *  <p>{@summary The CSS attribute for the
+         *  {@code MAJOR_TICK_UNIT}.}</p>
          *
          *  @see #majorTickUnitProperty()
          */
@@ -208,7 +213,8 @@ public final class RangeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for the {@code MAJOR_TICK_UNIT}.
+         *  <p>{@summary The CSS attribute for the
+         *  {@code MAJOR_TICK_UNIT}.}</p>
          *
          *  @see #minorTickCountProperty()
          */
@@ -242,7 +248,7 @@ public final class RangeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for the {@code ORIENTATION}.
+         *  <p>{@summary The CSS attribute for the {@code ORIENTATION}.}</p>
          *
          *  @see #orientationProperty()
          */
@@ -275,7 +281,7 @@ public final class RangeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for {@code SHOW_TICK_LABELS}.
+         *  <p>{@summary The CSS attribute for {@code SHOW_TICK_LABELS}.}</p>
          *
          *  @see #showTickLabelsProperty()
          */
@@ -295,7 +301,7 @@ public final class RangeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for {@code SHOW_TICK_MARKS}.
+         *  <p>{@summary The CSS attribute for {@code SHOW_TICK_MARKS}.}</p>
          *
          *  @see #showTickMarksProperty()
          */
@@ -315,7 +321,7 @@ public final class RangeSlider extends FoundationFXControl
         };
 
         /**
-         *  The CSS attribute for {@code SNAP_TO_TICKS}.
+         *  <p>{@summary The CSS attribute for {@code SNAP_TO_TICKS}.}</p>
          *
          *  @see #snapToTicksProperty()
          */
@@ -338,6 +344,7 @@ public final class RangeSlider extends FoundationFXControl
          *  <p>{@summary The CSS attributes for
          *  {@link RangeSlider}.}</p>
          */
+        @SuppressWarnings( "FieldNamingConvention" )
         public static final List<CssMetaData<? extends Styleable, ?>> STYLEABLES = List.of( BLOCK_INCREMENT, MAJOR_TICK_UNIT, MINOR_TICK_COUNT, ORIENTATION, SHOW_TICK_LABELS, SHOW_TICK_MARKS, SNAP_TO_TICKS );
 
             /*--------------*\
@@ -354,7 +361,8 @@ public final class RangeSlider extends FoundationFXControl
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The default style class for {@code RangeSlider} instances: {@value}.
+     *  <p>{@summary The default style class for {@class} instances:
+     *  {@value}.}</p>
      */
     public static final String DEFAULT_STYLE_CLASS = "range-slider"; //$NON-NLS-1$
 
@@ -362,15 +370,15 @@ public final class RangeSlider extends FoundationFXControl
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The property for the amount by which to adjust the slider if the track
-     *  of the slider is clicked.
+     *  <p>{@summary The property for the amount by which to adjust the slider
+     *  if the track of the slider is clicked.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableDoubleProperty m_BlockIncrementProperty = new SimpleStyleableDoubleProperty( BLOCK_INCREMENT, this, "blockIncrement", 10.0 );
 
     /**
      *  <p>{@summary The property that indicates a change to the high value of
-     *  this {@code RangeSlider}.}</p>
+     *  this {@class}.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final BooleanProperty m_HighValueChangingProperty = new SimpleBooleanProperty(this, "highValueChanging", false);
@@ -396,7 +404,7 @@ public final class RangeSlider extends FoundationFXControl
 
     /**
      * <p>{@summary The property that indicates a change to the low value of
-     * this {@code RangeSlider}.}</p>
+     * this {@class}.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final BooleanProperty m_LowValueChangingProperty = new SimpleBooleanProperty( this, "lowValueChanging", false );
@@ -421,7 +429,8 @@ public final class RangeSlider extends FoundationFXControl
     };
 
     /**
-     *  The property for the unit distance between major tick marks.
+     *  <p>{@summary The property for the unit distance between major tick
+     *  marks.}</p>
      */
     @SuppressWarnings( {"AnonymousInnerClass"} )
     private final StyleableDoubleProperty m_MajorTickUnitProperty = new SimpleStyleableDoubleProperty( StyleableProperties.MAJOR_TICK_UNIT, this, "majorTickUnit", 25.0 )
@@ -440,7 +449,7 @@ public final class RangeSlider extends FoundationFXControl
     };
 
     /**
-     *  The property for the maximum value of this {@code RangeSlider}.
+     *  <p>{@summary The property for the maximum value of this {@class}.}</p>
      */
     @SuppressWarnings( "AnonymousInnerClass" )
     private final DoubleProperty m_MaxProperty = new SimpleDoubleProperty(this, "max", 100.0D )
@@ -457,14 +466,14 @@ public final class RangeSlider extends FoundationFXControl
     };
 
     /**
-     *  The property for the number of minor ticks to place between any two
-     *  major ticks.
+     *  <p>{@summary The property for the number of minor ticks to place
+     *  between any two major ticks.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableIntegerProperty m_MinorTickCountProperty = new SimpleStyleableIntegerProperty( RangeSlider.StyleableProperties.MINOR_TICK_COUNT, this, "minorTickCount", 3 );
 
     /**
-     *  The property for the maximum value of this {@code RangeSlider}.
+     *  <p>{@summary The property for the maximum value of this {@class}.}</p>
      */
     @SuppressWarnings( "AnonymousInnerClass" )
     private final DoubleProperty m_MinProperty = new SimpleDoubleProperty( this, "min", 0.0D )
@@ -481,7 +490,8 @@ public final class RangeSlider extends FoundationFXControl
     };
 
     /**
-     *  The property that holds the orientation of this {@code RangeSlider}.
+     *  <p>{@summary The property that holds the orientation of this
+     *  {@class}.}</p>
      */
     @SuppressWarnings( {"AnonymousInnerClass"} )
     private final StyleableObjectProperty<Orientation> m_OrientationProperty = new SimpleStyleableObjectProperty<>( ORIENTATION, this, "orientation", HORIZONTAL )
@@ -499,29 +509,30 @@ public final class RangeSlider extends FoundationFXControl
     };
 
     /**
-     *  The property for the flag that indicates whether the labels for the
-     *  tick marks are shown or not.
+     *  <p>{@summary The property for the flag that indicates whether the
+     *  labels for the tick marks are shown or not.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableBooleanProperty m_ShowTickLabelsProperty = new SimpleStyleableBooleanProperty( SHOW_TICK_LABELS, this, "showTickLabels", false );
 
     /**
-     *  The property that holds the flag that specifies whether the
+     *  <p>{@summary The property that holds the flag that specifies whether
+     *  the
      *  {@link Skin}
-     *  implementation should show tick marks for this {@code RangeSlider}.
+     *  implementation should show tick marks for this {@class}.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableBooleanProperty m_ShowTickMarksProperty = new SimpleStyleableBooleanProperty( SHOW_TICK_MARKS, this, "showTickMarks", false );
 
     /**
-     *  The property for the flag that controls whether the thumbs will snap to
-     *  the tick marks.
+     *  <p>{@summary The property for the flag that controls whether the thumbs
+     *  will snap to the tick marks.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final StyleableBooleanProperty m_SnapToTicksProperty = new SimpleStyleableBooleanProperty( SNAP_TO_TICKS, this, "snapToTicks", false );
 
     /**
-     *  The property for the tick label formatter.
+     *  <p>{@summary The property for the tick label formatter.}</p>
      */
     @SuppressWarnings( "ThisEscapedInObjectConstruction" )
     private final ObjectProperty<StringConverter<Number>> m_TickLabelFormatterProperty = new SimpleObjectProperty<>( this, "labelFormatter" );
@@ -530,14 +541,14 @@ public final class RangeSlider extends FoundationFXControl
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The CSS pseudo class for the horizontal orientation of a
-     *  {@code RangeSlider}.
+     *  <p>{@summary The CSS pseudo class for the horizontal orientation of a
+     *  {@class}.}</p>
      */
     private static final PseudoClass HORIZONTAL_PSEUDOCLASS_STATE = PseudoClass.getPseudoClass("horizontal");
 
     /**
-     *  The CSS pseudo class for the vertical orientation of a
-     *  {@code RangeSlider}.
+     *  <p>{@summary The CSS pseudo class for the vertical orientation of a
+     *  {@class}.}</p>
      */
     private static final PseudoClass VERTICAL_PSEUDOCLASS_STATE = PseudoClass.getPseudoClass("vertical");
 
@@ -545,8 +556,9 @@ public final class RangeSlider extends FoundationFXControl
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     * Creates a new {@code RangeSlider} instance using default values
-     * of 0.0, 0.25, 0.75 and 1.0 for min/lowValue/highValue/max, respectively.
+     *  <p>{@summary Creates a new {@class} instance using default values
+     *  of 0.0, 0.25, 0.75 and 1.0 for min/lowValue/highValue/max,
+     *  respectively.}</p>
      */
     @SuppressWarnings( "MagicNumber" )
     public RangeSlider()
@@ -555,8 +567,8 @@ public final class RangeSlider extends FoundationFXControl
     }   //  RangeSlider()
 
     /**
-     *  Instantiates a default, horizontal {@code RangeSlider} instance with
-     *  the specified min/max/low/high values.
+     *  <p>{@summary Instantiates a default, horizontal {@class} instance with
+     *  the specified min/max/low/high values.}</p>
      *
      *  @param  min The minimum allowable value that the {@code RangeSlider}
      *      will allow.
@@ -608,7 +620,7 @@ public final class RangeSlider extends FoundationFXControl
     }   //  adjustHighValue()
 
     /**
-     *  Adjusts the high value.
+     *  <p>{@summary Adjusts the high value.}</p>
      *
      *  @see #adjustValues()
      */
@@ -651,7 +663,7 @@ public final class RangeSlider extends FoundationFXControl
     }   //  adjustLowValue()
 
     /**
-     *  Adjusts the low value.
+     *  <p>{@summary Adjusts the low value.}</p>
      *
      *  @see #adjustValues()
      */
@@ -680,10 +692,10 @@ public final class RangeSlider extends FoundationFXControl
     }   //  adjustLowValues()
 
     /**
-     *  Ensures that {@code min} is always &lt;&nbsp;{@code max}, that the
-     *  current {@code value} is always somewhere between the two, and that if
-     *  {@code snapToTicks} is set then the {@code value} will always be set to
-     *  align with a tick mark.
+     *  <p>{@summary Ensures that {@code min} is always &lt;&nbsp;{@code max},
+     *  that the current {@code value} is always somewhere between the two, and
+     *  that if {@code snapToTicks} is set then the {@code value} will always
+     *  be set to align with a tick mark.}</p>
      */
     private final void adjustValues()
     {
@@ -717,26 +729,26 @@ public final class RangeSlider extends FoundationFXControl
     }   //  createDefaultSkin()
 
     /**
-     *  Decrements the
+     *  <p>{@summary Decrements the
      *  {@linkplain #highValueProperty() high value}
      *  by the
      *  {@linkplain #blockIncrementProperty() block increment}
-     *  amount.
+     *  amount.}</p>
      */
     public final void decrementHighValue() { adjustHighValue( getHighValue() - getBlockIncrement() ); }
 
     /**
-     *  Decrements the
+     *  <p>{@summary Decrements the
      *  {@linkplain #lowValueProperty() low value}
      *  by the
      *  {@linkplain #blockIncrementProperty() block increment}
-     *  amount.
+     *  amount.}</p>
      */
     public final void decrementLowValue() { adjustLowValue( getLowValue() - getBlockIncrement() ); }
 
     /**
-     *  Returns the amount by which to adjust the slider if the track of the
-     *  slider is clicked.
+     *  <p>{@summary Returns the amount by which to adjust the slider if the
+     *  track of the slider is clicked.}</p>
      *
      *  @return The amount by which to adjust the slider if the track of the
      *      slider is clicked.
@@ -746,10 +758,10 @@ public final class RangeSlider extends FoundationFXControl
     public final double getBlockIncrement() { return m_BlockIncrementProperty.get(); }
 
     /**
-     *  Gets the
+     *  <p>{@summary Gets the
      *  {@link CssMetaData}
      *  associated with this class, which may include the {@code CssMetaData}
-     *  of its super classes.
+     *  of its super classes.}</p>
      *
      *  @return The {@code CssMetaData} for this class.
      */
@@ -763,14 +775,14 @@ public final class RangeSlider extends FoundationFXControl
     public final List<CssMetaData<? extends Styleable, ?>> getControlCssMetaData() { return getClassCssMetaData(); }
 
     /**
-     *  Returns the current high value for the range slider.
+     *  <p>{@summary Returns the current high value for the range slider.}</p>
      *
      *  @return The high value.
      */
     public final double getHighValue() { return m_HighValueProperty.get(); }
 
     /**
-     *  Returns the tick label formatter.
+     *  <p>{@summary Returns the tick label formatter.}</p>
      *
      *  @return The
      *      {@link StringConverter}
@@ -779,14 +791,14 @@ public final class RangeSlider extends FoundationFXControl
     public final StringConverter<Number> getLabelFormatter(){ return m_TickLabelFormatterProperty.get(); }
 
     /**
-     *  Returns the current low value for the range slider.
+     *  <p>{@summary Returns the current low value for the range slider.}</p>
      *
      *  @return The low value.
      */
     public final double getLowValue() { return m_LowValueProperty.get(); }
 
     /**
-     *  Returns the unit distance between major tick marks.
+     *  <p>{@summary Returns the unit distance between major tick marks.}</p>
      *
      *  @return The unit distance between major tick marks.
      *
@@ -795,8 +807,7 @@ public final class RangeSlider extends FoundationFXControl
     public final double getMajorTickUnit() { return m_MajorTickUnitProperty.get(); }
 
     /**
-     *  <p>{@summary Returns the maximum value for this
-     *  {@code RangeSlider}.}</p>
+     *  <p>{@summary Returns the maximum value for this {@class}.}</p>
      *  <p>100 is returned if the maximum value has never been set.</p>
      *
      *  @return The maximum value for this range slider.
@@ -804,8 +815,7 @@ public final class RangeSlider extends FoundationFXControl
     public final double getMax() { return m_MaxProperty.get(); }
 
     /**
-     *  <p>{@summary Returns the minimum value for this
-     *  {@code RangeSlider}.}</p>
+     *  <p>{@summary Returns the minimum value for this {@class}.}</p>
      *  <p>0 is returned if the minimum has never been set.</p>
      *
      *  @return The minimum value for this range slider.
@@ -813,7 +823,8 @@ public final class RangeSlider extends FoundationFXControl
     public final double getMin() { return m_MinProperty.get(); }
 
     /**
-     *  Returns the number of minor ticks to place between any two major ticks.
+     *  <p>{@summary Returns the number of minor ticks to place between any two
+     *  major ticks.}</p>
      *
      *  @return The number of minor ticks to place between any two major ticks.
      *
@@ -822,10 +833,11 @@ public final class RangeSlider extends FoundationFXControl
     public final int getMinorTickCount() { return m_MinorTickCountProperty.get(); }
 
     /**
-     *  Returns the orientation of the {@code RangeSlider}.
+     *  <p>{@summary Returns the orientation of the {@class}.}</p>
      *
-     *  @return The orientation of the {@code RangeSlider}.
-     *      {@link Orientation#HORIZONTAL} is returned by default.
+     *  @return The orientation of the {@class}.
+     *      {@link Orientation#HORIZONTAL}
+     *      is returned by default.
      */
     public final Orientation getOrientation() { return m_OrientationProperty.get(); }
 
@@ -843,9 +855,9 @@ public final class RangeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that indicates a
-     *  change to the high value of this {@code RangeSlider}.}</p>
+     *  change to the high value of this {@class}.}</p>
      *  <p>When the property is set to {@true}, it indicates that the
-     *  current high value of this {@code RangeSlider} is changing. It provides
+     *  current high value of this {@class} is changing. It provides
      *  notification that the high value is changing. Once the high value is
      *  computed, it is set back to {@false}.</p>
      *
@@ -868,26 +880,26 @@ public final class RangeSlider extends FoundationFXControl
     public final DoubleProperty highValueProperty() { return m_HighValueProperty; }
 
     /**
-     *  Increments the
+     *  <p>{@summary Increments the
      *  {@linkplain #highValueProperty() high value}
      *  by the
      *  {@linkplain #blockIncrementProperty() block increment}
-     *  amount.
+     *  amount.}</p>
      */
     public final void incrementHighValue() { adjustHighValue( getHighValue() + getBlockIncrement() ); }
 
     /**
-     *  Increments the
+     *  <p>{@summary Increments the
      *  {@linkplain #lowValueProperty() low value}
      *  value by the
      *  {@linkplain #blockIncrementProperty() block increment}
-     *  amount.
+     *  amount.}</p>
      */
     public final void incrementLowValue() { adjustLowValue( getLowValue() + getBlockIncrement() ); }
 
     /**
-     *  Returns whether the high value of this {@code RangeSlider} is currently
-     *  changing.
+     *  <p>{@summary Returns whether the high value of this {@class} is
+     *  currently changing.}</p>
      *
      *  @return {@true} if the high value is currently changing, otherwise
      *      {@false}.
@@ -895,8 +907,8 @@ public final class RangeSlider extends FoundationFXControl
     public final boolean isHighValueChanging() { return m_HighValueChangingProperty.get(); }
 
     /**
-     *  Returns whether the low value of this {@code RangeSlider} is currently
-     *  changing.
+     *  <p>{@summary Returns whether the low value of this {@class} is
+     *  currently changing.}</p>
      *
      *  @return {@true} if the low value is currently changing, otherwise
      *      {@false}.
@@ -904,8 +916,8 @@ public final class RangeSlider extends FoundationFXControl
     public final boolean isLowValueChanging() { return m_LowValueChangingProperty.get(); }
 
     /**
-     *  Returns the flag indicating whether labels of tick marks are being
-     *  shown.
+     *  <p>{@summary Returns the flag indicating whether labels of tick marks
+     *  are being shown.}</p>
      *
      *  @return {@true} if the tick mark label are shown, otherwise
      *      {@false}.
@@ -913,7 +925,8 @@ public final class RangeSlider extends FoundationFXControl
     public final boolean isShowTickLabels() { return m_ShowTickLabelsProperty.get(); }
 
     /**
-     *  Returns the flag indication whether the tick marks are shown.
+     *  <p>{@summary Returns the flag indication whether the tick marks are
+     *  shown.}</p>
      *
      *  @return {@true} if the tick marks are shown, otherwise
      *      {@false}.
@@ -921,8 +934,8 @@ public final class RangeSlider extends FoundationFXControl
     public final boolean isShowTickMarks() { return m_ShowTickMarksProperty.get(); }
 
     /**
-     *  Returns the flag that controls whether the thumbs will snap to the tick
-     *  marks.
+     *  <p>{@summary Returns the flag that controls whether the thumbs will
+     *  snap to the tick marks.}</p>
      *
      *  @return {@true} if the thumbs will snap to the tick marks,
      *      otherwise {@false}.
@@ -946,9 +959,9 @@ public final class RangeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that indicates a
-     *  change to the low value of this {@code RangeSlider}.}</p>
+     *  change to the low value of this {@class}.}</p>
      *  <p>When the property is set to {@true}, it indicates that the
-     *  current low value of this {@code RangeSlider} is changing. It provides
+     *  current low value of this {@class} is changing. It provides
      *  notification that the low value is changing. Once the low value is
      *  computed, the property is set back to {@false}.</p>
      *
@@ -989,7 +1002,7 @@ public final class RangeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that holds the maximum
-     *  value for this {@code RangeSlider}.}</p>
+     *  value for this {@class}.}</p>
      *
      *  @return The property reference.
      */
@@ -1007,7 +1020,7 @@ public final class RangeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that holds the minimum
-     *  value for this {@code RangeSlider}.}</p>
+     *  value for this {@class}.}</p>
      *
      *  @return The property reference.
      */
@@ -1015,7 +1028,7 @@ public final class RangeSlider extends FoundationFXControl
 
     /**
      *  <p>{@summary Returns a reference to the property that holds the
-     *  orientation of this {@code RangeSlider}.}</p>
+     *  orientation of this {@class}.}</p>
      *  <p>The orientation can either be
      *  {@linkplain Orientation#HORIZONTAL horizontal}
      *  or
@@ -1026,8 +1039,8 @@ public final class RangeSlider extends FoundationFXControl
     public final ObjectProperty<Orientation> orientationProperty() { return m_OrientationProperty; }
 
     /**
-     *  Sets the amount by which to adjust the slider if the track of the
-     *  slider is clicked.
+     *  <p>{@summary Sets the amount by which to adjust the slider if the track
+     *  of the slider is clicked.}</p>
      *
      *  @param  value   The adjustment value.
      *
@@ -1036,7 +1049,7 @@ public final class RangeSlider extends FoundationFXControl
     public final void setBlockIncrement( final double value) { m_BlockIncrementProperty.set( value ); }
 
     /**
-     *  Call this when high value is changing.
+     *  <p>{@summary Call this when high value is changing.}</p>
      *
      *  @param  flag    {@true} if the high value is currently changing,
      *      {@false} otherwise.
@@ -1044,12 +1057,12 @@ public final class RangeSlider extends FoundationFXControl
     public final void setHighValueChanging( final boolean flag ) { m_HighValueChangingProperty.set( flag ); }
 
     /**
-     *  Sets the high value for the range slider, which may or may not be
-     *  clamped to be within the allowable range as specified by the
+     *  <p>{@summary Sets the high value for the range slider, which may or may
+     *  not be clamped to be within the allowable range as specified by the
      *  {@link #minProperty() min}
      *  and
      *  {@link #maxProperty() max}
-     *  properties.
+     *  properties.}</p>
      *
      *  @param high The value.
      */
@@ -1059,7 +1072,7 @@ public final class RangeSlider extends FoundationFXControl
     }   //  setHighValue()
 
     /**
-     *  Sets the tick label formatter.
+     *  <p>{@summary Sets the tick label formatter.}</p>
      *
      *  @param  formatter   The
      *      {@link StringConverter}
@@ -1071,12 +1084,12 @@ public final class RangeSlider extends FoundationFXControl
     }   //  setLabelFormatter()
 
     /**
-     *  Sets the low value for the range slider, which may or may not be
-     *  clamped to be within the allowable range as specified by the
+     *  <p>{@summary Sets the low value for the range slider, which may or may
+     *  not be clamped to be within the allowable range as specified by the
      *  {@link #minProperty() min}
      *  and
      *  {@link #maxProperty() max}
-     *  properties.
+     *  properties.}</p>
      *
      *  @param  low The value.
      */
@@ -1086,7 +1099,7 @@ public final class RangeSlider extends FoundationFXControl
     }   //  setLowValue()
 
     /**
-     *  Call this when the low value is changing.
+     *  <p>{@summary Call this when the low value is changing.}</p>
      *
      *  @param  flag {@true} if the low value is changing, {@false}
      *      otherwise.
@@ -1094,7 +1107,7 @@ public final class RangeSlider extends FoundationFXControl
     public final void setLowValueChanging( final boolean flag ) { m_LowValueChangingProperty.set( flag ); }
 
     /**
-     *  Sets the unit distance between major tick marks.
+     *  <p>{@summary Sets the unit distance between major tick marks.}</p>
      *
      *  @param  tickUnit    The unit distance.
      *
@@ -1106,21 +1119,22 @@ public final class RangeSlider extends FoundationFXControl
     }   //  setMajorTickUnit()
 
     /**
-     *  Sets the maximum value for this {@code RangeSlider}.
+     *  <p>{@summary Sets the maximum value for this {@class}.}</p>
      *
      *  @param  max The new value.
      */
     public final void setMax( final double max ) { m_MaxProperty.set( max ); }
 
     /**
-     *  Sets the minimum value for this  {@code RangeSlider}.
+     *  <p>{@summary Sets the minimum value for this {@class}.}</p>
      *
      *  @param  min The new value
      */
     public final void setMin( final double min ) { m_MinProperty.set( min ); }
 
     /**
-     *  Sets the number of minor ticks to place between any two major ticks.
+     *  <p>{@summary Sets the number of minor ticks to place between any two
+     *  major ticks.}</p>
      *
      *  @param  numberOfTicks   The number of minor ticks; should be 0 or a
      *      positive number, out of range values will disable the feature.
@@ -1130,15 +1144,15 @@ public final class RangeSlider extends FoundationFXControl
     public final void setMinorTickCount( final int numberOfTicks ) { m_MinorTickCountProperty.set( numberOfTicks ); }
 
     /**
-     *  Sets the orientation of the {@code RangeSlider}.
+     *  <p>{@summary Sets the orientation of the {@class}.}</p>
      *
      *  @param  orientation The orientation.
      */
     public final void setOrientation( final Orientation orientation ) { m_OrientationProperty.set( orientation ); }
 
     /**
-     *  Sets the flag that controls whether the thumbs will snap to the tick
-     *  marks.
+     *  <p>{@summary Sets the flag that controls whether the thumbs will snap
+     *  to the tick marks.}</p>
      *
      *  @param  flag    {@true} if the thumbs snaps to the tick marks,
      *      {@false} if not.
@@ -1148,7 +1162,8 @@ public final class RangeSlider extends FoundationFXControl
     public final void setSnapToTicks( final boolean flag ) { m_SnapToTicksProperty.set( flag ); }
 
     /**
-     *  Sets whether labels of tick marks should be shown or not.
+     *  <p>{@summary Sets whether labels of tick marks should be shown or
+     *  not.}</p>
      *
      *  @param  flag    {@true} if the tick mark labels should be shown,
      *      {@false} if not.
@@ -1156,7 +1171,7 @@ public final class RangeSlider extends FoundationFXControl
     public final void setShowTickLabels( final boolean flag ) { m_ShowTickLabelsProperty.set( flag ); }
 
     /**
-     *  Sets whether tick marks should be shown or not.
+     *  <p>{@summary Sets whether tick marks should be shown or not.}</p>
      *
      *  @param  flag    {@true} if the tick marks are shown, {@false}
      *      if not.
@@ -1190,15 +1205,16 @@ public final class RangeSlider extends FoundationFXControl
      *  <p>{@summary Returns a reference to the property that holds the flag
      *  that indicates whether the
      *  {@linkplain #lowValueProperty() low value}/{@linkplain #highValueProperty() high value}
-     *  thumbs of the {@code RangeSlider} should always be aligned with the
-     *  tick marks.} This is honored even if the tick marks are not shown.</p>
+     *  thumbs of the {@class} should always be aligned with the tick marks.}
+     *  This is honoured even if the tick marks are not shown.</p>
      *
      *  @return The property reference.
      */
     public final BooleanProperty snapToTicksProperty() { return m_SnapToTicksProperty; }
 
     /**
-     *  Aligns the given value with the nearest tick mark value.
+     *  <p>{@summary Aligns the given value with the nearest tick mark
+     *  value.}</p>
      *
      *  @param  value   The value.
      *  @return The adjusted value.

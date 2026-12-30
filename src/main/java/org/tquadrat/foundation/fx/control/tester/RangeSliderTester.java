@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2024 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -45,34 +45,26 @@ import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 /**
- *  Test bed for the custom control
- *  {@link RangeSlider}.
+ *  <p>{@summary Test bed for the custom control
+ *  {@link RangeSlider}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: RangeSliderTester.java 1113 2024-03-12 02:01:14Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: RangeSliderTester.java 1363 2026-12-27 19:28:17Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( "UseOfSystemOutOrSystemErr" )
-@ClassVersion( sourceVersion = "$Id: RangeSliderTester.java 1113 2024-03-12 02:01:14Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: RangeSliderTester.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = EXPERIMENTAL, since = "0.4.6" )
 @ProgramClass
 public final class RangeSliderTester extends Application
 {
-        /*---------------*\
-    ====** Inner Classes **====================================================
-        \*---------------*/
-
-        /*-----------*\
-    ====** Constants **========================================================
-        \*-----------*/
-
         /*------------*\
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The spacing.
+     *  <p>{@summary The spacing.}</p>
      */
      private final double m_Spacing = 7.5;
 
@@ -80,7 +72,8 @@ public final class RangeSliderTester extends Application
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The flag that tracks the assertion on/off status for this package.
+     *  <p>{@summary The flag that tracks the assertion on/off status for this
+     *  package.}</p>
      */
     private static boolean m_AssertionOn;
 
@@ -96,7 +89,7 @@ public final class RangeSliderTester extends Application
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code RangeSliderTester}.
+     *  <p>{@summary {@constructor}}</p>
      */
     public RangeSliderTester() { /* Just exists */ }
 
@@ -104,8 +97,8 @@ public final class RangeSliderTester extends Application
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Creates a simple
-     *  {@link RangeSlider}.
+     *  <p>{@summary Creates a simple
+     *  {@link RangeSlider}.}</p>
      *
      *  @param  root    The parent node.
      */
@@ -155,8 +148,8 @@ public final class RangeSliderTester extends Application
     }   //  createSimpleRangeSlider()
 
     /**
-     *  Creates a simple
-     *  {@link RangeSlider}.
+     *  <p>{@summary Creates a simple
+     *  {@link RangeSlider}.}</p>
      *
      *  @param  root    The parent node.
      */
@@ -183,6 +176,7 @@ public final class RangeSliderTester extends Application
             .appendValue( ChronoField.MINUTE_OF_HOUR, 2 )
             .toFormatter();
 
+        @SuppressWarnings( "AnonymousInnerClass" )
         final var stringConverter = new javafx.util.StringConverter<Number>()
         {
             /**
@@ -197,7 +191,7 @@ public final class RangeSliderTester extends Application
             @Override
             public final String toString( final Number number )
             {
-                final var time = LocalTime.ofSecondOfDay( number.intValue() * 60 );
+                final var time = LocalTime.ofSecondOfDay( (long) ((long) number.intValue() * 60L) );
                 final var offsetDateTime = ZonedDateTime.of( day, time, timeZone ).toOffsetDateTime();
                 final var retValue = timeFormatter.format( offsetDateTime );
 
@@ -206,6 +200,7 @@ public final class RangeSliderTester extends Application
             }   //  toString()
         };
 
+        @SuppressWarnings( "ConstantExpression" )
         final var rangeSlider = new RangeSlider( 0.0, 24.0 * 60.0 - 0.01, 8.0 * 60.0, 17.0 * 60.0 );
         rangeSlider.setMinWidth( 600.0 );
         rangeSlider.setPrefWidth( USE_COMPUTED_SIZE );
@@ -238,7 +233,7 @@ public final class RangeSliderTester extends Application
     }   //  createTimeRangeSlider()
 
     /**
-     *  The program entry point.
+     *  <p>{@summary The program entry point.}</p>
      *
      *  @param  args    The command line arguments.
      */
@@ -259,7 +254,6 @@ public final class RangeSliderTester extends Application
     /**
      *  {@inheritDoc}
      */
-    @SuppressWarnings( "ProhibitedExceptionDeclared" )
     @Override
     public void start( final Stage primaryStage ) throws Exception
     {
@@ -272,7 +266,7 @@ public final class RangeSliderTester extends Application
         final var scene = new Scene( root, -1, -1 );
         primaryStage.setScene( scene );
         primaryStage.centerOnScreen();
-        primaryStage.setOnCloseRequest( $ -> out.println( "Done!" ) );
+        primaryStage.setOnCloseRequest( _ -> out.println( "Done!" ) );
 
         //---* Show the stage *--------------------------------------------
         primaryStage.show();

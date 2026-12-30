@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -37,13 +37,13 @@ import javafx.beans.Observable;
  *  won't do anything either.</p>
  *  <p>It is useful when creating bindings that do not change their status.</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ObservablePlaceholder.java 1110 2024-03-04 15:26:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: ObservablePlaceholder.java 1363 2026-12-27 19:28:17Z tquadrat $
  *  @since 0.4.2
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: ObservablePlaceholder.java 1110 2024-03-04 15:26:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: ObservablePlaceholder.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = STABLE, since = "0.4.2" )
 public final class ObservablePlaceholder implements Observable
 {
@@ -51,7 +51,7 @@ public final class ObservablePlaceholder implements Observable
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code ObservablePlaceholder}.
+     *  <p>{@summary {@constructor}}</p>>
      */
     public ObservablePlaceholder() { /* Just exists */ }
 

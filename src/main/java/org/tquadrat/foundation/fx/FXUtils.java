@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -31,40 +31,25 @@ import javafx.scene.control.MenuItem;
 import javafx.stage.Window;
 
 /**
- *  Some useful utility function for the work with JavaFX.
+ *  <p>{@summary Some useful utility function for the work with JavaFX.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: FXUtils.java 1134 2024-05-20 16:53:16Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: FXUtils.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.2
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: FXUtils.java 1134 2024-05-20 16:53:16Z tquadrat $" )
+@SuppressWarnings( {"ClassNamePrefixedWithPackageName", "NewClassNamingConvention"} )
+@ClassVersion( sourceVersion = "$Id: FXUtils.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.2" )
 @UtilityClass
 public final class FXUtils
 {
-        /*---------------*\
-    ====** Inner Classes **====================================================
-        \*---------------*/
-
-        /*-----------*\
-    ====** Constants **========================================================
-        \*-----------*/
-
-        /*------------*\
-    ====** Attributes **=======================================================
-        \*------------*/
-
-        /*------------------------*\
-    ====** Static Initialisations **===========================================
-        \*------------------------*/
-
         /*--------------*\
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  No instance allowed for this class!
+     *  <p>{@summary {@noInstance}}</p>
      */
     private FXUtils() { throw new PrivateConstructorForStaticClassCalledError( FXUtils.class ); }
 
@@ -121,10 +106,10 @@ public final class FXUtils
     }   //  nearest()
 
     /**
-     *  Retrieves the window owning the
+     *  <p>{@summary Retrieves the window owning the
      *  {@link Button}
      *  that fired the given
-     *  {@link ActionEvent}.
+     *  {@link ActionEvent}.}</p>
      *
      *  @param  event   The action event.
      *  @return The owning window.

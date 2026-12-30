@@ -72,14 +72,15 @@ import javafx.util.StringConverter;
  *
  *  @param <T>  The target type for the conversion.
  *
- *  @version $Id: FXStringConverter.java 1258 2026-06-04 18:33:06Z tquadrat $
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: FXStringConverter.java 1362 2026-12-27 10:22:01Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @UMLGraph.link
  *  @since 0.4.3
  *
  *  @see GenericStringConverter
  */
-@ClassVersion( sourceVersion = "$Id: FXStringConverter.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@SuppressWarnings( "SerializableDeserializableClassInSecureContext" )
+@ClassVersion( sourceVersion = "$Id: FXStringConverter.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.3" )
 public final class FXStringConverter<T> extends StringConverter<T> implements org.tquadrat.foundation.lang.StringConverter<T>
 {
@@ -87,25 +88,25 @@ public final class FXStringConverter<T> extends StringConverter<T> implements or
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The reference to the error display.
+     *  <p>{@summary The reference to the error display.}</p>
      */
     @SuppressWarnings( "OptionalUsedAsFieldOrParameterType" )
     private final transient Optional<ErrorDisplay> m_ErrorDisplay;
 
     /**
-     *  The function that composes the error messsage.
+     *  <p>{@summary The function that composes the error messsage.}</p>
      */
     private final transient UnaryOperator<String> m_MessageComposer;
 
     /**
-     *  The message id.
+     *  <p>{@summary The message id.}</p>
      */
     private final transient String m_MessageId;
 
     /**
-     *  The <i>Foundation</i>
+     *  <p>{@summary The <i>Foundation</i>
      *  {@link org.tquadrat.foundation.lang.StringConverter StringConverter}
-     *  instance.
+     *  instance.}</p>
      *
      *  @serial
      */
@@ -115,7 +116,7 @@ public final class FXStringConverter<T> extends StringConverter<T> implements or
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code FXStringConverter}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  stringConverter The <i>Foundation</i>
      *      {@link org.tquadrat.foundation.lang.StringConverter StringConverter}
@@ -132,7 +133,7 @@ public final class FXStringConverter<T> extends StringConverter<T> implements or
     }   //  FXStringConverter()
 
     /**
-     *  Creates a new instance of {@code FXStringConverter}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  stringConverter The <i>Foundation</i>
      *      {@link org.tquadrat.foundation.lang.StringConverter StringConverter}
@@ -208,7 +209,8 @@ public final class FXStringConverter<T> extends StringConverter<T> implements or
 
     /**
      *  <p>{@summary Creates an instance of {@code FXStringConverter} from an
-     *  instance of {@link StringConverter javafx.util.StringConverter}.}</p>
+     *  instance of
+     *  {@link StringConverter javafx.util.StringConverter}.}</p>
      *  <p>Keep in mind that the implementation of the method
      *  {@link StringConverter#fromString(String) javafx.util.StringConverter.fromString()}
      *  may return {@null} for all input arguments, but that this

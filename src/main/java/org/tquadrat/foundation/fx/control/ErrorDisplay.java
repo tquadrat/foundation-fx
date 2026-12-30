@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2024 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -67,12 +67,12 @@ import javafx.scene.control.Skin;
  *      vertical scrollbar does not work properly for smaller values.
  *
  *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ErrorDisplay.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: ErrorDisplay.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.3
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: ErrorDisplay.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: ErrorDisplay.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = STABLE, since = "0.4.3" )
 public final class ErrorDisplay extends FoundationFXControl
 {
@@ -87,12 +87,12 @@ public final class ErrorDisplay extends FoundationFXControl
      *  error message will be added or removed from the error display.</p>
      *
      *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: ErrorDisplay.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @version $Id: ErrorDisplay.java 1362 2026-12-27 10:22:01Z tquadrat $
      *  @since 0.4.3
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: ErrorDisplay.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: ErrorDisplay.java 1362 2026-12-27 10:22:01Z tquadrat $" )
     @API( status = INTERNAL, since = "0.4.3" )
     private final class MessageTrigger
     {

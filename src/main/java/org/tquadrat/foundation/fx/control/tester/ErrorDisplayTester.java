@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2024 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -40,30 +40,26 @@ import javafx.scene.layout.HBox;
 import javafx.stage.Stage;
 
 /**
- *  Test bed for the custom control
- *  {@link ErrorDisplay}.
+ *  <p>{@summary Test bed for the custom control
+ *  {@link ErrorDisplay}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ErrorDisplayTester.java 1113 2024-03-12 02:01:14Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: ErrorDisplayTester.java 1363 2026-12-27 19:28:17Z tquadrat $
  *  @since 0.4.3
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( "UseOfSystemOutOrSystemErr" )
-@ClassVersion( sourceVersion = "$Id: ErrorDisplayTester.java 1113 2024-03-12 02:01:14Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: ErrorDisplayTester.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = EXPERIMENTAL, since = "0.4.3" )
 @ProgramClass
 public final class ErrorDisplayTester extends Application
 {
-        /*---------------*\
-    ====** Inner Classes **====================================================
-        \*---------------*/
-
         /*-----------*\
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The contents for the message.
+     *  <p>{@summary The contents for the message.}</p>
      */
     public static final String [] contents = { "one ", "two ", "three ", "four ", "five ", "six ", "seven ", "eight ", "nine ", "ten " };
 
@@ -71,17 +67,17 @@ public final class ErrorDisplayTester extends Application
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The error display.
+     *  <p>{@summary The error display.}</p>
      */
     private ErrorDisplay m_ErrorDisplay;
 
     /**
-     *  Counter.
+     *  <p>{@summary Counter.}</p>
      */
     private int m_Counter = 0;
 
     /**
-     *  The message.
+     *  <p>{@summary The message.}</p>
      */
     @SuppressWarnings( "StringBufferField" )
     private final StringBuilder m_Buffer = new StringBuilder( "zero " );
@@ -90,7 +86,8 @@ public final class ErrorDisplayTester extends Application
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The flag that tracks the assertion on/off status for this package.
+     *  <p>{@summary The flag that tracks the assertion on/off status for this
+     *  package.}</p>
      */
     private static boolean m_AssertionOn;
 
@@ -106,7 +103,7 @@ public final class ErrorDisplayTester extends Application
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code ErrorDisplayTester}.
+     *  <p>{@summary {@constructor}}</p>
      */
     public ErrorDisplayTester() { /* Just exists */ }
 
@@ -114,7 +111,7 @@ public final class ErrorDisplayTester extends Application
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Creates a button and configures it.
+     *  <p>{@summary Creates a button and configures it.}</p>
      *
      *  @param  text    The button text.
      *  @param  eventHandler    The event handler for the new button.
@@ -143,7 +140,7 @@ public final class ErrorDisplayTester extends Application
     }   //  createButton()
 
     /**
-     *  The program entry point.
+     *  <p>{@summary The program entry point.}</p>
      *
      *  @param  args    The command line arguments.
      */
@@ -162,7 +159,7 @@ public final class ErrorDisplayTester extends Application
     }   //  main()
 
     /**
-     *  Responds to the AddMessage button.
+     *  <p>{@summary Responds to the AddMessage button.}</p>
      *
      *  @param  event   The action event.
      */
@@ -178,7 +175,6 @@ public final class ErrorDisplayTester extends Application
     /**
      *  {@inheritDoc}
      */
-    @SuppressWarnings( "ProhibitedExceptionDeclared" )
     @Override
     public void start( final Stage primaryStage ) throws Exception
     {
@@ -201,7 +197,7 @@ public final class ErrorDisplayTester extends Application
         final var scene = new Scene( root, -1, -1 );
         primaryStage.setScene( scene );
         primaryStage.centerOnScreen();
-        primaryStage.setOnCloseRequest( $ -> out.println( "Done!" ) );
+        primaryStage.setOnCloseRequest( _ -> out.println( "Done!" ) );
 
         //---* Show the stage *--------------------------------------------
         primaryStage.show();

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2025 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -48,14 +48,14 @@ import javafx.scene.layout.VBox;
  *  {@href https://www.iconfinder.com/icons/216514/warning_icon}.</p>
  *
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ErrorDisplaySkin.java 1151 2025-10-01 21:32:15Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: ErrorDisplaySkin.java 1363 2026-12-27 19:28:17Z tquadrat $
  *  @since 0.4.3
  *
  *  @UMLGraph.link
  */
 @SuppressWarnings( "JavadocLinkAsPlainText" )
-@ClassVersion( sourceVersion = "$Id: ErrorDisplaySkin.java 1151 2025-10-01 21:32:15Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: ErrorDisplaySkin.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = STABLE, since = "0.4.3" )
 public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
 {
@@ -63,14 +63,14 @@ public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The spacing for the message entries: {@value}.
+     *  <p>{@summary The spacing for the message entries: {@value}.}</p>
      */
     public static final double MESSAGE_ENTRY_SPACING = 7.0;
 
     /**
-     *  The minimum height for an
+     *  <p>{@summary The minimum height for an
      *  {@link ErrorDisplay}
-     *  control: {@value}.
+     *  control: {@value}.}</p>
      */
     public static final double MIN_HEIGHT = 55.0;
 
@@ -78,12 +78,12 @@ public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The node that is used to display the messages.
+     *  <p>{@summary The node that is used to display the messages.}</p>
      */
     private final VBox m_Content;
 
     /**
-     *  The icon for the message.
+     *  <p>{@summary The icon for the message.}</p>
      */
     private final Image m_Icon;
 
@@ -91,10 +91,10 @@ public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code ErrorDisplaySkin} instance, installing the
-     *  necessary child nodes into the
+     *  <p>{@summary Creates a new {@class} instance, installing the necessary
+     *  child nodes into the
      *  {@link Control}'s
-     *  children list.
+     *  children list.}</p>
      *
      *  @param  control The control that this skin should be installed onto.
      */
@@ -123,7 +123,8 @@ public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Calculates the preferred entry width based on the size of the control.
+     *  <p>{@summary Calculates the preferred entry width based on the size of
+     *  the control.}</p>
      *
      *  @return The preferred width for a new entry.
      */
@@ -144,7 +145,7 @@ public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
      *  {@inheritDoc}
      */
     @Override
-    protected  final double computeMinHeight( final double width, final double topInset, final double rightInset, final double bottomInset, final double leftInset )
+    protected final double computeMinHeight( final double width, final double topInset, final double rightInset, final double bottomInset, final double leftInset )
     {
         final var retValue = max( MIN_HEIGHT, super.computeMinHeight( width, topInset, rightInset, bottomInset, leftInset ) );
 
@@ -153,7 +154,7 @@ public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
     }   // computeMinHeight()
 
     /**
-     *  Creates an entry.
+     *  <p>{@summary Creates an entry.}</p>
      *
      *  @param  text    The message text.
      *  @return The entry node.
@@ -181,14 +182,14 @@ public final class ErrorDisplaySkin extends SkinBase<ErrorDisplay>
     }   //  createEntry()
 
     /**
-     *  Returns a reference to the control.
+     *  <p>{@summary Returns a reference to the control.}</p>
      *
      *  @return The control.
      */
     private final ErrorDisplay getControl() { return (ErrorDisplay) getNode(); }
 
     /**
-     *  The invalidation listener for the messages property.
+     *  <p>{@summary The invalidation listener for the messages property.}</p>
      *
      *  @param  source  The source.
      */

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -77,12 +77,12 @@ import javafx.stage.Stage;
  *
  *  @param  <A> The class of the JavaFX application.
  *
- *  @version $Id: SceneUserData.java 1110 2024-03-04 15:26:06Z tquadrat $
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: SceneUserData.java 1363 2026-12-27 19:28:17Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @UMLGraph.link
  *  @since 0.1.0
  */
-@ClassVersion( sourceVersion = "$Id: SceneUserData.java 1110 2024-03-04 15:26:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: SceneUserData.java 1363 2026-12-27 19:28:17Z tquadrat $" )
 @API( status = STABLE, since = "0.1.0" )
 public non-sealed class SceneUserData<A extends Application> extends FXUserDataBean<A>
 {
@@ -90,8 +90,9 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The stage for this scene; this can be the same as the primary stage
-     *  in cases where this scene is that for the application's main window.
+     *  <p>{@summary The stage for this scene; this can be the same as the
+     *  primary stage in cases where this scene is that for the application's
+     *  main window.}</p>
      */
     private final Stage m_Stage;
 
@@ -99,7 +100,7 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code SceneUserData} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  application The reference for the application's main class.
      *  @param  primaryStage    The reference for the application's primary
@@ -111,7 +112,7 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  SceneUserData()
 
     /**
-     *  Creates a new {@code SceneUserData} instance.
+     *  <p>{@summary {@constructor}}</p>>
      *
      *  @param  application The reference for the application's main class.
      *  @param  primaryStage    The reference for the application's primary
@@ -126,9 +127,9 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  SceneUserData()
 
     /**
-     *  Creates a new {@code SceneUserData} instance and copies the references
+     *  <p>{@summary Creates a new {@class} instance and copies the references
      *  for the application, the primary and the current stage from the given
-     *  user data bean (usually that from the application's main scene).
+     *  user data bean (usually that from the application's main scene).}</p>
      *
      *  @param  userDataBean    The template user data bean.
      *  @param  currentStage    The reference to the stage for this scene.
@@ -144,10 +145,10 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
-     *  {@link Node}.
+     *  {@link Node}.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -166,10 +167,10 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
-     *  {@link Node}.
+     *  {@link Node}.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -193,11 +194,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a specific size.
+     *  with a specific size.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -218,11 +219,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a specific size.
+     *  with a specific size.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -249,11 +250,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a fill.
+     *  with a fill.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -273,11 +274,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a fill.
+     *  with a fill.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -302,11 +303,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a specific size and fill.
+     *  with a specific size and fill.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -329,11 +330,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a specific size and fill.
+     *  with a specific size and fill.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  application The reference for the application's main class.
@@ -361,10 +362,10 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
-     *  {@link Node}.
+     *  {@link Node}.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  templateDataBean    The user data from the application's main
@@ -388,11 +389,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a specific size.
+     *  with a specific size.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  templateDataBean    The user data from the application's main
@@ -418,11 +419,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a fill.
+     *  with a fill.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  templateDataBean    The user data from the application's main scene.
@@ -446,11 +447,11 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link Scene}
      *  for a specific root
      *  {@link Node}
-     *  with a specific size and fill.
+     *  with a specific size and fill.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  templateDataBean    The user data from the application's main scene.
@@ -476,19 +477,19 @@ public non-sealed class SceneUserData<A extends Application> extends FXUserDataB
     }   //  createScene()
 
     /**
-     *  Returns the stage for the current scene. If the current scene is the
-     *  application's main scene, the returned stage is the primary stage, so
-     *  that in this case
+     *  <p>{@summary Returns the stage for the current scene.} If the current
+     *  scene is the application's main scene, the returned stage is the
+     *  primary stage, so that in this case
      *  {@link #getPrimaryStage()}
-     *  will return the same value as this method.
+     *  will return the same value as this method.</p>
      *
      *  @return The stage for the current scene.
      */
     public final Stage getStage() { return m_Stage; }
 
     /**
-     *  Retrieves the user data from the given instance of
-     *  {@link Scene}.
+     *  <p>{@summary Retrieves the user data from the given instance of
+     *  {@link Scene}.}</p>
      *
      *  @param  <T> The type of the application's main class.
      *  @param  scene   The scene.

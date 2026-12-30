@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -30,14 +30,14 @@ import javafx.scene.control.Control;
  *  <p>{@summary The abstract base class for the custom controls introduced by
  *  the Foundation FX project.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @inspired  {@href https://controlsfx.github.io/ ControlsFX Project}
- *  @version $Id: FoundationFXControl.java 1112 2024-03-10 14:16:51Z tquadrat $
+ *  @version $Id: FoundationFXControl.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.6
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: FoundationFXControl.java 1112 2024-03-10 14:16:51Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: FoundationFXControl.java 1362 2026-12-27 10:22:01Z tquadrat $" )
 @API( status = INTERNAL, since = "0.4.6" )
 public abstract class FoundationFXControl extends Control
 {
@@ -45,7 +45,7 @@ public abstract class FoundationFXControl extends Control
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The cache URL for the <i>User Agent Stylesheet</i>.
+     *  <p>{@summary The cached URL for the <i>User Agent Stylesheet</i>.}</p>
      *
      *  @see #getUserAgentStylesheet(Class,String)
      */
@@ -55,7 +55,7 @@ public abstract class FoundationFXControl extends Control
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code FoundationFXControl}.
+     *  <p>{@summary {@constructor}}</p>
      */
     protected FoundationFXControl() { /* Just exists */ }
 
